@@ -1,9 +1,9 @@
 {
- "google_query_index": 3,
- "last_google_date": "2026-11-28",
- "last_lens_date": "2026-11-28",
- "last_poshmark_date": "2026-11-28",
- "last_run_date": "2026-11-28",
+ "google_query_index": 4,
+ "last_google_date": "2026-11-29",
+ "last_lens_date": "2026-11-29",
+ "last_poshmark_date": "2026-11-29",
+ "last_run_date": "2026-11-29",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 21,
+ "poshmark_query_index": 22,
  "seen": {
   "ebay:127439702780": {
    "d": "2026-11-11",
@@ -337,6 +337,11 @@
    "t": "Over The Rainbow Hot Air Balloon Rides - Outdoor Activities | Begin at  Bothell",
    "v": "no"
   },
+  "https://bergdorfgoodman.com/p/casablanca-mens-graphic-silk-camp-shirt-prod182070104": {
+   "d": "2026-11-29",
+   "t": "Casablanca Men's Graphic Silk Camp Shirt - Bergdorf Goodman",
+   "v": "no"
+  },
   "https://beymen.com/tr/p_casablanca-cok-renkli-t-shirt_1697926": {
    "d": "2026-11-08",
    "t": "Casablanca - \u00c7ok Renkli T-shirt - \u00c7ok Renkli",
@@ -395,6 +400,11 @@
   "https://casablancaparis.com/collections/mens-t-shirts": {
    "d": "2026-11-15",
    "t": "Men's Designer T-shirts | Casablanca Paris",
+   "v": "no"
+  },
+  "https://casablancaparis.com/en-us/products/m-aw26-jts-102-01-navy-eveil-ancestral-washed-long-sleeve-t-shirt": {
+   "d": "2026-11-29",
+   "t": "Navy Eveil Ancestral Washed Long Sleeve T-Shirt | Casablanca ...",
    "v": "no"
   },
   "https://casablancaparis.com/en-us/products/m-sp26-jts-001-36-ex-fl-casablanca-pool-classic-t-shirt": {
@@ -602,6 +612,11 @@
    "t": "Rainbow Swan Rodeo Short Sleeve Mesh Top \u2013 Dressed in Lala",
    "v": "no"
   },
+  "https://ebay.com/b/Big-Fish-Audio-Fishing-Clothing-Shoes-Accessories/179978/bn_107625867": {
+   "d": "2026-11-29",
+   "t": "Big Fish Audio Fishing Clothing, Shoes & Accessories for sale | eBay",
+   "v": "no"
+  },
   "https://ebay.com/b/Urban-Outfitters-Crew-Neck-Tops-for-Women/53159/bn_7115505793": {
    "d": "2026-11-10",
    "t": "25+ Urban Outfitters Crew Neck Tops for Women for sale | Updated Nov 2026",
@@ -797,9 +812,19 @@
    "t": "Big Fish Energy - Etsy Canada",
    "v": "no"
   },
+  "https://etsy.com/ca/market/childrens_christian_shirt": {
+   "d": "2026-11-29",
+   "t": "Childrens Christian Shirt - Etsy Canada",
+   "v": "no"
+  },
   "https://etsy.com/ca/market/funky_t_shirts": {
    "d": "2026-11-08",
    "t": "Funky T Shirts - Etsy Canada",
+   "v": "no"
+  },
+  "https://etsy.com/ca/market/koi_fish_tshirt": {
+   "d": "2026-11-29",
+   "t": "Koi Fish Tshirt - Etsy Canada",
    "v": "no"
   },
   "https://etsy.com/ca/market/monochromatic_shirt": {
@@ -810,6 +835,11 @@
   "https://etsy.com/ca/market/urban_outfitters_home": {
    "d": "2026-11-11",
    "t": "Urban Outfitters Home - Etsy Canada",
+   "v": "no"
+  },
+  "https://etsy.com/ca/market/vintage_fish_shirt": {
+   "d": "2026-11-29",
+   "t": "Vintage Fish Shirt - Etsy Canada",
    "v": "no"
   },
   "https://etsy.com/dk-en/listing/4412999425/anglerfish-vintage-t-shirt-minimalist": {
@@ -852,6 +882,11 @@
    "t": "Watercolor Whales Seamless Pattern, Ocean Fabric Design (digital Download)  - Etsy Israel",
    "v": "no"
   },
+  "https://etsy.com/il-en/listing/1737853300/cat-reading-poster-wake-up-and-read": {
+   "d": "2026-11-29",
+   "t": "Cat Reading Poster - Wake up and Read! - National Library Week 1960 Wall  Art \u2013 Poster, Framed and Canvas Print - Etsy I",
+   "v": "no"
+  },
   "https://etsy.com/il-en/listing/4365476212/comfort-colors-existential-shirt-funny": {
    "d": "2026-11-11",
    "t": "Comfort Colors\u00ae Existential Shirt, Funny Slogan Tee, Introvert Shirt,  Philosophical Humor, Gift for Thinkers, Deep Thou",
@@ -882,6 +917,11 @@
    "t": "Buy Asia Tees Online In India - Etsy India",
    "v": "no"
   },
+  "https://etsy.com/in-en/market/funky_t_shirts": {
+   "d": "2026-11-29",
+   "t": "Buy Funky T Shirts Online In India - Etsy India",
+   "v": "no"
+  },
   "https://etsy.com/listing/1043419018/hot-air-balloon-t-shirt-aviation-gift": {
    "d": "2026-11-21",
    "t": "Hot Air Balloon T-Shirt: Aviation Gift, Balloon Festival Outfit",
@@ -895,6 +935,11 @@
   "https://etsy.com/listing/1103332841/retro-skydiving-shirt-skydiver-parachute": {
    "d": "2026-11-13",
    "t": "Retro Skydiving Shirt - Skydiver Parachute Silhouette Long Sleeve Skydiving T-Shirt",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1103595868/salt-cave-candle": {
+   "d": "2026-11-29",
+   "t": "SALT CAVE Candle",
    "v": "no"
   },
   "https://etsy.com/listing/1223722680/girls-hockey-birthday-shirt-girls-hockey": {
@@ -950,6 +995,11 @@
   "https://etsy.com/listing/1577974924/thing-1-2-3-4-svg-bundle-svg-eps-dxf-png": {
    "d": "2026-11-19",
    "t": "Thing 1 2 3 4 SVG Bundle | SVG Eps Dxf Png Format Bundle | Silhouette | Cricut File | Family Tshirts Group | Cut Files |",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1643589450/koi-pond-poster-asian-fish-decor-koi": {
+   "d": "2026-11-29",
+   "t": "Koi Pond Poster, Asian Fish Decor, Koi Pond Painting, Lily Pad Pond Wall Art, Orange And White Koi Fish, Asian Home Wall",
    "v": "no"
   },
   "https://etsy.com/listing/1666264205/patriotic-motocross-digital-clipart-usa": {
@@ -1057,6 +1107,11 @@
    "t": "Skydiving PNG Sublimation - Colorful Parachute Clipart for Shirts, Gifts, Adventure Designs, Extreme Sports Decor",
    "v": "no"
   },
+  "https://etsy.com/listing/1844898542/canvas-wall-art-mountains-reflection": {
+   "d": "2026-11-29",
+   "t": "Canvas Wall Art, Mountains Reflection, Cream,cotton Canvas Print,reflection  Art Print, Landscape Illustration - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/listing/1849116448/skydiving-t-shirt-design-100-skydiving": {
    "d": "2026-11-13",
    "t": "100+ Skydiving T-Shirt Designs: Parachute SVG, PNG Clipart (Digital Download)",
@@ -1075,6 +1130,11 @@
   "https://etsy.com/listing/1874564136/retro-floral-mama-quote-png-mom-png-she": {
    "d": "2026-11-19",
    "t": "Retro floral mama quote png, mom png, she is mom png, mama sublimation, floral mom png, mama dtf transfer, mothers day p",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1882332779/comfort-colors-custom-text-shirt": {
+   "d": "2026-11-29",
+   "t": "Comfort Colors Custom Text Shirt: Personalized Unisex T-shirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/listing/1884003130/funny-goldfish-in-a-tank-t-shirt-cartoon": {
@@ -1262,6 +1322,11 @@
    "t": "Here comes the Sun t-shirt - Spring Hippie t-shirt - peace out shirt - Hippie Flowers - Gift for her t-shirt - Woman's a",
    "v": "no"
   },
+  "https://etsy.com/market/130x160_blanket": {
+   "d": "2026-11-29",
+   "t": "130x160 Blanket - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/5_loaves_and_2_fish_shirt": {
    "d": "2026-11-10",
    "t": "5 Loaves and 2 Fish Shirt - Etsy - Page 2",
@@ -1325,6 +1390,11 @@
   "https://etsy.com/market/beetle_t_shirt": {
    "d": "2026-11-10",
    "t": "Beetle T Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/big_mouth_poster": {
+   "d": "2026-11-29",
+   "t": "Big Mouth Poster - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/blue_fish_clothing_vintage": {
@@ -1482,6 +1552,16 @@
    "t": "Koi Fish Tee - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/koi_pond_shirt": {
+   "d": "2026-11-29",
+   "t": "Koi Pond Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/linocut_kids_shirt": {
+   "d": "2026-11-29",
+   "t": "Linocut Kids Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/longhorn_cattle_tshirt": {
    "d": "2026-11-11",
    "t": "Longhorn Cattle Tshirt - Etsy - Page 2",
@@ -1505,6 +1585,11 @@
   "https://etsy.com/market/noahs_ark_t_shirt": {
    "d": "2026-11-22",
    "t": "Noahs Ark T Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/paint_fish_shirt": {
+   "d": "2026-11-29",
+   "t": "Paint Fish Shirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/painted_beach_shirts": {
@@ -1612,6 +1697,11 @@
    "t": "Vintage Urban Outfitters Tee - Etsy - Page 6",
    "v": "no"
   },
+  "https://etsy.com/market/y2k_beach_shirt": {
+   "d": "2026-11-29",
+   "t": "Y2k Beach Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/y2k_beach_tops": {
    "d": "2026-11-17",
    "t": "Y2k Beach Tops - Etsy",
@@ -1625,6 +1715,11 @@
   "https://etsy.com/nz/listing/1309660235/cute-fish-laptop-sleeve-teal-blue-ocean": {
    "d": "2026-11-11",
    "t": "Cute Fish Laptop Sleeve, Teal Blue Ocean Tropical Goldfish Laptop Case for  MacBook Air/pro, Turquoise Deep Sea Cover, G",
+   "v": "no"
+  },
+  "https://etsy.com/nz/listing/1786889973/realistic-goldfish-in-plastic-bag-png": {
+   "d": "2026-11-29",
+   "t": "Realistic Goldfish in Plastic Bag PNG Clipart, Hand-Drawn Fish  Illustration,Unique Aquatic Clip Art for Digital Downloa",
    "v": "no"
   },
   "https://etsy.com/nz/market/vintage_gold_shirt": {
@@ -1700,6 +1795,11 @@
   "https://etsy.com/uk/market/vintage_mens_fish_t_shirt": {
    "d": "2026-11-11",
    "t": "Vintage Mens Fish T Shirt - Etsy UK",
+   "v": "no"
+  },
+  "https://etsy.com/uk/market/vintage_whimsical_tshirt": {
+   "d": "2026-11-29",
+   "t": "Vintage Whimsical Tshirt - Etsy UK",
    "v": "no"
   },
   "https://etsy.com/uk/market/weirdcore_sweatshirt": {
@@ -2020,6 +2120,11 @@
   "https://in.dhgate.com/product/end-of-the-rainbow-funny-trout-fishing-graphic/1120684387.html": {
    "d": "2026-11-24",
    "t": "End of The Rainbow Funny Trout Fishing Graphic T Shirt Y k Fisherman Art  Outdoor Clothes Humor Husband Daddy Novelty Gi",
+   "v": "no"
+  },
+  "https://in.pinterest.com/pin/762867624352142507": {
+   "d": "2026-11-29",
+   "t": "Ancient Map Allover Tee #urbanoutfitters #map",
    "v": "no"
   },
   "https://instagram.com/p/CL7i1ZYF6mZ": {
@@ -2555,6 +2660,11 @@
   "https://nordstrom.com/s/bdg-pixelated-balloon-pants/8514344": {
    "d": "2026-11-08",
    "t": "BDG Urban Outfitters Pixelated Balloon Pants (Men) | Nordstrom",
+   "v": "no"
+  },
+  "https://nordstrom.com/s/ethereal-print-silk-camp-shirt/8988175": {
+   "d": "2026-11-29",
+   "t": "Casablanca Ethereal Print Silk Camp Shirt (Men) | Nordstrom",
    "v": "no"
   },
   "https://nordstromrack.com/s/bdg-dalston-graphic-baby-tee/9161430": {
@@ -3377,6 +3487,11 @@
    "t": "BAGGU | Bags | Nwt Standard Baggu Set Archive Pets Fluffy Cat Poodle  Goldfish | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/NWT-Urban-Outfitters-BDG-Universal-Boxy-Tee-Whisper-White-Oversized-Small-S-6add4e9e1e28d3dcd7b719a3": {
+   "d": "2026-11-29",
+   "t": "Urban Outfitters | Tops | Nwt Urban Outfitters Bdg Universal Boxy Tee  Whisper White Oversized Small S | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/NWT-Urban-Outfitters-Fish-Bowl-Tank-Top-Size-Medium-6a7cd8e531f0f6b352cab25e": {
    "d": "2026-11-21",
    "t": "Urban Outfitters | Tops | Nwt Urban Outfitters Fish Bowl Tank Top Size  Medium | Poshmark",
@@ -3772,6 +3887,11 @@
    "t": "Urban Outfitters Nirvana Distressed Oversized T-Shirt",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Nirvana-TShirt-6afa02b756502b5d129647ad": {
+   "d": "2026-11-29",
+   "t": "Urban Outfitters - Nirvana T-Shirt",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Out-From-Under-First-Base-Seamless-Top-646da55a528015bb8c148847": {
    "d": "2026-11-10",
    "t": "Urban Outfitters | Tops | Urban Outfitters Out From Under First Base  Seamless Top | Poshmark",
@@ -3810,6 +3930,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Sardine-Hidden-Fish-Mug-Unused-69acc60ba9a4485e3f135fe9": {
    "d": "2026-11-08",
    "t": "Urban Outfitters | Dining | Urban Outfitters Sardine Hidden Fish Mug Unused  | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Short-Sleeve-TieFront-Tee-in-Rust-68cc73ccfe4c6831a3451ac7": {
+   "d": "2026-11-29",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Short Sleeve Tiefront Tee In  Rust | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Silver-Fuzzy-Crewneck-Sweater-6ab02398571a7ee8498db66a": {
@@ -3940,6 +4065,11 @@
   "https://poshmark.com/listing/Vintage-Yazbek-Rainbow-Mushroom-Graphic-TShirt-6a18ad763fd8e771ca7adcbd": {
    "d": "2026-11-24",
    "t": "Yazbek | Shirts | Vintage Yazbek Rainbow Mushroom Graphic Tshirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vintage-green-crocheted-white-daisy-shirt-5e81199ec4cd7e39ca50447b": {
+   "d": "2026-11-29",
+   "t": "Tops | Vintage Green Crocheted White Daisy Shirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Vintage-rare-Green-Lantern-pastel-knit-sweater-64f8aadefed51fa934e3d749": {
