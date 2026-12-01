@@ -1,9 +1,9 @@
 {
- "google_query_index": 5,
- "last_google_date": "2026-11-30",
- "last_lens_date": "2026-11-30",
- "last_poshmark_date": "2026-11-30",
- "last_run_date": "2026-11-30",
+ "google_query_index": 6,
+ "last_google_date": "2026-12-01",
+ "last_lens_date": "2026-12-01",
+ "last_poshmark_date": "2026-12-01",
+ "last_run_date": "2026-12-01",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 23,
+ "poshmark_query_index": 24,
  "seen": {
   "ebay:127439702780": {
    "d": "2026-11-11",
@@ -212,6 +212,11 @@
    "t": "Amazon.com: IBDRY Toddler Game Rainbow Parachute, Big Game Day Birthday  Party Team Building Game Rainbow Parachute (Siz",
    "v": "no"
   },
+  "https://amazon.com/Like-Get-High-Parachutist-Parachute/dp/B098KPQ71D": {
+   "d": "2026-12-01",
+   "t": "Amazon.com: Funny Skydiving Shirts I Like To Get High - Skydiver  Parachutist Skydive Parachute T-Shirt, Black, Small : ",
+   "v": "no"
+  },
   "https://amazon.com/Liquid-Blue-Grateful-Parachuting-T-Shirt/dp/B001SERZMI": {
    "d": "2026-11-13",
    "t": "Amazon.com: Liquid Blue Men's Grateful Dead Parachuting Bear Short Sleeve T- Shirt,Multi,Small : Clothing, Shoes & Jewel",
@@ -237,9 +242,19 @@
    "t": "Amazon.com: Funny Skydiver Gift Ideas Skydiving T-Shirt - Unisex-Adults,  Black, Small : Clothing, Shoes & Jewelry",
    "v": "no"
   },
+  "https://amazon.com/Skydiving-Shirt-Parachuting-T-Shirt-Skydiver/dp/B07BZ876N4": {
+   "d": "2026-12-01",
+   "t": "Amazon.com: Skydiving T Shirt Parachuting T-Shirt Skydive Tee Skydiver T- Shirt : Clothing, Shoes & Jewelry",
+   "v": "no"
+  },
   "https://amazon.com/Skydiving-Skydiver-Skydive-Parachuting-Premium/dp/B0D9YWSF4H": {
    "d": "2026-11-13",
    "t": "Skydiving Skydiver Skydive Parachuting Popart Premium Tri-blend T-Shirt :  Clothing, Shoes & Jewelry - Amazon.com",
+   "v": "no"
+  },
+  "https://amazon.com/TZLGMDER-Outdoor-Parachute-Birthday-Building/dp/B0DHCJLKQY": {
+   "d": "2026-12-01",
+   "t": "Amazon.com: TZLGMDER Group Outdoor Games Toddler Game Rainbow Parachute,  Big Game Day Birthday Party Team Building Game",
    "v": "no"
   },
   "https://amazon.com/Tee-Hunt-Sweatshirt-Freshwater-Fisherman/dp/B0D2YDYCXW": {
@@ -1252,6 +1267,11 @@
    "t": "Unisex Organic T-shirts Handmade Unicorn Acacia Wood Grain ...",
    "v": "no"
   },
+  "https://etsy.com/listing/4462254027/embroidered-goldfish-shirt-heisei-retro": {
+   "d": "2026-12-01",
+   "t": "Embroidered Goldfish Shirt, Heisei Retro, Juminocore, Frutiger Aero, Goldfish gift for her, fish shirt embroidered, cute",
+   "v": "no"
+  },
   "https://etsy.com/listing/4472257824/cute-goldfish-graphic-shirt-blub-blub": {
    "d": "2026-11-25",
    "t": "Cute Goldfish Graphic Shirt, Blub Blub Fish Shirt, Aquarium Lover Gift,  Funny Minimalist Pet Shirt, Whimsical Ocean Lif",
@@ -1285,6 +1305,11 @@
   "https://etsy.com/listing/4512286091/vtg-90s-fish-go-against-the-flow-tee-x": {
    "d": "2026-11-18",
    "t": "Vtg 90s FISH Go AGAINST the FLOW Tee X-large // White Cotton Texas Vacation  St. Edwards Padre Island Minimalist Street ",
+   "v": "no"
+  },
+  "https://etsy.com/listing/4515299298/comfort-colors-go-with-the-flow-goldfish": {
+   "d": "2026-12-01",
+   "t": "Comfort Colors\u00ae Go With the Flow Goldfish Shirt, Vintage Nature Magazine  Aesthetic Tee, Streetwear Graphic T-shirt, 90s",
    "v": "no"
   },
   "https://etsy.com/listing/4515725377/simple-butterfly-t-shirt-design-flower": {
@@ -1887,6 +1912,11 @@
    "t": "Festore (@festorefashion) \u2022 Facebook",
    "v": "no"
   },
+  "https://facebook.com/goldfishpuyallup/posts/did-you-know-that-one-of-the-many-perks-to-being-a-member-here-goldfish_puyallup/562947276615182": {
+   "d": "2026-12-01",
+   "t": "Did you know that one of the many perks to being a Member here  @goldfish_puyallup is that you can host your kiddos Birt",
+   "v": "no"
+  },
   "https://facebook.com/groups/234941887823937/posts/235927474392045": {
    "d": "2026-11-26",
    "t": "\u2764\ufe0fAdopted\u2764\ufe0f Name: Carla Green Position: Teacher Grade: Kindergarten  Subjects: all Years Teaching: 10 School: McDavid-Jo",
@@ -1935,6 +1965,11 @@
   "https://farfetch.com/jo/shopping/women/zimmermann-rebellion-print-short-sleeve-t-shirt-item-34390519.aspx": {
    "d": "2026-11-25",
    "t": "ZIMMERMANN Rebellion Print short-sleeve T-shirt | Pink ...",
+   "v": "no"
+  },
+  "https://farfetch.com/shopping/men/casablanca-rainbow-print-t-shirt-item-31349824.aspx": {
+   "d": "2026-12-01",
+   "t": "Casablanca rainbow-print T-shirt | Black | FARFETCH",
    "v": "no"
   },
   "https://fashionbrownie.com/page/2": {
@@ -2037,6 +2072,16 @@
    "t": "Rainbow Ryders Hot Air Balloon Co.",
    "v": "no"
   },
+  "https://goldfishswimschool.com/blog/2023-gift-finspiration": {
+   "d": "2026-12-01",
+   "t": "2023 Gift Finspiration | Goldfish Swim School",
+   "v": "no"
+  },
+  "https://goldfishswimschool.com/st-charles/programs/parties": {
+   "d": "2026-12-01",
+   "t": "Pool Birthday Parties in St. Charles, IL | Goldfish Swim School",
+   "v": "no"
+  },
   "https://goldfishswimschool.com/superior/programs/parties": {
    "d": "2026-11-25",
    "t": "Pool Parties in Superior, CO | Goldfish Swim School",
@@ -2065,6 +2110,11 @@
   "https://grailed.com/listings/98208945-casablanca-casablanca-short-sleeve-silk-shirt": {
    "d": "2026-11-22",
    "t": "Casablanca Casablanca Short-Sleeve Silk Shirt | Grailed",
+   "v": "no"
+  },
+  "https://halunahappynames.com/products/ballooning-personalised-t-shirt-2-14": {
+   "d": "2026-12-01",
+   "t": "Ballooning' personalised t-shirt ages 2\u201314 - Haluna Happy Names",
    "v": "no"
   },
   "https://holtrenfrew.com/p/20431582": {
@@ -2192,6 +2242,11 @@
    "t": "Our Queens Cake Tee \ud83c\udf82 \ud83c\udf08 \u2728 \u2601\ufe0f Available online now!",
    "v": "no"
   },
+  "https://instagram.com/p/DUlxtqlDGxr": {
+   "d": "2026-12-01",
+   "t": "We're officially welcoming TWO new balloons to the Rainbow Ryders family  \ud83c\udf88\ud83c\udf88 Whether you're team sunrise or sunset, our ",
+   "v": "no"
+  },
   "https://instagram.com/p/DWUevMDAWvx": {
    "d": "2026-11-13",
    "t": "Giant Rainbow Parachute and Balloon Ball Game @sarahssilks opening party \ud83c\udf08  So much joy \ud83d\udc9b",
@@ -2287,6 +2342,11 @@
    "t": "EDIT: The pattern is out now \ud83e\udd73 \ud83c\udf4bLEMONADE SWEATER TESTERS\ud83c\udf4b . My testers  smashed this out of the park once again! So so g",
    "v": "no"
   },
+  "https://instagram.com/p/DfSXl-5CVPw": {
+   "d": "2026-12-01",
+   "t": "\ud83c\udf08\ud83d\udc9c RECESS JUST GOT A WHOLE LOT MORE COLORFUL AT PRE! \ud83d\udc9b\ud83e\udd85 Who knew one  GIANT parachute could bring so many smiles?! \ud83d\ude02\ud83c\udf08 Th",
+   "v": "no"
+  },
   "https://instagram.com/p/DffVELamvuH": {
    "d": "2026-11-19",
    "t": "Bucket List Item: Sunrise Hot Sit Balloon Ride with the most spectacular  beautiful brilliant woman in the world\u2026\u2713 Rainb",
@@ -2300,6 +2360,11 @@
   "https://instagram.com/p/Dfxzc1Sj_NH": {
    "d": "2026-11-27",
    "t": "\ud83c\udf88\ud83c\udf05 RISE AND SOAR! HOT AIR BALLOON RIDES ARE COMING! \u2600\ufe0f\u2728 Experience the  magic of a sunrise over the beautiful Sonoran De",
+   "v": "no"
+  },
+  "https://instagram.com/p/DgNF8hKlQUo": {
+   "d": "2026-12-01",
+   "t": "\ud83c\udf88 This Thanksgiving, we have a lot to be grateful for! To every passenger  who has flown with us, every staff member who",
    "v": "no"
   },
   "https://instagram.com/popular/rainbow-ryders-hot-air-balloon-co-photos": {
@@ -2842,6 +2907,11 @@
    "t": "Urban Outfitters Shirts & Tops for Kids on Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/Urban_Outfitters-Women--color-Blue": {
+   "d": "2026-12-01",
+   "t": "Blue Urban Outfitters Clothing, Shoes & Accessories for Women on Sale up to  90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Urban_Outfitters-Women-Dresses-Midi": {
    "d": "2026-11-19",
    "t": "Urban Outfitters Midi Dresses for Women on Sale up to 90% Off: Poshmark",
@@ -2860,6 +2930,11 @@
   "https://poshmark.com/brand/Urban_Outfitters-Women-Sweaters-Shrugs_&_Ponchos--color-Pink": {
    "d": "2026-11-10",
    "t": "Urban Outfitters Pink Shrugs & Ponchos for Women on Sale up to 90% Off:  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Blouses": {
+   "d": "2026-12-01",
+   "t": "Urban Outfitters Blouses for Women on Sale up to 90% Off: Poshmark",
    "v": "no"
   },
   "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Tees___Short_Sleeve": {
@@ -3005,6 +3080,11 @@
   "https://poshmark.com/listing/BARANDA-Vtg-TanGold-Color-with-raised-Black-Paisley-Dots-Long-Sleeve-Blouse-6a451cfe243dae06e94a5c09": {
    "d": "2026-11-09",
    "t": "Baranda | Tops | Baranda Vtg Tangold Color With Raised Black Paisley Dots  Long Sleeve Blouse | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/BDG-Navy-Blue-Striped-Cardigan-Sweater-6aecc9175551aaeb8ec9bfb1": {
+   "d": "2026-12-01",
+   "t": "BDG | Sweaters | Bdg Navy Blue Striped Cardigan Sweater | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/BDG-Oversized-Plaid-ButtonUp-Shirt-in-Tan-Green-Cream-6a5cc928dc3b46ee9e2ec3a5": {
@@ -3737,6 +3817,11 @@
    "t": "Dresses | Plus Size Sleeveless Tie Shoulder Ruffle Straps Smocked Casual  Sundress | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Pola-Dot-DressUrban-Outfitters-Black-Dress-with-White-Collar-69fc2d5f9936d60f3ceb3583": {
+   "d": "2026-12-01",
+   "t": "Urban Outfitters | Dresses | Pola Dot Dressurban Outfitters Black Dress  With White Collar | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Prince-Purple-Rain-Black-Tshirt-Medium-660ee4c1038291e65246c8c9": {
    "d": "2026-11-08",
    "t": "Shirts | Prince Purple Rain Black Tshirt Medium | Poshmark",
@@ -3892,6 +3977,11 @@
    "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitter Jeans | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-BDG-Becca-Embroidered-Brushed-Knit-Oversized-Cardigan-NWT-6aba90ab7049a17c42bd40c7": {
+   "d": "2026-12-01",
+   "t": "BDG | Sweaters | Urban Outfitters Bdg Becca Embroidered Brushed Knit  Oversized Cardigan Nwt | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-BDG-Flannel-Shirt-XS-NWT-6ad183b38091efba4e9784e5": {
    "d": "2026-11-21",
    "t": "Urban Outfitters BDG Flannel Shirt * XS * NWT",
@@ -3955,6 +4045,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Hoodie-Sweatshirt-Tie-Dye-Iets-Frans-Mens-Size-Small-6a7c1681a1bf20acc1aaa8cd": {
    "d": "2026-11-08",
    "t": "Urban Outfitters | Shirts | Urban Outfitters Hoodie Sweatshirt Tie Dye Iets  Frans Mens Size Small | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Jana-Printed-Balloon-Cargo-Pants-Green-Plaid-Medium-NWT-651a1c208bb2e2ab23371db7": {
+   "d": "2026-12-01",
+   "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitters Jana Printed Balloon  Cargo Pants Green Plaid Medium Nwt | Poshm",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Kaylee-SplitAnkle-Gingham-Pant-6acd6d26b9dd7037411b275f": {
@@ -4100,6 +4195,11 @@
   "https://poshmark.com/listing/Urban-outfitter-Tee-Size-Small-6ac429787625b14b97b7e8b0": {
    "d": "2026-11-21",
    "t": "Urban Outfitters | Tops | Urban Outfitter Tee Size Small | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-outfitters-ROUND-White-Knit-Strapless-Crop-Top-6af2033a17a3c4ae2dafb444": {
+   "d": "2026-12-01",
+   "t": "Urban outfitters - ROUND White Knit Strapless Crop Top",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-outfitters-cold-shoulder-cross-halter-top-60b3a7126f6c91a87a760cd9": {
@@ -4322,6 +4422,11 @@
    "t": "Rainbow Ryders Blue T-Shirt | Shop Online",
    "v": "no"
   },
+  "https://rainbowryders.com/product/bucketlist-pin": {
+   "d": "2026-12-01",
+   "t": "Rainbow Ryders Bucketlist Lapel Pin | Shop Online",
+   "v": "no"
+  },
   "https://rainbowryders.com/product/kids-bucket-list-t-shirt": {
    "d": "2026-11-13",
    "t": "Rainbow Ryders Youth Bucket List T-Shirt | Shop Online",
@@ -4335,6 +4440,16 @@
   "https://rainbowryders.com/product/short-sleeve-bucket-list-t-shirt": {
    "d": "2026-11-09",
    "t": "Bucket List T-Shirt For Adults | Shop Online",
+   "v": "no"
+  },
+  "https://rainbowryders.com/product/shot-glass": {
+   "d": "2026-12-01",
+   "t": "Rainbow Ryders Hot Air Balloon Shot Glass | Shop Online",
+   "v": "no"
+  },
+  "https://reallygoodstuff.com/excellerations-brawny-tough-rainbow-parachute-6dia/p/169469": {
+   "d": "2026-12-01",
+   "t": "Excellerations Brawny Tough Rainbow Parachute - 6'dia",
    "v": "no"
   },
   "https://redbubble.com/shop/cover+art+mens-graphic-t-shirts": {
@@ -4472,6 +4587,11 @@
    "t": "Cowgirl Riding A Fish Tattoo Vintage T-shirt \u2013 ShawnCraft",
    "v": "no"
   },
+  "https://shein.com/Goldfish-Star-Print-Pattern-T-Shirt%2C-Plus-Size-Women%27s-Summer-Casual-Top%2C-Suitable-For-Summer-Vacation%2C-Beach%2C-Vacation%2C-Spring%2C-Mother%27s-Day%2C-Daily%2C-Wedding%2C-Beach%2C-Fitness%2C-Graduation%2C-Party%2C-Fashionable%2C-Spring-Top-p-433327003.html": {
+   "d": "2026-12-01",
+   "t": "Goldfish Star Print Pattern T-Shirt, Plus Size Women's Summer Casual Top,  Suitable For Summer Vacation, Beach, Vacation",
+   "v": "no"
+  },
   "https://shiekh.com/rare-peace-mangaverse-t-shirt-off-white-yellow-rt6024-ecru.html": {
    "d": "2026-11-08",
    "t": "RARE PEACE Mangaverse T-Shirt RT6024-ECRU - Shiekh",
@@ -4490,6 +4610,11 @@
   "https://shop.com/products/9081119572104/neon-dancing-robin-tee": {
    "d": "2026-11-27",
    "t": "Magnolia Pearl Clothing Neon Dancing Robin Tee - Shop",
+   "v": "no"
+  },
+  "https://shop.laurieberkner.com/products/lets-go-swimming-adult-t-shirt": {
+   "d": "2026-12-01",
+   "t": "Goldfish Adult T-Shirt \u2013 Laurie Berkner Band",
    "v": "no"
   },
   "https://shop.laurieberkner.com/products/lets-go-swimming-youth-t-shirt-1": {
@@ -4545,6 +4670,11 @@
   "https://sixthdimension.shop/product/do-re-mi-top": {
    "d": "2026-11-08",
    "t": "Do-Re-Mi Mesh Tee \u2013 sixthdimension.shop",
+   "v": "no"
+  },
+  "https://skydivesouthtexas.com/merch": {
+   "d": "2026-12-01",
+   "t": "Merch \u2014 Skydive South Texas",
    "v": "no"
   },
   "https://skydivingapparel.com/products/skydive-all-world-sky-brasil-unisex-tee": {
@@ -4620,6 +4750,11 @@
   "https://sunjournal.com/2009/08/16/sushi-flying-goldfish": {
    "d": "2026-11-15",
    "t": "Sushi, the flying goldfish",
+   "v": "no"
+  },
+  "https://supercrush.bandcamp.com/merch/goldfish-t-shirt": {
+   "d": "2026-12-01",
+   "t": "Goldfish T-shirt | Supercrush",
    "v": "no"
   },
   "https://susanjoypaul.com/2022/08/29/trains-pontoons-hot-air-balloons-hitch-a-ride-to-colorados-backcountry": {
@@ -5260,6 +5395,11 @@
   "https://youcustomizeit.com/p/Watercolor-Hot-Air-Balloons-Men-Crew-T-Shirt/366664": {
    "d": "2026-11-09",
    "t": "Custom Watercolor Hot Air Balloons Men's Crew T-Shirt | YouCustomizeIt",
+   "v": "no"
+  },
+  "https://zazzle.com/funny+skydiving+tshirts": {
+   "d": "2026-12-01",
+   "t": "Funny Skydiving T-Shirts & T-Shirt Designs | Zazzle",
    "v": "no"
   },
   "https://zumiez.com/ngorder-pink-floyd-pink-vintage-wash-t-shirt.html": {
