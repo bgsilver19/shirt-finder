@@ -1,9 +1,9 @@
 {
- "google_query_index": 6,
- "last_google_date": "2026-12-01",
- "last_lens_date": "2026-12-01",
- "last_poshmark_date": "2026-12-01",
- "last_run_date": "2026-12-01",
+ "google_query_index": 1,
+ "last_google_date": "2026-12-02",
+ "last_lens_date": "2026-12-02",
+ "last_poshmark_date": "2026-12-02",
+ "last_run_date": "2026-12-02",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 24,
+ "poshmark_query_index": 25,
  "seen": {
   "ebay:127439702780": {
    "d": "2026-11-11",
@@ -1642,6 +1642,11 @@
    "t": "Pipsticks - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/pj_pants_y2k": {
+   "d": "2026-12-02",
+   "t": "Pj Pants Y2k - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/ragdoll_cat_shirts": {
    "d": "2026-11-11",
    "t": "Ragdoll Cat Shirts - Etsy",
@@ -1735,6 +1740,11 @@
   "https://etsy.com/market/vintage_urban_outfitters_tee": {
    "d": "2026-11-12",
    "t": "Vintage Urban Outfitters Tee - Etsy - Page 6",
+   "v": "no"
+  },
+  "https://etsy.com/market/weird_funny_goofy": {
+   "d": "2026-12-02",
+   "t": "Weird Funny Goofy - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/y2k_beach_shirt": {
@@ -1872,6 +1882,16 @@
    "t": "NWT V.i.n.e.y.a.r.d V.i.n.e.s t-shirt for sale",
    "v": "no"
   },
+  "https://facebook.com/BuzzFeedFirstOfAll/posts/if-you-dont-know-what-to-get-someone-consider-these-49-crowd-pleasing-gifts-read/1691471956103698": {
+   "d": "2026-12-02",
+   "t": "If You Don't Know What To Get Someone, Consider These 49 Crowd-Pleasing  Gifts Read more",
+   "v": "no"
+  },
+  "https://facebook.com/MossEndGardenVillage/videos/looking-for-your-next-family-day-out-we-think-you-may-have-just-found-it-with-fr/1559477145810701": {
+   "d": "2026-12-02",
+   "t": "Looking for your next family day out? \ud83d\ude09 We think you may have just found  it!, With FREE entry and plenty of FREE parkin",
+   "v": "no"
+  },
   "https://facebook.com/OvertheRainbowhotairballoonrides": {
    "d": "2026-11-27",
    "t": "Hot Air Balloon Rides Seattle-Over the Rainbow | Woodinville WA",
@@ -1940,6 +1960,16 @@
   "https://facebook.com/groups/980789649533906/posts/987187122227492": {
    "d": "2026-11-26",
    "t": "Karli Shuck plans to attend UC for Political Science. Favorite Snacks:  Pretzels, goldfish crackers, slim jims, beef jer",
+   "v": "no"
+  },
+  "https://facebook.com/tarraq/videos/tomorrow-is-918-day-tulsa-get-out-and-celebrate-our-city-%EF%B8%8Fvisit-tulsa-there-are-/1052124397587174": {
+   "d": "2026-12-02",
+   "t": "918 Day Festival & Events in Tulsa: Celebrate Local This Weekend",
+   "v": "no"
+  },
+  "https://facebook.com/templeu/videos/happy-halloween-what-was-your-favorite-costume/1128497346443702": {
+   "d": "2026-12-02",
+   "t": "Temple University Students Share Halloween Costume Ideas on Campus",
    "v": "no"
   },
   "https://factory.jcrew.com/p/boys/categories/clothing/tees-and-polos/graphics/boys-rainbow-trout-graphic-tee/CG841": {
@@ -2407,6 +2437,11 @@
    "t": "Seven Days, June 19, 2019 by Seven Days - Issuu",
    "v": "no"
   },
+  "https://issuu.com/gmgproduction/docs/2016-01-17_-_las_vegas_magazine": {
+   "d": "2026-12-02",
+   "t": "2016-01-17 - Las Vegas Magazine by Greenspun Media Group - Issuu",
+   "v": "no"
+  },
   "https://issuu.com/gmgproduction/docs/2016-06-12_-_las_vegas_magazine": {
    "d": "2026-11-26",
    "t": "2016-06-12 - Las Vegas Magazine by Greenspun Media Group - Issuu",
@@ -2427,6 +2462,11 @@
    "t": "Issuu",
    "v": "no"
   },
+  "https://issuu.com/paxpanther/docs/2015_yearbook": {
+   "d": "2026-12-02",
+   "t": "2015 Woodside Priory School Yearbook by Woodside Priory School - Issuu",
+   "v": "no"
+  },
   "https://issuu.com/scng/docs/boc21": {
    "d": "2026-11-08",
    "t": "2021 Best of OC by Southern California News Group Special Sections - Issuu",
@@ -2445,6 +2485,11 @@
   "https://issuu.com/totallicensing/docs/total_licensing_australia_18": {
    "d": "2026-11-20",
    "t": "Total Licensing Australia 2018 by Total Licensing - Issuu",
+   "v": "no"
+  },
+  "https://issuu.com/totallicensing/docs/total_licensing_spring_2018": {
+   "d": "2026-12-02",
+   "t": "Total Licensing Spring 2018 by Total Licensing - Issuu",
    "v": "no"
   },
   "https://isthmus.com/news/cover-story/good-eye-curated-vintage-stores-are-more-than-thrifting": {
@@ -2470,6 +2515,11 @@
   "https://jing-shop.com/en/sure-shirts/10799-no-time-t-shirt-size-l-stonewashed.html": {
    "d": "2026-11-08",
    "t": "No Time\" T-shirt Size L Stonewashed",
+   "v": "no"
+  },
+  "https://katia.com/EN/patterns-autumn-winter-woman-sweater-7533-1.html": {
+   "d": "2026-12-02",
+   "t": "Sweater - Woman - Autumn / Winter - models & patterns | Katia.com",
    "v": "no"
   },
   "https://krushlife.com/products/mens-bb-skycity-ss-knit-oversized-winter-white": {
@@ -2727,6 +2777,11 @@
    "t": "Leveret Sale & Clearance Under $50 | Nordstrom",
    "v": "no"
   },
+  "https://nordstrom.com/browse/sale/women": {
+   "d": "2026-12-02",
+   "t": "Women's Alex and Ani Deals, Sale & Clearance | Nordstrom",
+   "v": "no"
+  },
   "https://nordstrom.com/browse/women": {
    "d": "2026-11-10",
    "t": "Women's BDG Urban Outfitters Clothing, Shoes, & Accessories | Nordstrom",
@@ -2790,6 +2845,11 @@
   "https://nowbestshirt.com/product/what-am-i-even-doing-here-hot-air-balloon-trout-shirt": {
    "d": "2026-11-09",
    "t": "What Am I Even Doing Here Hot Air Balloon Trout shirt",
+   "v": "no"
+  },
+  "https://opalandjuneshop.com/collections/science-teacher-tee-shirt": {
+   "d": "2026-12-02",
+   "t": "Science Teacher Tee Shirt \u2013 Opal and June",
    "v": "no"
   },
   "https://opalandjuneshop.com/collections/tees-more": {
@@ -3060,6 +3120,11 @@
   "https://poshmark.com/listing/Adora-Sweater-Vest-Taupe-SM-NWT-6ad551ec7e97496a11f620d7": {
    "d": "2026-11-10",
    "t": "ADORA | Sweaters | Adora Sweater Vest Taupe Sm Nwt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Aero-Seriously-Soft-Tie-Dye-Girl-Tee-6423bda287a2f5f1dd693566": {
+   "d": "2026-12-02",
+   "t": "Aeropostale | Tops | Aero Seriously Soft Tie Dye Girl Tee | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Aeropostale-Womans-Boyfriend-Fit-Button-Up-Western-Shirt-Blue-Green-Size-S-6ae7714c353f0a442f0a294b": {
@@ -3482,6 +3547,11 @@
    "t": "nla | Tops | Laguna Beach Floral Fitted Short Sleeve Tee White And Green  Ombre | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Led-Zeppelin-Graphic-Urban-Outfitters-6a4fbd604206447305212da0": {
+   "d": "2026-12-02",
+   "t": "Urban Outfitters | Tops | Led Zeppelin Graphic Urban Outfitters | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Life-Is-Good-Blue-Graphic-Crusher-Tee-with-Americana-Accents-6ad199a805ce57559c49bb0e": {
    "d": "2026-11-30",
    "t": "Life Is Good | Shirts | Life Is Good Blue Graphic Crusher Tee With  Americana Accents | Poshmark",
@@ -3615,6 +3685,11 @@
   "https://poshmark.com/listing/NARUTO-SHIPPUDEN-COLLECTION-Nine-Tail-Fox-Biju-Tailed-Beast-Size-Medium-67ebc985d47be587529711ef": {
    "d": "2026-11-11",
    "t": "Naruto Shippuden Collection | Tops | Naruto Shippuden Collection Nine Tail  Fox Biju Tailed Beast Size Medium | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/NATURAL-LIFE-Lily-Cotton-Blue-Polka-Dot-Floral-Short-Sleeve-Tee-6af33c7a24cc87b26c6ae6f0": {
+   "d": "2026-12-02",
+   "t": "NATURAL LIFE | Tops | Natural Life Lily Cotton Blue Polka Dot Floral Short  Sleeve Tee | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/NEW-100-cotton-striped-top-674e3dcdcc58c42d65c0d024": {
@@ -3775,6 +3850,11 @@
   "https://poshmark.com/listing/Penn-state-Nittany-lion-ears-65cb982d8634cb9d159dd81c": {
    "d": "2026-11-09",
    "t": "Accessories | Penn State Nittany Lion Ears | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Per-SeptionNavy-and-White-Geometric-Pattern-Womens-Top-Size-3X-6901833f2c9e44d391e096ef": {
+   "d": "2026-12-02",
+   "t": "Per Seption | Tops | Per Septionnavy And White Geometric Pattern Womens Top  Size 3x | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Philosophy-Dark-Green-Short-Sleeve-Tee-with-Cream-Skeleton-Graphic-6abb34ad13a64774ab56c209": {
@@ -3992,6 +4072,11 @@
    "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitters Balloon Cargo  Parachute Pants Size 2 In Cream | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Beauty-Chaos-Koi-Fish-Oversized-Tee-Size-Small-Streetwear-6b08c0f124cc87a5a67dc44c": {
+   "d": "2026-12-02",
+   "t": "di2ponv0v5otw.cloudfront.net/posts/2026/11/26/6b08...",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Black-ButtonUp-Top-6ad7eea671a0035527eff050": {
    "d": "2026-11-08",
    "t": "Urban Outfitters | Tops | Urban Outfitters Black Buttonup Top | Poshmark",
@@ -4000,6 +4085,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Blue-Crewneck-with-Yellow-Floral-Embroidery-6a690fcbb09b7c968fa616b2": {
    "d": "2026-11-20",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Blue Crewneck With Yellow  Floral Embroidery | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Blue-and-Pink-Short-Sleeve-Tee-67df04a21df63603ad74f0a8": {
+   "d": "2026-12-02",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Blue And Pink Short Sleeve Tee |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Carol-Space-Dye-Pullover-Sweater-Puff-Sleeve-Size-L-64d92ced4bc6555d05c01f5d": {
@@ -4020,6 +4110,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Dark-Navy-Ribbed-VNeck-Crew-Sweater-6aac1c3fadedd1ab413ce2ca": {
    "d": "2026-11-08",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Dark Navy Ribbed Vneck Crew  Sweater | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Def-Leppard-Graphic-T-Shirt-632355cd91e053edd8ef091d": {
+   "d": "2026-12-02",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Def Leppard Graphic T Shirt |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Ecote-Linen-ALine-Strapless-Top-650b6a5052eee1d7aa713c61": {
@@ -4682,6 +4777,11 @@
    "t": "Skydive Around - BRAZIL - Unisex Tee - \u2013 Skydiving Apparel\u2122",
    "v": "no"
   },
+  "https://spiritualgangster.com/products/cwkw104-mulm-zoe-cardigan": {
+   "d": "2026-12-02",
+   "t": "Spiritual Gangster | Zoe Button Up Cardigan - Size XS",
+   "v": "no"
+  },
   "https://ssense.com/en-mx/men/product/vivienne-westwood/multicolor-peru-t-shirt/19324221": {
    "d": "2026-11-25",
    "t": "Vivienne Westwood: Multicolor Peru T-shirt | SSENSE Mexico",
@@ -4730,6 +4830,11 @@
   "https://ssww.com/item/30-institutional-play-parachute-W4934": {
    "d": "2026-11-25",
    "t": "Buy 30' Institutional, Play Parachute at S&S Worldwide",
+   "v": "no"
+  },
+  "https://stars.library.ucf.edu/cgi/viewcontent.cgi": {
+   "d": "2026-12-02",
+   "t": "In Double Exile: A Memoir",
    "v": "no"
   },
   "https://store.prince.com/products/around-the-world-in-a-day-balloon-boy-tshirt-cloud": {
@@ -4942,6 +5047,11 @@
    "t": "IKIGAI Koi Fish Mens Tee - BROWN - S | Tillys",
    "v": "no"
   },
+  "https://tillys.com/product/peanuts-bonjour-balloon-unisex-kids-tee/50528522104.html": {
+   "d": "2026-12-02",
+   "t": "PEANUTS Bonjour Balloon Unisex Kids Tee - LIGHT BLUE - L | Tillys",
+   "v": "no"
+  },
   "https://tillys.com/product/quiksilver-two-thousand-mens-heavyweight-tee/53582342901.html": {
    "d": "2026-11-24",
    "t": "Quiksilver Two Thousand Short Sleeve T-Shirt, Mens, M, Sand",
@@ -5092,6 +5202,11 @@
    "t": "14,000 Things To Be Happy About By Barbara Ann Kipfer | Urban Outfitters",
    "v": "no"
   },
+  "https://urbanoutfitters.com/shop/allsaints-chromium-graphic-tee": {
+   "d": "2026-12-02",
+   "t": "AllSaints Chromium Graphic Tee | Urban Outfitters",
+   "v": "no"
+  },
   "https://urbanoutfitters.com/shop/and-here-we-are-reel-good-birthday-card": {
    "d": "2026-11-22",
    "t": "And Here We Are Reel Good Birthday Card | Urban Outfitters",
@@ -5177,6 +5292,11 @@
    "t": "UO Rainbow Stripe Short Sleeve Button-Down Shirt | Urban Outfitters",
    "v": "no"
   },
+  "https://urbanoutfitters.com/shop/upside-michigan-state-spartans-oversized-tee": {
+   "d": "2026-12-02",
+   "t": "Upside Michigan State Spartans Oversized Tee",
+   "v": "no"
+  },
   "https://urbanoutfitters.com/shop/vintage-1985-flintstones-university-of-bedrock-tee": {
    "d": "2026-11-14",
    "t": "Vintage 1985 Flintstones University of Bedrock Tee | Urban Outfitters",
@@ -5195,6 +5315,11 @@
   "https://urbanoutfitters.com/shop/vintage-buddy-fish-tee": {
    "d": "2026-11-18",
    "t": "Vintage Buddy Fish Tee | Urban Outfitters",
+   "v": "no"
+  },
+  "https://urbanoutfitters.com/shop/vintage-dodgers-champ-tee": {
+   "d": "2026-12-02",
+   "t": "Vintage Dodgers Champ Tee | Urban Outfitters",
    "v": "no"
   },
   "https://urbanoutfitters.com/shop/vintage-fish-tee2": {
@@ -5340,6 +5465,11 @@
   "https://walmart.com/tp/sesame-street-clothing": {
    "d": "2026-11-14",
    "t": "Sesame Street Clothing for Kids and Adults",
+   "v": "no"
+  },
+  "https://wearneutralground.com/products/free-falling-rainbow-knit-cardigan-in-paradise": {
+   "d": "2026-12-02",
+   "t": "Free Falling Rainbow Knit Cardigan in Paradise l Neutral Ground XL",
    "v": "no"
   },
   "https://whatthefin.com/products/brook-trout-long-sleeve-tee": {
