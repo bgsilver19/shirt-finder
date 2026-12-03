@@ -1,9 +1,9 @@
 {
- "google_query_index": 1,
- "last_google_date": "2026-12-02",
- "last_lens_date": "2026-12-02",
- "last_poshmark_date": "2026-12-02",
- "last_run_date": "2026-12-02",
+ "google_query_index": 2,
+ "last_google_date": "2026-12-03",
+ "last_lens_date": "2026-12-03",
+ "last_poshmark_date": "2026-12-03",
+ "last_run_date": "2026-12-03",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 25,
+ "poshmark_query_index": 26,
  "seen": {
   "ebay:127439702780": {
    "d": "2026-11-11",
@@ -35,6 +35,11 @@
   "ebay:186108542543": {
    "d": "2026-11-20",
    "t": "FRUIT OF THE LOOM GIRLS KIDS PINK Urban Air Adventure Park COTTON Tshirt  SIZE S | eBay",
+   "v": "no"
+  },
+  "ebay:196374210810": {
+   "d": "2026-12-03",
+   "t": "Sportswear Originals Psychedelic Art Woman Water Yacht Boat ...",
    "v": "no"
   },
   "ebay:226111066412": {
@@ -55,6 +60,11 @@
   "ebay:266886312061": {
    "d": "2026-11-10",
    "t": "Future State Urban Outfitters Flower Chart T-Shirt Women's Size S | eBay",
+   "v": "no"
+  },
+  "ebay:277872495615": {
+   "d": "2026-12-03",
+   "t": "Vintage Chameleon Glass Buzz Parker Kind Design shirt Tee ...",
    "v": "no"
   },
   "ebay:287269922230": {
@@ -120,6 +130,11 @@
   "https://abercrombie.com/shop/us/kids/p/easy-crew-sweater-63590319": {
    "d": "2026-11-14",
    "t": "girls easy crew sweater in pink stripe | size 9/10 | abercrombie kids",
+   "v": "no"
+  },
+  "https://abra-melin.com/artwork/store/artwear/art-shirts/projection-shirt-mens": {
+   "d": "2026-12-03",
+   "t": "Projection Shirt, Men's - Psychedelic Art by Jeremy Lampkin",
    "v": "no"
   },
   "https://acorn-onlinestore.com/products/4ad19g94": {
@@ -337,6 +352,11 @@
    "t": "Men's Short Sleeve Shirt with Pocket \u2013 Balloon Dog Apparel",
    "v": "no"
   },
+  "https://balloonfiesta.com/experience-the-fiesta/balloon-rides": {
+   "d": "2026-12-03",
+   "t": "Balloon Rides at Balloon Fiesta - See Albuquerque from the Sky",
+   "v": "no"
+  },
   "https://barnowlseattle.com/products/vintage-ray-troll-twist-and-trout-tee-sz-l-vintage-fishing-tee-seattle-barn-owl-vintage": {
    "d": "2026-11-12",
    "t": "Vintage Ray Troll Twist and Trout Tee SZ L | Vintage Fishing Tee Seatt \u2013  The Barn Owl Vintage Goods",
@@ -412,6 +432,11 @@
    "t": "Vanishing Food Chains That Defined Our Childhoods",
    "v": "no"
   },
+  "https://capsule.nyc/products/surf-trip": {
+   "d": "2026-12-03",
+   "t": "Casablanca Surf Trip Tie Dye Tee | Capsule NYC",
+   "v": "no"
+  },
   "https://casablancaparis.com/collections/mens-t-shirts": {
    "d": "2026-11-15",
    "t": "Men's Designer T-shirts | Casablanca Paris",
@@ -467,6 +492,11 @@
    "t": "Original 1960s Tie Dye American Target BVD T-Shirt ...",
    "v": "no"
   },
+  "https://confettipebbles.com": {
+   "d": "2026-12-03",
+   "t": "Private Hot Air Balloon Rides in Utah | St. George | Confetti",
+   "v": "no"
+  },
   "https://confettipebbles.com/ride-packages": {
    "d": "2026-11-15",
    "t": "Private Hot Air Balloon Rides in St. George, Utah | Confetti Hot Air  Balloons",
@@ -490,6 +520,11 @@
   "https://creativesoul.com/products/billionaire-boys-club-news-ss-knit-oversize-tee": {
    "d": "2026-11-08",
    "t": "Billionaire Boys Club News SS Knit (Oversize Fit) | Creative ...",
+   "v": "no"
+  },
+  "https://curbsideclothing.com/babylon-multicolor-on-mens-t-shirt": {
+   "d": "2026-12-03",
+   "t": "Babylon - Multicolor on Mens T Shirt - Curbside Clothing",
    "v": "no"
   },
   "https://depop.com/beetroot_printmaking": {
@@ -1000,6 +1035,11 @@
   "https://etsy.com/listing/1530021211/neon-vibrant-dirt-bike-bundle-of-5-png": {
    "d": "2026-11-19",
    "t": "Neon Vibrant Dirt Bike, Bundle of 5 PNG Files for Wall Art, Digital Prints, T-Shirt Designs, and Tumbler Sublimation",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1565891973/mickey-harts-grateful-dead-rolling": {
+   "d": "2026-12-03",
+   "t": "Mickey Hart's (grateful Dead) Rolling Thunder 1974 Vintage ...",
    "v": "no"
   },
   "https://etsy.com/listing/1574355257/600-t-shirt-sublimation-designs-jersey": {
@@ -2007,6 +2047,11 @@
    "t": "The Fashion Brownie",
    "v": "no"
   },
+  "https://feature.com/products/casablanca-printed-swim-open-collar-shirt-psychedelic-nirvana": {
+   "d": "2026-12-03",
+   "t": "Printed Swim Open Collar Shirt - Psychedelic Nirvana \u2013 Feature",
+   "v": "no"
+  },
   "https://feature.com/products/casablanca-surf-trip-printed-oversized-t-shirt-tie-dye": {
    "d": "2026-11-08",
    "t": "Surf Trip Printed Oversized T-Shirt - Tie Dye \u2013 Feature",
@@ -2020,6 +2065,16 @@
   "https://feverup.com/m/689207": {
    "d": "2026-11-27",
    "t": "Phoenix: Guided Sunrise Hot Air Balloon Ride (Phoenix) Tickets | Fever",
+   "v": "no"
+  },
+  "https://feverup.com/m/689208": {
+   "d": "2026-12-03",
+   "t": "Phoenix: Guided Sunset Hot Air Balloon Ride (Phoenix) Tickets | Fever",
+   "v": "no"
+  },
+  "https://fineartamerica.com/featured/sunglass-dude-hot-air-balloon-kelly-mac-neill.html": {
+   "d": "2026-12-03",
+   "t": "Sunglass Dude Hot Air Balloon Photograph by Kelly Mac Neill - Fine Art  America",
    "v": "no"
   },
   "https://flysandguides.com/product/rainbow-trout-artist-series-t-shirt-next-level-apparel": {
@@ -2097,6 +2152,11 @@
    "t": "Rainbow Hawaiian Shirt \u2013 Psychedelic Summer Vacation Outfit ...",
    "v": "no"
   },
+  "https://gohebervalley.com/hot-air-balloons": {
+   "d": "2026-12-03",
+   "t": "Hot Air Balloon Rides - Heber Valley",
+   "v": "no"
+  },
   "https://gohebervalley.com/rainbow-ryders-hot-air-balloon-co": {
    "d": "2026-11-09",
    "t": "Rainbow Ryders Hot Air Balloon Co.",
@@ -2140,6 +2200,11 @@
   "https://grailed.com/listings/98208945-casablanca-casablanca-short-sleeve-silk-shirt": {
    "d": "2026-11-22",
    "t": "Casablanca Casablanca Short-Sleeve Silk Shirt | Grailed",
+   "v": "no"
+  },
+  "https://grassrootscalifornia.com/products/introspective-projections-chakra-flower-t-shirt": {
+   "d": "2026-12-03",
+   "t": "Introspective Projections Chakra Flower T Shirt \u2013 Grassroots ...",
    "v": "no"
   },
   "https://halunahappynames.com/products/ballooning-personalised-t-shirt-2-14": {
@@ -2497,6 +2562,11 @@
    "t": "Good eye! - Isthmus | Madison, Wisconsin",
    "v": "no"
   },
+  "https://istockphoto.com/illustrations/man-in-hot-air-balloon-basket": {
+   "d": "2026-12-03",
+   "t": "220+ Man In Hot Air Balloon Basket Illustrations - iStock",
+   "v": "no"
+  },
   "https://istockphoto.com/illustrations/rainbow-parachute": {
    "d": "2026-11-13",
    "t": "110+ Rainbow Parachute Illustrations - iStock",
@@ -2515,6 +2585,11 @@
   "https://jing-shop.com/en/sure-shirts/10799-no-time-t-shirt-size-l-stonewashed.html": {
    "d": "2026-11-08",
    "t": "No Time\" T-shirt Size L Stonewashed",
+   "v": "no"
+  },
+  "https://karmaloop.com/product/rare-peace-mangaverse-t-shirt-rt6024-ecru": {
+   "d": "2026-12-03",
+   "t": "RARE PEACE Mangaverse T-Shirt RT6024-ECRU - Karmaloop",
    "v": "no"
   },
   "https://katia.com/EN/patterns-autumn-winter-woman-sweater-7533-1.html": {
@@ -2600,6 +2675,11 @@
   "https://magnoliapearl.com/products/la-rosa-tee-moonlight": {
    "d": "2026-11-16",
    "t": "La Rosa Tee \u2013 Magnolia Pearl Clothing",
+   "v": "no"
+  },
+  "https://magnoliapearl.com/products/ode-to-anna-tee": {
+   "d": "2026-12-03",
+   "t": "Ode To Anna Tee \u2013 Magnolia Pearl Clothing",
    "v": "no"
   },
   "https://magnoliapearl.com/products/through-endless-skies-t-kiss-molly": {
@@ -2887,6 +2967,11 @@
    "t": "Drippy Fish T-Shirt \u2013 Parachute Fishing Company",
    "v": "no"
   },
+  "https://paradoxworn.com/products/vintage-flying-saucer-washed-t-shirt-para260700341-1": {
+   "d": "2026-12-03",
+   "t": "Vintage Flying Saucer Washed T-Shirt \u2013 paradoxworn",
+   "v": "no"
+  },
   "https://parkrecord.com/2025/07/08/world-renowned-pilot-leads-rainbow-ryders-on-sunrise-hot-air-balloon-flights": {
    "d": "2026-11-21",
    "t": "World-renowned pilot leads Rainbow Ryders on sunrise hot air balloon  flights - Park Record",
@@ -2930,6 +3015,11 @@
   "https://phoenixwithkids.net/hot-air-balloon-ride-rainbow-ryders": {
    "d": "2026-11-09",
    "t": "Hot Air Balloon Ride With Rainbow Ryders - Phoenix With Kids",
+   "v": "no"
+  },
+  "https://photos.com/featured/rainbow-stripes-on-hot-air-balloon-gail-shotlander.html": {
+   "d": "2026-12-03",
+   "t": "Rainbow Stripes On Hot Air Balloon Metal Print by Gail Shotlander -  Photos.com",
    "v": "no"
   },
   "https://pinterest.com/pin/skydiving-tshirts-tshirt-designs--615726580292942513": {
@@ -3130,6 +3220,11 @@
   "https://poshmark.com/listing/Aeropostale-Womans-Boyfriend-Fit-Button-Up-Western-Shirt-Blue-Green-Size-S-6ae7714c353f0a442f0a294b": {
    "d": "2026-11-26",
    "t": "Aeropostale | Tops | Aeropostale Womans Boyfriend Fit Button Upwestern Shirt  Blue Green Size S | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Alab-Ramen-tee-size-M-639287bf678c3a89a5cf2f1f": {
+   "d": "2026-12-03",
+   "t": "A.Lab | Shirts | Alab Ramen Tee Size M | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Altard-State-Fuzzy-Cropped-Crewneck-Sweater-in-Beige-6a13789624b20b14ba2583d1": {
@@ -4012,6 +4107,11 @@
    "t": "MAD Engine | Shirts | Team Pride Rainbow Stripe Mens Tank Top Gay Pride Nwt  Size Xs | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Trader-Joes-Crew-Member-Shirt-620b3849f9c3825b67c44060": {
+   "d": "2026-12-03",
+   "t": "Trader Joe's | Tops | Trader Joes Crew Member Shirt | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/UA-Como-Vintage-Blue-Crushed-Velvet-Long-Sleeve-Cut-Out-Blouse-Small-6ad59a773869370fd996b959": {
    "d": "2026-11-16",
    "t": "Vintage | Tops | Ua Como Vintage Blue Crushed Velvet Long Sleeve Cut Out  Blouse Small | Poshmark",
@@ -4057,6 +4157,11 @@
    "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitter Jeans | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Audrey-OrangeGreen-Floral-Mini-Dress-6aee57958925d3f2956e60e9": {
+   "d": "2026-12-03",
+   "t": "Urban Outfitters | Dresses | Urban Outfitters Audrey Orangegreen Floral  Mini Dress | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-BDG-Becca-Embroidered-Brushed-Knit-Oversized-Cardigan-NWT-6aba90ab7049a17c42bd40c7": {
    "d": "2026-12-01",
    "t": "BDG | Sweaters | Urban Outfitters Bdg Becca Embroidered Brushed Knit  Oversized Cardigan Nwt | Poshmark",
@@ -4095,6 +4200,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Carol-Space-Dye-Pullover-Sweater-Puff-Sleeve-Size-L-64d92ced4bc6555d05c01f5d": {
    "d": "2026-11-10",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Carol Space Dye Pullover  Sweater Puff Sleeve Size L | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Coral-Halter-Mini-Dress-6af5f6b6260ae247899a8db7": {
+   "d": "2026-12-03",
+   "t": "Urban Outfitters | Dresses | Urban Outfitters Coral Halter Mini Dress |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Cream-Cable-Knit-Sweater-6884fcaa7ac629e429d679a4": {
@@ -4622,6 +4732,11 @@
    "t": "CASABLANCA Nature's Teacher Silk Shirt | Casablanca Paris ...",
    "v": "no"
   },
+  "https://reversible.com/user/kimura/listings/other-designers-vintage-art-t-shirt-full-print-design-343400833": {
+   "d": "2026-12-03",
+   "t": "Other Designers Vintage Art t shirt full print design ...",
+   "v": "no"
+  },
   "https://revolution.eu/collections/t-shirts": {
    "d": "2026-11-20",
    "t": "Revolution \u2192 T-Shirts \u2013 Revolution.eu",
@@ -4700,6 +4815,11 @@
   "https://shop.com/m/usaesscapelife": {
    "d": "2026-11-18",
    "t": "usaesscapelife - Shop",
+   "v": "no"
+  },
+  "https://shop.com/products/8436667810076/lost-in-transition-mens-t-shirt": {
+   "d": "2026-12-03",
+   "t": "All Around Artsy Fashion \"Lost In Transition\" - Men's T ...",
    "v": "no"
   },
   "https://shop.com/products/9081119572104/neon-dancing-robin-tee": {
@@ -5342,6 +5462,11 @@
    "t": "AUHILL Linen Shirts for Women Fish Print Blouses Casual Flowy Shirts Long  Sleeve Floral Tops Vintage Sardines Art Print",
    "v": "no"
   },
+  "https://us.shein.com/18Hot-Air-Balloon-Ride-Festival-Hot-Air-Ballooning-T-Shirt-p-393685596.html": {
+   "d": "2026-12-03",
+   "t": "18Hot Air Balloon Ride Festival Hot Air Ballooning T-Shirt. | SHEIN USA",
+   "v": "no"
+  },
   "https://us.shein.com/Cowboy-Riding-Rainbow-Trout-T-Shirt-Genuine-Shirts-Cowboy-Fishing-Club-Rodeo-Graphic-Tee-p-514035292.html": {
    "d": "2026-11-24",
    "t": "Cowboy Riding Rainbow Trout T-Shirt | Genuine Shirts | Cowboy Fishing Club  Rodeo Graphic Tee | SHEIN USA",
@@ -5360,6 +5485,11 @@
   "https://us.shein.com/Starry-Sky-Cats-Catching-Fish-Washed-Graphic-T-Shirt-Minimal-Line-Art-Kitten-Print-Gift-For-Cat-Lovers-Night-Sky-Fans2026-p-522237392.html": {
    "d": "2026-11-10",
    "t": "Starry Sky Cats Catching Fish Washed Graphic T-Shirt, Minimal Line Art  Kitten Print, Gift For Cat Lovers & Night Sky Fa",
+   "v": "no"
+  },
+  "https://usa.spell.co/products/silver-spring-tee-vintage-cream": {
+   "d": "2026-12-03",
+   "t": "Silver Spring Tee \u2013 SPELL - USA",
    "v": "no"
   },
   "https://viator.com/tours/Colorado-Springs/Colorado-Springs-Sunrise-Balloon-Ride/d22201-34641P1": {
@@ -5395,6 +5525,11 @@
   "https://visitalbuquerque.org/listing/rainbow-ryders-inc-%C2%AE-hot-air-balloon-ride-co/194": {
    "d": "2026-11-09",
    "t": "Rainbow Ryders, Inc.\u00ae - Hot Air Balloon Ride Co.",
+   "v": "no"
+  },
+  "https://visitchandler.com/listing/rainbow-ryders/964": {
+   "d": "2026-12-03",
+   "t": "Rainbow Ryders",
    "v": "no"
   },
   "https://visitchandler.com/things-to-do/outdoor-recreation/hot-air-ballooning": {
