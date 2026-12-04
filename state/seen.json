@@ -1,9 +1,9 @@
 {
- "google_query_index": 2,
- "last_google_date": "2026-12-03",
- "last_lens_date": "2026-12-03",
- "last_poshmark_date": "2026-12-03",
- "last_run_date": "2026-12-03",
+ "google_query_index": 3,
+ "last_google_date": "2026-12-04",
+ "last_lens_date": "2026-12-04",
+ "last_poshmark_date": "2026-12-04",
+ "last_run_date": "2026-12-04",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 26,
+ "poshmark_query_index": 27,
  "seen": {
   "ebay:124962231290": {
    "d": "2026-12-03",
@@ -887,6 +887,11 @@
    "t": "black graphic baby tee, cat design, \u201csee you later...",
    "v": "no"
   },
+  "https://depop.com/products/xyto-vintage-whole-foods-tee-size": {
+   "d": "2026-12-04",
+   "t": "vintage whole foods tee size xl Fish and crab... | Depop",
+   "v": "no"
+  },
   "https://depop.com/theme/tee-vintage-y2k": {
    "d": "2026-11-16",
    "t": "Tee vintage y2k - Depop",
@@ -1742,6 +1747,11 @@
    "t": "90s All Over Print - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/90s_animal_shirt_kids": {
+   "d": "2026-12-04",
+   "t": "90s Animal Shirt Kids - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/90s_aquarium": {
    "d": "2026-11-11",
    "t": "90s Aquarium - Etsy",
@@ -1957,6 +1967,11 @@
    "t": "Koi Fish Crop Top - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/koi_fish_shirt": {
+   "d": "2026-12-04",
+   "t": "Koi Fish Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/koi_fish_tee": {
    "d": "2026-11-23",
    "t": "Koi Fish Tee - Etsy",
@@ -1975,6 +1990,11 @@
   "https://etsy.com/market/longhorn_cattle_tshirt": {
    "d": "2026-11-11",
    "t": "Longhorn Cattle Tshirt - Etsy - Page 2",
+   "v": "no"
+  },
+  "https://etsy.com/market/maximalist_t_shirt": {
+   "d": "2026-12-04",
+   "t": "Maximalist T Shirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/men_aquarium_shirt": {
@@ -2487,6 +2507,11 @@
    "t": "Rainbow Hawaiian Shirt \u2013 Psychedelic Summer Vacation Outfit ...",
    "v": "no"
   },
+  "https://goat.com/en-mx/apparel/casablanca-nature-s-teacher-silk-shirt-multicolor-u-mps25-sh-003-04-mult": {
+   "d": "2026-12-04",
+   "t": "Buy Casablanca Nature's Teacher Silk Shirt 'Multicolor' - U ...",
+   "v": "no"
+  },
   "https://gohebervalley.com/hot-air-balloons": {
    "d": "2026-12-03",
    "t": "Hot Air Balloon Rides - Heber Valley",
@@ -2630,6 +2655,11 @@
   "https://instagram.com/p/CL7i1ZYF6mZ": {
    "d": "2026-11-13",
    "t": "1970s Goldfish Crackers Promo Tee \u2764\ufe0fSOLD\u2764\ufe0f \u201cWhat? You've never swallowed a  Goldfish?\u201d While researching this shirt I fo",
+   "v": "no"
+  },
+  "https://instagram.com/p/CnzXZdKsuLm": {
+   "d": "2026-12-04",
+   "t": "90s Window Pane 75 Lot T-Shirt. Fly on the hallucination ...",
    "v": "no"
   },
   "https://instagram.com/p/DJptI_Bs9s6": {
@@ -3045,6 +3075,11 @@
   "https://mercari.com/us/item/m12228012814": {
    "d": "2026-11-28",
    "t": "Urban Outfitters X Metallica T-Shirt Ride The | Mercari",
+   "v": "no"
+  },
+  "https://mercari.com/us/item/m19899232132": {
+   "d": "2026-12-04",
+   "t": "butterfly graphic tank top Urban Outfitters | Mercari",
    "v": "no"
   },
   "https://mercari.com/us/item/m28367329923": {
@@ -3572,6 +3607,11 @@
    "t": "Anthropologie | Sweaters | Anthropologie Daily Practice Women Dress Sweater  Tunic Cozy Crowl Neck | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Anthropologie-Gray-TwistFront-Muscle-Tee-XS-6adec17db552236478ed5f87": {
+   "d": "2026-12-04",
+   "t": "Anthropologie | Sweaters | Anthropologie Gray Twistfront Muscle Tee Xs |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/BARANDA-Vtg-TanGold-Color-with-raised-Black-Paisley-Dots-Long-Sleeve-Blouse-6a451cfe243dae06e94a5c09": {
    "d": "2026-11-09",
    "t": "Baranda | Tops | Baranda Vtg Tangold Color With Raised Black Paisley Dots  Long Sleeve Blouse | Poshmark",
@@ -3640,6 +3680,11 @@
   "https://poshmark.com/listing/Boys-shirt-65068d7481078a525d5ab535": {
    "d": "2026-11-30",
    "t": "Shirts & Tops | Boys Shirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Brandy-Melville-turtleneck-long-sleeve-brown-and-black-top-one-size-6264ca6106d59cab1db64be8": {
+   "d": "2026-12-04",
+   "t": "Tops | Brandy Melville Turtleneck Long Sleeve Brown And Black Top One Size  | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Brockhampton-Rainbow-Couch-Logo-Shirt-6046ba12576006c04b9f9e76": {
@@ -3767,6 +3812,11 @@
    "t": "crown & ivy | Sweaters | Crown Ivy Womens Size Xl Striped Knit 0 Cotton  Sleeveless Sweater Vest | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Cute-Coucou-Suzette-Top-67625e12142ad449aa5f0104": {
+   "d": "2026-12-04",
+   "t": "coucou suzette | Tops | Cute Coucou Suzette Top | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Damn-I-Make-30-look-Good-Birthday-humor-shirt-5c6569ee5c445265207507b7": {
    "d": "2026-11-17",
    "t": "Tops | Damn I Make 3 Look Good Birthday Humor Shirt | Poshmark",
@@ -3827,6 +3877,11 @@
    "t": "FUBU | Shirts | Fubu Vintage Y2k Knit Vest Green White Sleeveless Mens Xl |  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Farm-Rio--Tropical-Tapestry-Ruffled-Blouse-6770a2948a00e31df5e6de98": {
+   "d": "2026-12-04",
+   "t": "FARM Rio | Tops | Farm Riotropical Tapestry Ruffled Blouse | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Fit-for-a-King-Graphic-Band-Tee-66f05f5b147b98417f7449e9": {
    "d": "2026-11-15",
    "t": "Shirts | Fit For A King Graphic Band Tee | Poshmark",
@@ -3845,6 +3900,11 @@
   "https://poshmark.com/listing/Fox-Originals-Amsterdam-Shirt-6222ba413cda88efd3d5caa2": {
    "d": "2026-11-12",
    "t": "fox originals | Shirts | Fox Originals Amsterdam Shirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Franco-openknit-crochet-flared-sleeve-boho-shabbychic-Sweater-6add4c800710218768181fe1": {
+   "d": "2026-12-04",
+   "t": "Franco | Sweaters | Franco Openknit Crochet Flared Sleeve Boho Shabbychic  Sweater | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Free-People-High-Road-Washed-Pull-on-Barrel-Pants-6a4bf75249e17bdd7c20887f": {
@@ -4127,6 +4187,11 @@
    "t": "Truly Madly Deeply | Sweaters | New 0 Cotton Striped Top | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/NEW-APC-womens-classic-knit-sweater-in-ecru-6a2b118368f01802e2e8362a": {
+   "d": "2026-12-04",
+   "t": "A.P.C. | Sweaters | New Apc Womens Classic Knit Sweater In Ecru | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/NEW-Honda-1998-Soccer-Jersey-Polo-Tee-Urban-Outfitters-White-Sz-M-Streetwear-69f26903dff1f13ea4a08cc0": {
    "d": "2026-11-17",
    "t": "Honda | Shirts | New Honda 998 Soccer Jersey Polo Tee Urban Outfitters  White Sz M Streetwear | Poshmark",
@@ -4185,6 +4250,11 @@
   "https://poshmark.com/listing/NWT-VOmax-Mens-MLS-Short-Sleeve-Secondary-New-York-City-FC-Cycling-Jersey-6ad7f51913a647ad123f0b00": {
    "d": "2026-11-17",
    "t": "VOmax | Shirts | Nwt Vomax Mens Mls Short Sleeve Secondary New York City Fc  Cycling Jersey | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/NWT-WindRiver-Marled-Chunky-Knit-Sweater-Tan-Brown-Cream-Size-XL-6afd126d7049a18d5fe3072b": {
+   "d": "2026-12-04",
+   "t": "Windi River | Sweaters | Nwt Windriver Marled Chunky Knit Sweater Tan Brown  Cream Size Xl | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/NWT-entro-green-wide-leg-jumpsuit-smocked-top-size-S-6a736114728253f85e3daa19": {
@@ -4377,6 +4447,11 @@
    "t": "ROLLA'S | Shirts | Rolla Bon Drinks On Me Shirt Nwt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/SO-Heather-Gray-Ribbed-Mock-Turtleneck-6b0b395313a6474aa8fb945a": {
+   "d": "2026-12-04",
+   "t": "SO | Sweaters | So Heather Gray Ribbed Mock Turtleneck | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Sandro-Paris-Camp-Shirt-Mens-Large-Blue-Goldfish-Koi-Hawaiian-Button-Up-Size-S-6a30284c842dd4af2c5892b6": {
    "d": "2026-11-15",
    "t": "Sandro | Shirts | Sandro Paris Camp Shirt Mens Large Blue Goldfish Koi  Hawaiian Button Up Size S | Poshmark",
@@ -4415,6 +4490,11 @@
   "https://poshmark.com/listing/Stunning-thick-chic-ribbed-maxi-sweaterdress-with-snap-buttons-65fb8a0491e0530a4d39ff1a": {
    "d": "2026-11-09",
    "t": "Sweaters | Stunning Thick Chic Ribbed Maxi Sweaterdress With Snap Buttons |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Sublime-TieDye-Sun-Graphic-Tee--Purple-6a22db08dc3b461c4954a4f2": {
+   "d": "2026-12-04",
+   "t": "Sublime | Shirts | Sublime Tiedye Sun Graphic Tee Purple | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/TULTEX-Cowgirls-With-Attitude-CWA-Graphic-T-Shirt-Large-Gray-Rodeo-Cowboy-6afed798292f7d20e72294c2": {
@@ -4522,6 +4602,11 @@
    "t": "Urban Outfitters | Tops | Urban Outfitters Black Buttonup Top | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Black-Ribbed-Open-Back-Short-Sleeve-Top-L-6aed293b970988f171fb11a4": {
+   "d": "2026-12-04",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Black Ribbed Open Back Short  Sleeve Top L | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Blue-Crewneck-with-Yellow-Floral-Embroidery-6a690fcbb09b7c968fa616b2": {
    "d": "2026-11-20",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Blue Crewneck With Yellow  Floral Embroidery | Poshmark",
@@ -4570,6 +4655,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Grateful-Dead-Cropped-Tee-63c60e1e046d7451f9be6fc7": {
    "d": "2026-11-23",
    "t": "Urban Outfitters | Tops | Urban Outfitters Grateful Dead Cropped Tee |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Green-Ringer-Tee-with-Black-Trim-and-96-Graphic-6aeb72fbbd7d00bebf2343fb": {
+   "d": "2026-12-04",
+   "t": "Urban Outfitters Green Ringer Tee with Black Trim and '96 Graphic",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Green-Striped-Track-Pants-with-Maroon-4-Patch-6a9997031b53fe79064c40d5": {
@@ -4667,6 +4757,11 @@
    "t": "Urban Outfitters Project Social T Striped Tank Top in Black & White",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Red-Graphic-Crop-Long-Sleeve-Tee-685f69d0420644052acd535b": {
+   "d": "2026-12-04",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Red Graphic Crop Long Sleeve Tee  | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Ruched-Blouse-Blue-White-flower-floral-smocked-Reformation-656e3222ff04840e221584ff": {
    "d": "2026-11-16",
    "t": "Urban Outfitters | Tops | Urban Outfitters Ruched Blouse Blue White Flower  Floral Smocked Reformation | Poshmark",
@@ -4724,6 +4819,11 @@
   },
   "https://poshmark.com/listing/Urban-Outfitters-Wool-Blend-Rainbow-Sweater-Size-XSmall-6a7485a29bca613910bb35dc": {
    "d": "2026-11-10",
+   "t": "Urban Outfitters | Sweaters | Urban Outfitters Wool Blend Rainbow Sweater  Size Xsmall | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Wool-Blend-Rainbow-Sweater-Size-XSmall-6ac3a3b576de00c9db134c2c": {
+   "d": "2026-12-04",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Wool Blend Rainbow Sweater  Size Xsmall | Poshmark",
    "v": "no"
   },
@@ -4860,6 +4960,11 @@
   "https://poshmark.com/listing/White-Tropical-Fish-Graphic-TShirt-Ocean-Marine-Life-Illustration-Tee-69b278e2b2780c8754f3a78e": {
    "d": "2026-11-12",
    "t": "Shirts | White Tropical Fish Graphic Tshirt Ocean Marine Life Illustration  Tee | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Womens-Ribbed-VNeck-Long-Sleeve-Top-in-Red-6b023ef8de4883aff4a5c125": {
+   "d": "2026-12-04",
+   "t": "Tops | Womens Ribbed Vneck Long Sleeve Top In Red | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Womens-True-Religion-Embroidered-TShirt-Size-sp-6a6c358a310f1c6e20cb4bc1": {
@@ -5647,6 +5752,11 @@
    "t": "Men's Graphic Tees & Printed T-Shirts | Urban Outfitters",
    "v": "no"
   },
+  "https://urbanoutfitters.com/kimchi-blue": {
+   "d": "2026-12-04",
+   "t": "Kimchi Blue Dresses, Tops & Skirts | Urban Outfitters",
+   "v": "no"
+  },
   "https://urbanoutfitters.com/mens-vacation-outfits-curation": {
    "d": "2026-11-10",
    "t": "Men's Vacation Outfits & Beach Wear | Urban Outfitters",
@@ -5670,6 +5780,11 @@
   "https://urbanoutfitters.com/shop/bdg-fish-baby-tee": {
    "d": "2026-11-14",
    "t": "BDG Fish Baby Tee | Urban Outfitters",
+   "v": "no"
+  },
+  "https://urbanoutfitters.com/shop/chiikawa-food-blind-box-keychain": {
+   "d": "2026-12-04",
+   "t": "Chiikawa Food Blind Box Keychain | Urban Outfitters",
    "v": "no"
   },
   "https://urbanoutfitters.com/shop/daisy-street-kipper-fish-applique-graphic-cami": {
@@ -5710,6 +5825,11 @@
   "https://urbanoutfitters.com/shop/polo-ralph-lauren-andy-nautical-pattern-camp-collar-shirt": {
    "d": "2026-11-26",
    "t": "Polo Ralph Lauren Andy Nautical Pattern Camp Collar Shirt | Urban Outfitters",
+   "v": "no"
+  },
+  "https://urbanoutfitters.com/shop/sabina-fenn-illustration-surfers-art-print": {
+   "d": "2026-12-04",
+   "t": "Sabina Fenn Illustration Surfers Art Print",
    "v": "no"
   },
   "https://urbanoutfitters.com/shop/spalding-uo-exclusive-basketball3": {
@@ -5900,6 +6020,11 @@
   "https://walmart.com/c/kp/rainbow-fish-shirt": {
    "d": "2026-11-18",
    "t": "Rainbow Fish Shirt",
+   "v": "no"
+  },
+  "https://walmart.com/ip/Dolly-Parton-Men-s-Big-Men-s-Pride-Graphic-Tee-Lead-With-Love-Sizes-S-3XL/18201304145": {
+   "d": "2026-12-04",
+   "t": "Dolly Parton, Men's & Big Men's Pride Graphic Tee, Lead With Love, Sizes  S-3XL - Walmart.com",
    "v": "no"
   },
   "https://walmart.com/ip/Men-s-Sesame-Street-Group-Shot-Graphic-T-Shirt/5678828045": {
