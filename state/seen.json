@@ -1,9 +1,9 @@
 {
- "google_query_index": 5,
- "last_google_date": "2026-12-06",
- "last_lens_date": "2026-12-06",
- "last_poshmark_date": "2026-12-06",
- "last_run_date": "2026-12-06",
+ "google_query_index": 6,
+ "last_google_date": "2026-12-07",
+ "last_lens_date": "2026-12-07",
+ "last_poshmark_date": "2026-12-07",
+ "last_run_date": "2026-12-07",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 29,
+ "poshmark_query_index": 30,
  "seen": {
   "ebay:124962231290": {
    "d": "2026-12-03",
@@ -90,6 +90,11 @@
   "ebay:157379631965": {
    "d": "2026-12-03",
    "t": "PAUL McCARTNEY Got Back Tour 2023 Australia/South America Yellow T-shirt Size XL",
+   "v": "no"
+  },
+  "ebay:157857741151": {
+   "d": "2026-12-07",
+   "t": "LIVING COLOUR What's Your Favorite Color Vivid Double Sided ...",
    "v": "no"
   },
   "ebay:158248469527": {
@@ -922,6 +927,16 @@
    "t": "Babylon - Multicolor on Mens T Shirt - Curbside Clothing",
    "v": "no"
   },
+  "https://customink.com/photos/tags/rainbow": {
+   "d": "2026-12-07",
+   "t": "Rainbow T-Shirt Design Ideas - Custom Rainbow Shirts & Clipart - Design  Online",
+   "v": "no"
+  },
+  "https://daydreamerla.com/products/paradise-vintage-tee": {
+   "d": "2026-12-07",
+   "t": "Paradise Vintage Tee | Daydreamer",
+   "v": "no"
+  },
   "https://depop.com/beetroot_printmaking": {
    "d": "2026-11-10",
    "t": "beetroot_printmaking's Shop | Depop",
@@ -1310,6 +1325,11 @@
   "https://etsy.com/fi-en/market/funky_t_shirts": {
    "d": "2026-11-17",
    "t": "Funky T Shirts - Etsy Finland",
+   "v": "no"
+  },
+  "https://etsy.com/ie/market/alton_kelley_shirt": {
+   "d": "2026-12-07",
+   "t": "Alton Kelley Shirt - Etsy Ireland",
    "v": "no"
   },
   "https://etsy.com/ie/market/art_print_t_shirt": {
@@ -1757,6 +1777,11 @@
    "t": "Colorful Trout PNG Sublimation Design, Retro Fishing PNG, Preppy Rainbow Fish Shirt Graphic Digital Download",
    "v": "no"
   },
+  "https://etsy.com/listing/4508389432/rainbow-paraglider-t-shirt-sky-adventure": {
+   "d": "2026-12-07",
+   "t": "This item is unavailable - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/listing/4510599757/cruise-2026-png-bundle-family-cruise": {
    "d": "2026-11-19",
    "t": "Cruise 2026 PNG Bundle, Family Cruise Trip Png, Cruise Squad Png, Birthday Cruise Shirts Png, Vacation Shirt Design Bund",
@@ -1770,6 +1795,11 @@
   "https://etsy.com/listing/4515299298/comfort-colors-go-with-the-flow-goldfish": {
    "d": "2026-12-01",
    "t": "Comfort Colors\u00ae Go With the Flow Goldfish Shirt, Vintage Nature Magazine  Aesthetic Tee, Streetwear Graphic T-shirt, 90s",
+   "v": "no"
+  },
+  "https://etsy.com/listing/4515397521/colorful-party-balloons-t-shirt-rainbow": {
+   "d": "2026-12-07",
+   "t": "This item is unavailable - Etsy",
    "v": "no"
   },
   "https://etsy.com/listing/4515725377/simple-butterfly-t-shirt-design-flower": {
@@ -1787,6 +1817,11 @@
    "t": "First Day of Kindergarten PNG | Coquette Bow Sublimation Design | Back to School Shirt for Girls & Kids (Digital Downloa",
    "v": "no"
   },
+  "https://etsy.com/listing/4532406372/paragliding-shirt-extreme-sports-gift": {
+   "d": "2026-12-07",
+   "t": "This item is unavailable - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/listing/594532616/womens-open-road-flowy-crop-top-classic": {
    "d": "2026-11-08",
    "t": "Women's Open Road Flowy Crop Top Classic Rock Couture Soft ...",
@@ -1797,9 +1832,19 @@
    "t": "Cute Hot Air Balloon Tshirt - Aviation Balloons Short-sleeve Unisex T-shirt  XS-4XL - Etsy",
    "v": "no"
   },
+  "https://etsy.com/listing/719046707/paragliding-tshirt-paraglider-gift": {
+   "d": "2026-12-07",
+   "t": "Paragliding Tshirt, Paraglider Gift, Parachute Design, Skydiving Tees, Skydiver Unisex T-Shirt XS-4X",
+   "v": "no"
+  },
   "https://etsy.com/listing/760096325/snow-covered-mountain-print-alaska": {
    "d": "2026-11-11",
    "t": "Snow Covered Mountain Print Alaska Highway Printable Snowy Forest Wall Art Nature Landscape Nordic Christmas Decor Large",
+   "v": "no"
+  },
+  "https://etsy.com/listing/818164882/eat-sleep-jump-repeat-t-shirt-distressed": {
+   "d": "2026-12-07",
+   "t": "Eat Sleep Jump Repeat T Shirt | Distressed Parachute Skydiver Sky Dive Gift  | Printed In-House",
    "v": "no"
   },
   "https://etsy.com/listing/831902719/wizard-of-oz-print-somewhere-over-the": {
@@ -2157,6 +2202,11 @@
    "t": "Pj Pants Y2k - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/powered_parachute_shirts": {
+   "d": "2026-12-07",
+   "t": "Powered Parachute Shirts - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/ragdoll_cat_shirts": {
    "d": "2026-11-11",
    "t": "Ragdoll Cat Shirts - Etsy",
@@ -2175,6 +2225,11 @@
   "https://etsy.com/market/skydiving_sublimation": {
    "d": "2026-11-13",
    "t": "Skydiving Sublimation - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/skydiving_tshirt": {
+   "d": "2026-12-07",
+   "t": "Skydiving Tshirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/spiral_t_shirt": {
@@ -2312,6 +2367,11 @@
    "t": "Funky T Shirts - Etsy Singapore",
    "v": "no"
   },
+  "https://etsy.com/shop/RainbowSublimationCo": {
+   "d": "2026-12-07",
+   "t": "RainbowSublimationCo - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/uk/listing/4295470916/orange-koi-fish-graphic-tee-artistic-koi": {
    "d": "2026-11-11",
    "t": "Orange Goldfish Graphic Tee Artistic Fish Pond T-shirt Nature Inspired Shirt  - Etsy UK",
@@ -2430,6 +2490,11 @@
   "https://facebook.com/OvertheRainbowhotairballoonrides": {
    "d": "2026-11-27",
    "t": "Hot Air Balloon Rides Seattle-Over the Rainbow | Woodinville WA",
+   "v": "no"
+  },
+  "https://facebook.com/balloonfiesta/posts/welcome-jesse-newcomer-mo-chando-anthony-lard-and-kyle-laxton-with-rainbow-ryder/1237220925116502": {
+   "d": "2026-12-07",
+   "t": "Albuquerque International Balloon Fiesta welcomes new ride operators",
    "v": "no"
   },
   "https://facebook.com/balloonfiesta/posts/welcome-jesse-roholt-with-rainbow-ryders-inc-hot-air-balloon-co-the-official-rid/1552911360214122": {
@@ -3202,6 +3267,11 @@
    "t": "Fawn Magic Tee \u2013 Magnolia Pearl Clothing",
    "v": "no"
   },
+  "https://magnoliapearl.com/en-ch/products/through-endless-skies-t-kiss-molly": {
+   "d": "2026-12-07",
+   "t": "Through Endless Skies Tee \u2013 Magnolia Pearl Clothing",
+   "v": "no"
+  },
   "https://magnoliapearl.com/en-de/products/through-endless-skies-t-kiss-molly": {
    "d": "2026-11-19",
    "t": "Through Endless Skies Tee \u2013 Magnolia Pearl Clothing",
@@ -3310,6 +3380,11 @@
   "https://mercari.com/us/shop/urban-outfitters-adult-t-shirts": {
    "d": "2026-11-28",
    "t": "Urban Outfitters Adult T-Shirts | Mercari",
+   "v": "no"
+  },
+  "https://michaels.com/product/betallic-29-rainbow-trout-fish-balloon-for-fishing-theme-party-465175874222260226": {
+   "d": "2026-12-07",
+   "t": "Betallic 29\" Rainbow Trout Fish Balloon for Fishing Theme Party, Pack: 1  Pack | Michaels",
    "v": "no"
   },
   "https://minnqu.com/index.php": {
@@ -3712,6 +3787,11 @@
    "t": "Urban Outfitters Khakis Pants for Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/browse/urban-outfitters-oversized-sweater": {
+   "d": "2026-12-07",
+   "t": "Urban Outfitters Oversized Sweater for Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/browse/urban-outfitters-ringer-tee": {
    "d": "2026-11-08",
    "t": "Urban Outfitters Ringer Tee for Sale up to 90% Off: Poshmark",
@@ -3815,6 +3895,11 @@
   "https://poshmark.com/listing/BDG-Urban-Outfitters-Plaid-Button-Down-Shirt-Yellow-Black-Oversized-Top-SP-69e42decbe296b91dbdb139c": {
    "d": "2026-11-26",
    "t": "BDG | Tops | Bdg Urban Outfitters Plaid Button Down Shirt Yellow Black  Oversized Top Sp | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/BDG-Urban-Outfitters-Wide-Leg-Puddle-Jeans-NWT-6abb3b58221dcb41cb04e18b": {
+   "d": "2026-12-07",
+   "t": "BDG | Pants & Jumpsuits | Final Price Bdg Urban Outfitters Wide Leg Puddle  Jeans Nwt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Bass-Pro-Shops-Mens-Short-Sleeve-Shirt-Green-with-Rainbow-Trout-Image-on-Back-6a0cf92b3509d1cc65c44c93": {
@@ -4215,6 +4300,11 @@
   "https://poshmark.com/listing/I-Dont-Need-Therapy-I-Just-Need-To-Go-Fishing-Graphic-TShirt-Black-Fish-Shirt-6afb46957058266d6283fd52": {
    "d": "2026-11-18",
    "t": "None | Shirts | I Dont Need Therapy I Just Need To Go Fishing Graphic Tshirt  Black Fish Shirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/ISO-Kimchi-Blue-Wilderness-Pant-Urban-Outfitters-5f43d5d9a5cbede055a92ee3": {
+   "d": "2026-12-07",
+   "t": "Urban Outfitters | Pants & Jumpsuits | Iso Kimchi Blue Wilderness Pant Urban  Outfitters | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Ice-Cube-PreOwned-Large-Band-TShirt-6721621acd201b75b4b5175d": {
@@ -4822,6 +4912,11 @@
    "t": "UNIF | Dresses | Unif Thyme Plaid Dress | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/UO-Balloon-Cargo-Pant-iets-frans-65cc92ec8bb2e2a6a10e2202": {
+   "d": "2026-12-07",
+   "t": "Urban Outfitters | Pants & Jumpsuits | Uo Balloon Cargo Pant Iets Frans |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/URBAN-OUTFITTERS-Elisabeth-Sweater-ELISABETH-SILVER-SPARKLE-CROP-SWEATER-6ad1462c88963f3a24d73f25": {
    "d": "2026-11-28",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Elisabeth Sweater Elisabeth  Silver Sparkle Crop Sweater | Poshmark",
@@ -4855,6 +4950,11 @@
   "https://poshmark.com/listing/Urban-Outfitter-jeans-667c6bbf6ccbb64f2dcf73d8": {
    "d": "2026-11-13",
    "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitter Jeans | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-88-Graphic-Tee-Yellow-Size-XS-NWT-6abb3810c6a0b397b12bbeb7": {
+   "d": "2026-12-07",
+   "t": "Urban Outfitters | Tops | Urban Outfitters 88 Graphic Tee Yellow Size Xs  Nwt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Audrey-OrangeGreen-Floral-Mini-Dress-6aee57958925d3f2956e60e9": {
@@ -5125,6 +5225,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-high-low-ribbed-tank-6ac0174f571a7e34e0619eee": {
    "d": "2026-11-16",
    "t": "Urban Outfitters high low ribbed tank",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-iets-frans-Pink-Sweats-6463d08604166d8e318e98de": {
+   "d": "2026-12-07",
+   "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitters Iets Frans Pink  Sweats | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-outfitter-Tee-Size-Small-6ac429787625b14b97b7e8b0": {
@@ -5422,9 +5527,19 @@
    "t": "Rainbow Ryders Hot Air Balloon Shot Glass | Shop Online",
    "v": "no"
   },
+  "https://rainbowryders.com/store": {
+   "d": "2026-12-07",
+   "t": "Rainbow Ryders Store | Shop Online",
+   "v": "no"
+  },
   "https://reallygoodstuff.com/excellerations-brawny-tough-rainbow-parachute-6dia/p/169469": {
    "d": "2026-12-01",
    "t": "Excellerations Brawny Tough Rainbow Parachute - 6'dia",
+   "v": "no"
+  },
+  "https://redbubble.com/i/kids-t-shirt/Floating-Astronaut-Holding-Planet-Balloons-by-Mommylife/35430021/97eh": {
+   "d": "2026-12-07",
+   "t": "Floating Astronaut Holding Planet Balloons\" Kids T-Shirt for Sale by  Mommylife | Redbubble",
    "v": "no"
   },
   "https://redbubble.com/shop/cover+art+mens-graphic-t-shirts": {
@@ -5907,6 +6022,11 @@
    "t": "Casablanca Graphic Print Crew Neck Crop Top w/ Tags - Pink ...",
    "v": "no"
   },
+  "https://therealreal.com/products/women/clothing/tops/casablanca-printed-crew-neck-top-w-tags-x3yj3": {
+   "d": "2026-12-07",
+   "t": "Casablanca Printed Crew Neck Top w/ Tags - Pink Tops ...",
+   "v": "no"
+  },
   "https://thescoutguide.com/phoenix-scottsdale/editorial/member-spotlight-rainbowryders": {
    "d": "2026-11-13",
    "t": "MEMBER SPOTLIGHT: RAINBOW RYDER HOT AIR BALLOON RIDE CO. - The Scout Guide",
@@ -5922,6 +6042,11 @@
    "t": "tees \u2014 Vintage Clothing in Seattle & Ballard \u2014 The Stray Fox",
    "v": "no"
   },
+  "https://thevintagetwin.com/products/1980s-world-map-all-over-tee-usa": {
+   "d": "2026-12-07",
+   "t": "1980s World Map All-Over Tee USA Free Shipping - The ...",
+   "v": "no"
+  },
   "https://thewebster.com/collections/casablanca": {
    "d": "2026-11-11",
    "t": "CASABLANCA \u2013 The Webster",
@@ -5930,6 +6055,11 @@
   "https://thezoogallery.com/collections/t-shirts/tshirt": {
    "d": "2026-11-10",
    "t": "Zoo Tees",
+   "v": "no"
+  },
+  "https://think2.eu/en/men-clothing-t-shirts/rockerbox-vintage-men-s-multi-print-t-shirt-wn2605613": {
+   "d": "2026-12-07",
+   "t": "Rockerbox vintage men's multi print T-shirt",
    "v": "no"
   },
   "https://tiktok.com/@ilikeyourbones/photo/7684315542483668237": {
