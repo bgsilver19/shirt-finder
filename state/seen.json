@@ -1,9 +1,9 @@
 {
- "google_query_index": 6,
- "last_google_date": "2026-12-07",
- "last_lens_date": "2026-12-07",
- "last_poshmark_date": "2026-12-07",
- "last_run_date": "2026-12-07",
+ "google_query_index": 1,
+ "last_google_date": "2026-12-08",
+ "last_lens_date": "2026-12-08",
+ "last_poshmark_date": "2026-12-08",
+ "last_run_date": "2026-12-08",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 30,
+ "poshmark_query_index": 31,
  "seen": {
   "ebay:124962231290": {
    "d": "2026-12-03",
@@ -337,6 +337,11 @@
    "t": "Grateful Dead Vintage Ringer T Shirt 1974 Small",
    "v": "no"
   },
+  "ebay:335291020505": {
+   "d": "2026-12-08",
+   "t": "$1080 Casablanca Men's Pink Blue Cuban Collar Silk Short ...",
+   "v": "no"
+  },
   "ebay:335997940230": {
    "d": "2026-12-04",
    "t": "vintage 90s LIZARDS ALL OVER PRINT T-Shirt LARGE animals nature aop hawaii",
@@ -479,6 +484,11 @@
   },
   "ebay:960258625602": {
    "d": "2026-12-03",
+   "t": "New T-shirt L Junk Food Rick Griffin The Grateful Dead Jimi Hendrix Surfer Surf",
+   "v": "no"
+  },
+  "ebay:960285329924": {
+   "d": "2026-12-08",
    "t": "New T-shirt L Junk Food Rick Griffin The Grateful Dead Jimi Hendrix Surfer Surf",
    "v": "no"
   },
@@ -717,6 +727,11 @@
    "t": "Jedzebel: Alex Grey - Amazon.com",
    "v": "no"
   },
+  "https://apricotonline.co.uk/space-dye-stripe-fluffy-jumper/5052603141968Size16.html": {
+   "d": "2026-12-08",
+   "t": "Space Dye Stripe Fluffy Jumper | Apricot Clothing",
+   "v": "no"
+  },
   "https://arteraa.com/products/cute-rainbow-sunshine-png-kids-toddler-sublimation-shirt-a-1570": {
    "d": "2026-11-13",
    "t": "Cute Rainbow Sunshine PNG - Kids Toddler Sublimation Shirt A 1570 \u2013 Arteraa",
@@ -760,6 +775,11 @@
   "https://beymen.com/tr/p_casablanca-cok-renkli-t-shirt_1697926": {
    "d": "2026-11-08",
    "t": "Casablanca - \u00c7ok Renkli T-shirt - \u00c7ok Renkli",
+   "v": "no"
+  },
+  "https://billabong.com/products/girls-sunrise-oversized-t-shirt-bssja50x-680": {
+   "d": "2026-12-08",
+   "t": "Girls Sunrise Oversized T-Shirt \u2013 Billabong",
    "v": "no"
   },
   "https://biminibayoutfitters.com/products/hook-m-mens-freshwater-short-sleeve-performance-shirt-rainbow-trout-marina": {
@@ -860,6 +880,11 @@
   "https://chancestuff.com/products/star-line-album-t-shirt-cd-fan-pack": {
    "d": "2026-11-08",
    "t": "Star Line T-Shirt Fan Pack",
+   "v": "no"
+  },
+  "https://charmingcharlie.com": {
+   "d": "2026-12-08",
+   "t": "Charming Charlie - Women's Handbags & Accessories -Official Website",
    "v": "no"
   },
   "https://chasingfin.com/products/catch-the-rainbow-trout-chasing-fin-t-shirt-copy": {
@@ -1160,6 +1185,11 @@
   "https://ebay.es/str/tokyojapanquality": {
    "d": "2026-11-08",
    "t": "Tokyo Japan Quality | Tiendas eBay",
+   "v": "no"
+  },
+  "https://edgeofurge.com/collections/womens-jeans-and-pants": {
+   "d": "2026-12-08",
+   "t": "Denim and Pants \u2013 Edge of Urge",
    "v": "no"
   },
   "https://edhardy.eu/collections/t-shirts": {
@@ -1817,6 +1847,11 @@
    "t": "First Day of Kindergarten PNG | Coquette Bow Sublimation Design | Back to School Shirt for Girls & Kids (Digital Downloa",
    "v": "no"
   },
+  "https://etsy.com/listing/4524892740/funny-cats-png-birthday-party": {
+   "d": "2026-12-08",
+   "t": "Funny Cats Png Birthday Party Celebration Baby Kitten Image Watercolor Tabby Cat Breeds Sublimation",
+   "v": "no"
+  },
   "https://etsy.com/listing/4532406372/paragliding-shirt-extreme-sports-gift": {
    "d": "2026-12-07",
    "t": "This item is unavailable - Etsy",
@@ -2377,6 +2412,11 @@
    "t": "Orange Goldfish Graphic Tee Artistic Fish Pond T-shirt Nature Inspired Shirt  - Etsy UK",
    "v": "no"
   },
+  "https://etsy.com/uk/market/artsy_t_shirts": {
+   "d": "2026-12-08",
+   "t": "Artsy T Shirts - Etsy UK",
+   "v": "no"
+  },
   "https://etsy.com/uk/market/cat_and_fish_shirt": {
    "d": "2026-12-05",
    "t": "Cat and Fish Shirt - Etsy UK",
@@ -2477,6 +2517,11 @@
    "t": "NWT V.i.n.e.y.a.r.d V.i.n.e.s t-shirt for sale",
    "v": "no"
   },
+  "https://facebook.com/Academy/videos/this-year-were-giving-back-to-school-back-to-the-kids-meet-forrest-one-of-the-st/1066555212738082": {
+   "d": "2026-12-08",
+   "t": "This year we're giving back-to-school back to the kids! Meet Forrest, one  of the stars of our latest campaign! Be on th",
+   "v": "no"
+  },
   "https://facebook.com/BuzzFeedFirstOfAll/posts/if-you-dont-know-what-to-get-someone-consider-these-49-crowd-pleasing-gifts-read/1691471956103698": {
    "d": "2026-12-02",
    "t": "If You Don't Know What To Get Someone, Consider These 49 Crowd-Pleasing  Gifts Read more",
@@ -2562,6 +2607,11 @@
    "t": "Karli Shuck plans to attend UC for Political Science. Favorite Snacks:  Pretzels, goldfish crackers, slim jims, beef jer",
    "v": "no"
   },
+  "https://facebook.com/playfullpresents/posts/41-crowd-pleasing-gifts-for-people-who-swear-up-and-down-they-dont-want-anything/1579367954297241": {
+   "d": "2026-12-08",
+   "t": "Crowd-pleasing gifts for people who don't want anything",
+   "v": "no"
+  },
   "https://facebook.com/tarraq/videos/tomorrow-is-918-day-tulsa-get-out-and-celebrate-our-city-%EF%B8%8Fvisit-tulsa-there-are-/1052124397587174": {
    "d": "2026-12-02",
    "t": "918 Day Festival & Events in Tulsa: Celebrate Local This Weekend",
@@ -2600,6 +2650,11 @@
   "https://farfetch.com/jo/shopping/women/zimmermann-rebellion-print-short-sleeve-t-shirt-item-34390519.aspx": {
    "d": "2026-11-25",
    "t": "ZIMMERMANN Rebellion Print short-sleeve T-shirt | Pink ...",
+   "v": "no"
+  },
+  "https://farfetch.com/shopping/men/casablanca-galaxy-court-geometric-print-silk-shirt-item-30967291.aspx": {
+   "d": "2026-12-08",
+   "t": "Casablanca Galaxy Court geometric-print Silk Shirt | Blue ...",
    "v": "no"
   },
   "https://farfetch.com/shopping/men/casablanca-los-angeles-store-short-sleeve-t-shirt-item-31439021.aspx": {
@@ -2725,6 +2780,11 @@
   "https://giglio.com/ru-ru/clothing-woman_sweater-casablanca-wf24jtp028.html": {
    "d": "2026-11-13",
    "t": "Casablanca \u0421\u0432\u0438\u0442\u0435\u0440 \u0416\u0435\u043d\u0441\u043a\u043e\u0435 - \u0411\u0435\u043b\u044b\u0439 | WF24JTP028 | GIGLIO.COM",
+   "v": "no"
+  },
+  "https://gliks.com/products/twentifourth-multi-colored-striped-cardigan-for-women-in-rainbow": {
+   "d": "2026-12-08",
+   "t": "Twentifourth Multi-Colored Striped Cardigan for Women in Rainbow \u2013 Glik's",
    "v": "no"
   },
   "https://global.wearchapters.com/products/chapters-signature-tee-white": {
@@ -2912,6 +2972,11 @@
    "t": "Vintage fish tees AVAILABLE NOW \ud83e\udd29 onlytrouts.com \ud83d\udd17 in bio",
    "v": "no"
   },
+  "https://instagram.com/p/DO1Of3bkmXw": {
+   "d": "2026-12-08",
+   "t": "i'm a cat....duh. \ud83d\udc08\u200d\u2b1b whether you're going full-out or last-minute, we've  got you covered for halloween. \ud83c\udf83 link in bio.",
+   "v": "no"
+  },
   "https://instagram.com/p/DO4L3Zekdk0": {
    "d": "2026-11-27",
    "t": "There are only 8 days available to book your Rainbow Ryders Hot Air Balloon  ride in Colorado Springs. Don't miss your c",
@@ -2985,6 +3050,11 @@
   "https://instagram.com/p/DbYAZcCDNg9": {
    "d": "2026-11-20",
    "t": "Which of these are you? \ud83d\udc99",
+   "v": "no"
+  },
+  "https://instagram.com/p/DbokPLcCJ9d": {
+   "d": "2026-12-08",
+   "t": "Hi guys \u2764\ufe0f , I just wanted to let you know that I won\u2019t be able to perform  on August 6th at Central Park, opening for t",
    "v": "no"
   },
   "https://instagram.com/p/Dc1Ya7oHUqi": {
@@ -3090,6 +3160,11 @@
   "https://instagram.com/reel/Dd4viKeMzvo": {
    "d": "2026-11-16",
    "t": "Hand painted silks, hand stitching, and a ton of references for  @noahkahanmusic to kick off the Australian leg of The G",
+   "v": "no"
+  },
+  "https://instagram.com/reel/DdO_oMcRfVK": {
+   "d": "2026-12-08",
+   "t": "EDIT: The pattern is out now \ud83e\udd73, A little update on the Lemonade Sweater  pattern \ud83e\udef6\ud83c\udffd, ., Pattern: @cosmaudi #LemonadeSwea",
    "v": "no"
   },
   "https://instagram.com/reel/DeefDt9NC4p": {
@@ -3222,6 +3297,11 @@
    "t": "Parachuting Bears Tie-Dye T-Shirt ( 5XL )",
    "v": "no"
   },
+  "https://lisasaysgah.com": {
+   "d": "2026-12-08",
+   "t": "Lisa Says Gah",
+   "v": "no"
+  },
   "https://litographs.com/products/rainbowfish-tee": {
    "d": "2026-11-18",
    "t": "The Rainbow Fish Unisex",
@@ -3322,6 +3402,11 @@
    "t": "CASABLANCA | MUSIC FOR THE PEOPLE SILK SHIRT",
    "v": "no"
   },
+  "https://membersonly.com": {
+   "d": "2026-12-08",
+   "t": "Members Only\u00ae | Racer Jackets & Apparel for Men & Women",
+   "v": "no"
+  },
   "https://mercari.com/us/item/m12228012814": {
    "d": "2026-11-28",
    "t": "Urban Outfitters X Metallica T-Shirt Ride The | Mercari",
@@ -3397,6 +3482,11 @@
    "t": "Casablanca Short Sleeve Cuban Collar Shirt In Multi | ModeSens",
    "v": "no"
   },
+  "https://modesens.com/product/casablanca-surf-trip-tie-dye-t-shirt-multi-116948793": {
+   "d": "2026-12-08",
+   "t": "Casablanca Surf Trip Tie-dye T-shirt In Multi | ModeSens",
+   "v": "no"
+  },
   "https://most-iconic-art.com/en-ca/products/untitled-by-wassily-kandinsky-t-shirt": {
    "d": "2026-11-18",
    "t": "Untitled by Wassily Kandinsky T-Shirt | Abstract Art Tee",
@@ -3465,6 +3555,11 @@
   "https://nordstrom.com/browse/back-to-campus": {
    "d": "2026-11-10",
    "t": "BDG Urban Outfitters Back to Campus | Nordstrom",
+   "v": "no"
+  },
+  "https://nordstrom.com/browse/gifts/for-her": {
+   "d": "2026-12-08",
+   "t": "BDG Urban Outfitters Gifts for Women | Nordstrom",
    "v": "no"
   },
   "https://nordstrom.com/browse/men/clothing/shirts/tshirts": {
@@ -4097,6 +4192,11 @@
    "t": "Crewcuts | Shirts & Tops | Crewcuts J Crew Kids Vintage Wash Cotton Pride  Love Graphic Tshirt M 89 Nip | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Crown-Ivy-Kids-Navy-Sequin-Star-Sweatshirt-Size-M-6b0447a11b7e5080ea69e805": {
+   "d": "2026-12-08",
+   "t": "crown & ivy | Shirts & Tops | Crown Ivy Kids Navy Sequin Star Sweatshirt  Size M | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Crown-Ivy-Womens-Size-XL-Striped-Knit-100-Cotton-Sleeveless-Sweater-Vest-6aff655bfa6ace74a82c5736": {
    "d": "2026-11-28",
    "t": "crown & ivy | Sweaters | Crown Ivy Womens Size Xl Striped Knit 0 Cotton  Sleeveless Sweater Vest | Poshmark",
@@ -4232,6 +4332,16 @@
    "t": "GAP | Sweaters | Gap Sweater Womens 3d Popcorn Knit Baubles Oatmeal Retro  9s Y2k Size S Tall | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Gildan-Navy-Short-Sleeve-Tee-with-Holographic-Lashes-Graphic-6af8f14c4adcb389b6b6b365": {
+   "d": "2026-12-08",
+   "t": "Gildan | Tops | Gildan Navy Short Sleeve Tee With Holographic Lashes Graphic  | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Gildan-Pumpkin-Graphic-Short-Sleeve-Tee-Orange-XL-6af8f4c65551aac1447f525f": {
+   "d": "2026-12-08",
+   "t": "Gildan | Tops | Gildan Pumpkin Graphic Short Sleeve Tee Orange Xl | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Goodfellow-Co-Zion-Canyon-Graphic-Tee-6ac2a869441b19c6ed1cbc3c": {
    "d": "2026-11-17",
    "t": "Tops | Goodfellow Co Zion Canyon Graphic Tee | Poshmark",
@@ -4290,6 +4400,11 @@
   "https://poshmark.com/listing/Halloween-town-Sweatshirt-Sweater-652161078d7a3cbd42f1ced6": {
    "d": "2026-11-11",
    "t": "Sweaters | Halloween Town Sweatshirt Sweater | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Happy-Bunny-Scrub-Top-60af13a2bcdb2ff618f52014": {
+   "d": "2026-12-08",
+   "t": "It's Happy Bunny | Tops | Happy Bunny Scrub Top | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Harry-Potter-Rainbow-Foil-Hogwarts-Crest-Black-Shortsleeve-TShirt-Yth-XL-1416-65f0a665e2ac0cb5f3270089": {
@@ -4375,6 +4490,11 @@
   "https://poshmark.com/listing/Like-New-Super-Cute-Anchor-Top-Black-White-67f6cc362981afe3773cc0e9": {
    "d": "2026-11-14",
    "t": "Boutique | Tops | Like New Super Cute Anchor Top Black White | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Lionel-Richie-Graphic-Tee-6a16204bf6035a4a30a30279": {
+   "d": "2026-12-08",
+   "t": "Urban Outfitters | Tops | Lionel Richie Graphic Tee | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Liquid-Blue-Cheech-Chong-TieDye-Graphic-TShirt-Large-6aed489df6680b940d5721e9": {
@@ -4585,6 +4705,11 @@
   "https://poshmark.com/listing/NWT-VOmax-Mens-MLS-Short-Sleeve-Secondary-New-York-City-FC-Cycling-Jersey-6ad7f51913a647ad123f0b00": {
    "d": "2026-11-17",
    "t": "VOmax | Shirts | Nwt Vomax Mens Mls Short Sleeve Secondary New York City Fc  Cycling Jersey | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/NWT-Wild-Fable-Womens-Flyaway-Bandana-Tank-Top-Red-Paisley-Size-M-6ae13bf451d13a9459a0f48c": {
+   "d": "2026-12-08",
+   "t": "wild fable | Tops | Nwt Wild Fable Womens Flyaway Bandana Tank Top Red  Paisley Size M | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/NWT-WindRiver-Marled-Chunky-Knit-Sweater-Tan-Brown-Cream-Size-XL-6afd126d7049a18d5fe3072b": {
@@ -4987,9 +5112,19 @@
    "t": "Urban Outfitters | Tops | Urban Outfitters Black Buttonup Top | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Black-Cropped-ButtonUp-Shirt-with-ORing-Detail-6a41e84e420644112fe98e58": {
+   "d": "2026-12-08",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Black Cropped Buttonup Shirt  With Oring Detail | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Black-Ribbed-Open-Back-Short-Sleeve-Top-L-6aed293b970988f171fb11a4": {
    "d": "2026-12-04",
    "t": "Urban Outfitters | Tops | Urban Outfitters Black Ribbed Open Back Short  Sleeve Top L | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Black-Ruched-Short-Sleeve-Crop-Top-size-XS-669bdfc12839bccb6ca3fe4b": {
+   "d": "2026-12-08",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Black Ruched Short Sleeve Crop  Top Size Xs | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Blue-Crewneck-with-Yellow-Floral-Embroidery-6a690fcbb09b7c968fa616b2": {
@@ -5312,6 +5447,11 @@
    "t": "Fruit of the Loom | Shirts | Vintage Fruit Of The Loom Singlestitch Tshirt  | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Vintage-Moschino-Jeans-Rose-Floral-Mock-Neck-Sleeveless-Top-Navy-IT-44-6afbc8bc9709883f328f32d9": {
+   "d": "2026-12-08",
+   "t": "Moschino | Tops | Vintage Moschino Jeans Rose Floral Mock Neck Sleeveless  Top Navy It 44 | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Vintage-NOS-Fishing-Tee-Shirt-Mens-Large-Striped-USA-Comic-Funny-Dad-NWT-90s-6aedb4bc6bb7d6b386f22386": {
    "d": "2026-11-12",
    "t": "Vintage | Shirts | Vintage Nos Fishing Tee Shirt Mens Large Striped Usa  Comic Funny Dad Nwt 9s | Poshmark",
@@ -5390,6 +5530,11 @@
   "https://poshmark.com/listing/Womens-True-Religion-Embroidered-TShirt-Size-sp-6a6c358a310f1c6e20cb4bc1": {
    "d": "2026-11-17",
    "t": "Tops | Womens True Religion Embroidered Tshirt Size Sp | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Womens-White-Short-Sleeve-Drop-Shoulder-Imported-Casual-Tops-T-Shirts-6a142dc2ac1b04c0d065258d": {
+   "d": "2026-12-08",
+   "t": "Tops | Womens White Short Sleeve Drop Shoulder Imported Casual Tops T Shirts  | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Woolrich-Mens-White-Tshirt-6b0a235a1a24d07bd609e60f": {
@@ -5882,6 +6027,11 @@
    "t": "Sushi, the flying goldfish",
    "v": "no"
   },
+  "https://sunmatfabric.com/shop/manufacturer-site": {
+   "d": "2026-12-08",
+   "t": "Tie Dye Grateful Dead Shirt Does Anyone Actually Have This ...",
+   "v": "no"
+  },
   "https://supercrush.bandcamp.com/merch/goldfish-t-shirt": {
    "d": "2026-12-01",
    "t": "Goldfish T-shirt | Supercrush",
@@ -5950,6 +6100,11 @@
   "https://terraofheaven.com/products/brunette-t-shirt": {
    "d": "2026-11-08",
    "t": "Brunette\" T-shirt - Boho Tops for Sale | Terra of Heaven",
+   "v": "no"
+  },
+  "https://the-fashion-square.com/us/en/women/clothing/p/5nxkr85d/casablanca-mesh-long-sleeve-top": {
+   "d": "2026-12-08",
+   "t": "Casablanca Mesh long-sleeve top | The Fashion Square",
    "v": "no"
   },
   "https://the-retailer.com/en-us/products/travis-scott-utopia-circus-maximus-tour-merch-tee-white": {
@@ -6297,6 +6452,11 @@
    "t": "Daisy Street Kipper Fish Applique Graphic Cami | Urban Outfitters",
    "v": "no"
   },
+  "https://urbanoutfitters.com/shop/daisy-street-trinket-graphic-top": {
+   "d": "2026-12-08",
+   "t": "Daisy Street Trinket Graphic Top | Urban Outfitters",
+   "v": "no"
+  },
   "https://urbanoutfitters.com/shop/destination-vintage-graphic-tee": {
    "d": "2026-11-18",
    "t": "Destination Vintage Graphic Tee | Urban Outfitters",
@@ -6520,6 +6680,11 @@
   "https://visitsaltlake.com/listing/rainbow-ryders-hot-air-balloon-co/72404": {
    "d": "2026-11-09",
    "t": "Rainbow Ryders Hot Air Balloon Co. | a Salt Lake Air Sports Outdoors &  Recreation in Park City",
+   "v": "no"
+  },
+  "https://walmart.com/c/kp/cropped-tie-dye-shirt": {
+   "d": "2026-12-08",
+   "t": "Cropped Tie Dye Shirt Collection for Trendy Looks",
    "v": "no"
   },
   "https://walmart.com/c/kp/hot-air-balloon-shirt": {
