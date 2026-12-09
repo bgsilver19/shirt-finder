@@ -1,9 +1,9 @@
 {
- "google_query_index": 1,
- "last_google_date": "2026-12-08",
- "last_lens_date": "2026-12-08",
- "last_poshmark_date": "2026-12-08",
- "last_run_date": "2026-12-08",
+ "google_query_index": 2,
+ "last_google_date": "2026-12-09",
+ "last_lens_date": "2026-12-09",
+ "last_poshmark_date": "2026-12-09",
+ "last_run_date": "2026-12-09",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 31,
+ "poshmark_query_index": 32,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -640,6 +640,11 @@
   "ebay:920088436942": {
    "d": "2026-12-08",
    "t": "Urban Outfitters Graphic Tee Womens M Lime Green Tokyo Tiger Long Sleeve Cinch",
+   "v": "no"
+  },
+  "ebay:920233379409": {
+   "d": "2026-12-09",
+   "t": "Billy Strings Billy Tour 26' Tie Dye UFO Goat Skateboard Graphic T-Shirt Large",
    "v": "no"
   },
   "ebay:940120373214": {
@@ -1315,6 +1320,11 @@
   "https://ebay.com/shop/graphic-tee-urban-outfitters": {
    "d": "2026-11-10",
    "t": "25+ Graphic Tee Urban Outfitters for sale | Updated Nov 2026",
+   "v": "no"
+  },
+  "https://ebay.com/shop/hot-air-balloon-shirt": {
+   "d": "2026-12-09",
+   "t": "25+ Hot Air Balloon Shirt for sale | Updated Dec 2026",
    "v": "no"
   },
   "https://ebay.com/shop/nirvana-urban-outfitters": {
@@ -2017,6 +2027,11 @@
    "t": "Funny Cats Png Birthday Party Celebration Baby Kitten Image Watercolor Tabby Cat Breeds Sublimation",
    "v": "no"
   },
+  "https://etsy.com/listing/4526390391/cowboy-cat-riding-shark-t-shirt-rainbow": {
+   "d": "2026-12-09",
+   "t": "Cowboy Cat Riding Shark T-Shirt | Rainbow Vomiting Graphic Tee",
+   "v": "no"
+  },
   "https://etsy.com/listing/4532406372/paragliding-shirt-extreme-sports-gift": {
    "d": "2026-12-07",
    "t": "This item is unavailable - Etsy",
@@ -2290,6 +2305,11 @@
   "https://etsy.com/market/hot_air_balloon_crew_t_shirt": {
    "d": "2026-11-09",
    "t": "Hot Air Balloon Crew T Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/hot_air_balloon_iron_on_transfer": {
+   "d": "2026-12-09",
+   "t": "Hot Air Balloon Iron on Transfer - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/hot_air_balloon_shirt": {
@@ -2820,6 +2840,11 @@
   "https://farfetch.com/shopping/men/casablanca-galaxy-court-geometric-print-silk-shirt-item-30967291.aspx": {
    "d": "2026-12-08",
    "t": "Casablanca Galaxy Court geometric-print Silk Shirt | Blue ...",
+   "v": "no"
+  },
+  "https://farfetch.com/shopping/men/casablanca-graphic-mountain-graphic-print-shirt-item-30936190.aspx": {
+   "d": "2026-12-09",
+   "t": "Casablanca Graphic Mountain Silk Shirt | Blue | FARFETCH",
    "v": "no"
   },
   "https://farfetch.com/shopping/men/casablanca-los-angeles-store-short-sleeve-t-shirt-item-31439021.aspx": {
@@ -3457,6 +3482,11 @@
    "t": "Dreamy Balloon & Goldfish Color Temporary Tattoos | LCHEER",
    "v": "no"
   },
+  "https://linkedin.com/company/rainbow-ryders-hot-air-balloon-company-inc.": {
+   "d": "2026-12-09",
+   "t": "Rainbow Ryders Hot Air Balloon Company, Inc. | LinkedIn",
+   "v": "no"
+  },
   "https://liquidblue.com/music/rock-and-roll/grateful-dead/parachuting-bears-tie-dye-t-shirt": {
    "d": "2026-11-13",
    "t": "Parachuting Bears Tie-Dye T-Shirt ( 5XL )",
@@ -3500,6 +3530,11 @@
   "https://made4walkin.com/products/wild-child-t-shirt-gypsy-ivory-short-sleeve-top-with-graphic-print-great-for-festivals-cast-a-spell-available-in-small-medium-or-large": {
    "d": "2026-11-08",
    "t": "Wild Child T Shirt Gypsy Ivory Short Sleeve Top With Graphic ...",
+   "v": "no"
+  },
+  "https://magazine.outdoornebraska.gov/stories/travel-and-adventure/floating-on-the-breeze": {
+   "d": "2026-12-09",
+   "t": "Floating on the Breeze | Nebraskaland Magazine",
    "v": "no"
   },
   "https://magnoliapearl.com/bg/products/all-hail-love-tee-sundip": {
@@ -3887,6 +3922,11 @@
    "t": "Women's Addison Sweater Model",
    "v": "no"
   },
+  "https://phoenix.org/attractions/ryding-on-a-rainbow-hot-air-balloon-company-gives-bucket-list-opportunity/article_a2041a7e-f89d-11ec-b5be-bb3d4ecaeb0e.html": {
+   "d": "2026-12-09",
+   "t": "Ryding' on a Rainbow: Hot air balloon company gives bucket list opportunity  | Attractions | phoenix.org",
+   "v": "no"
+  },
   "https://phoenixmag.com/2023/06/13/on-the-up-and-up-rainbow-ryders-celebrates-40-years-in-the-valley": {
    "d": "2026-11-13",
    "t": "On the Up and Up: Rainbow Ryders Celebrates 40 Years in the Valley -  PHOENIX magazine",
@@ -3910,6 +3950,11 @@
   "https://pinterest.com/pin/skydiving-tshirts-tshirt-designs--615726580292942513": {
    "d": "2026-11-25",
    "t": "Skydiving T-Shirts & T-Shirt Designs | Zazzle",
+   "v": "no"
+  },
+  "https://pixels.com/featured/rainbow-stripes-on-hot-air-balloon-gail-shotlander.html": {
+   "d": "2026-12-09",
+   "t": "Rainbow Stripes On Hot Air Balloon Art Print by Gail Shotlander - Pixels",
    "v": "no"
   },
   "https://poshmark.ca/browse/urban-outfitters-oversized-sweater": {
@@ -3980,6 +4025,11 @@
   "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Tees___Short_Sleeve": {
    "d": "2026-11-17",
    "t": "Urban Outfitters Short Sleeve T-Shirts for Women on Sale up to 90% Off:  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Tees___Short_Sleeve--color-Blue": {
+   "d": "2026-12-09",
+   "t": "Urban Outfitters Blue Short Sleeve T-Shirts for Women on Sale up to 90%  Off: Poshmark",
    "v": "no"
   },
   "https://poshmark.com/brand/Urban_Renewal-Women-Tops-Tees___Short_Sleeve--color-Blue": {
@@ -4090,6 +4140,11 @@
   "https://poshmark.com/listing/3-Spooky-Ghosts-Halloween-Graphic-Tee-Spooky-Season-Fall-Autumn-Tee-6a83cad324cc87a68e03195e": {
    "d": "2026-11-11",
    "t": "Tops | 3 Spooky Ghosts Halloween Graphic Tee Spooky Season Fall Autumn Tee  | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/638-Pink-Floyd-Officially-Licensed-via-Urban-Outfitters-6af3ca72105c582868cd8b9a": {
+   "d": "2026-12-09",
+   "t": "Pink Floyd | Shirts | 638 Pink Floyd Officially Licensed Via Urban  Outfitters | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/APC-Wool-Birkin-Jacquard-Sweater-S-Designer-Knit-6ab83410a1bf2047275b345f": {
@@ -5207,6 +5262,11 @@
    "t": "Urban Outfitters | Pants & Jumpsuits | Uo Balloon Cargo Pant Iets Frans |  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/UO-Serena-Satin-Dolman-Wrap-Dress-Womens-Size-XS-685ef00ddbd8f0a480ab522d": {
+   "d": "2026-12-09",
+   "t": "Urban Outfitters | Dresses | Uo Serena Satin Dolman Wrap Dress Womens Size  Xs | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/URBAN-OUTFITTERS-Elisabeth-Sweater-ELISABETH-SILVER-SPARKLE-CROP-SWEATER-6ad1462c88963f3a24d73f25": {
    "d": "2026-11-28",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Elisabeth Sweater Elisabeth  Silver Sparkle Crop Sweater | Poshmark",
@@ -5260,6 +5320,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-BDG-Flannel-Shirt-XS-NWT-6ad183b38091efba4e9784e5": {
    "d": "2026-11-21",
    "t": "Urban Outfitters BDG Flannel Shirt * XS * NWT",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-BDG-Ripped-T-Shirt-with-Paisley-Design-6afea16f88963f85293defc2": {
+   "d": "2026-12-09",
+   "t": "Urban Outfitters BDG Ripped T Shirt with Paisley Design",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Balloon-Cargo-Parachute-Pants-Size-2-in-Cream-6618a65915ad5443986a1af8": {
@@ -5355,6 +5420,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Grey-Tee-with-Navy-NYC-1990-Graphic-6aeb6509a0b935e15e845a4c": {
    "d": "2026-11-11",
    "t": "Urban Outfitters | Tops | Urban Outfitters Grey Tee With Navy Nyc 99  Graphic | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Harlow-Grommet-Studded-Tank-Top-in-Black-6af4ebac7625b11ab2e81e46": {
+   "d": "2026-12-09",
+   "t": "Urban Outfitters Harlow Grommet Studded Tank Top in Black",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Hoodie-Sweatshirt-Tie-Dye-Iets-Frans-Mens-Size-Small-6a7c1681a1bf20acc1aaa8cd": {
@@ -5492,6 +5562,11 @@
    "t": "Urban Outfitters | Tops | Urban Outfitters Uo Leo Souvenir Buttondown Top  Xs Like New | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-UO-lime-green-mini-dress-with-tie-back-detail-size-S-coquette-6ad31ca44765b088cb0142f4": {
+   "d": "2026-12-09",
+   "t": "Urban Outfitters | Dresses | Urban Outfitters Uo Lime Green Mini Dress With  Tie Back Detail Size S Coquette | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Velour-bomber-jacket-675481f4f33f71e8ad8f3a2d": {
    "d": "2026-11-09",
    "t": "Urban Outfitters | Jackets & Coats | Urban Outfitters Velour Bomber Jacket  | Poshmark",
@@ -5525,6 +5600,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-high-low-ribbed-tank-6ac0174f571a7e34e0619eee": {
    "d": "2026-11-16",
    "t": "Urban Outfitters high low ribbed tank",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-hot-pink-ribbed-lettuceedge-cami-NWT-6aeb489ace5b0aaba1593965": {
+   "d": "2026-12-09",
+   "t": "Urban Outfitters hot pink ribbed lettuce-edge cami NWT",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-iets-frans-Pink-Sweats-6463d08604166d8e318e98de": {
@@ -5940,6 +6020,11 @@
   "https://rgj.com/picture-gallery/life/2015/09/09/photo-rewind-characters-at-reno-balloon-race/71939788": {
    "d": "2026-11-21",
    "t": "Photo rewind: 'Characters' at Reno Balloon Race",
+   "v": "no"
+  },
+  "https://robertgraham.us/products/50r26211c-960-tengu-short-sleeve-button-down-shirt": {
+   "d": "2026-12-09",
+   "t": "TENGU SHORT SLEEVE BUTTON DOWN SHIRT",
    "v": "no"
   },
   "https://rocksoup.net/products/aris-moore-shirt-pre-order": {
@@ -6970,6 +7055,11 @@
   "https://zazzle.com/funny+skydiving+tshirts": {
    "d": "2026-12-01",
    "t": "Funny Skydiving T-Shirts & T-Shirt Designs | Zazzle",
+   "v": "no"
+  },
+  "https://zegalba.tumblr.com/post/716073661726064640/issey-miyake-aya-takano-mesh-shirt-2004": {
+   "d": "2026-12-09",
+   "t": "ISSEY MIYAKE: Aya Takano Mesh Shirt (2004)",
    "v": "no"
   },
   "https://zumiez.com/ngorder-pink-floyd-pink-vintage-wash-t-shirt.html": {
