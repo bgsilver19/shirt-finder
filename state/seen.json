@@ -1,9 +1,9 @@
 {
- "google_query_index": 2,
- "last_google_date": "2026-12-09",
- "last_lens_date": "2026-12-09",
- "last_poshmark_date": "2026-12-09",
- "last_run_date": "2026-12-09",
+ "google_query_index": 3,
+ "last_google_date": "2026-12-10",
+ "last_lens_date": "2026-12-10",
+ "last_poshmark_date": "2026-12-10",
+ "last_run_date": "2026-12-10",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 32,
+ "poshmark_query_index": 33,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -307,6 +307,11 @@
    "t": "Small Vintage 70s Beatles Yellow Submarine T-shirt",
    "v": "no"
   },
+  "ebay:278392365534": {
+   "d": "2026-12-10",
+   "t": "Vintage 90s All Over Print Fish Tshirt XL White Single Stitch Hand Painted VTG",
+   "v": "no"
+  },
   "ebay:286077418640": {
    "d": "2026-12-03",
    "t": "Men's Urban Outfitters BDG UO Sz L Celestial Plane Pink Tie Dye T-Shirt",
@@ -555,6 +560,11 @@
   "ebay:407059723238": {
    "d": "2026-12-08",
    "t": "Urban Outfitters \"Pure Love Eternal\" Tiger graphic streetwear baby tee womens S",
+   "v": "no"
+  },
+  "ebay:407169687579": {
+   "d": "2026-12-10",
+   "t": "Brand New Urban Outfitters Women's Emotionally Unavailable Graphic Tee S-2XL",
    "v": "no"
   },
   "ebay:407365051318": {
@@ -1042,9 +1052,19 @@
    "t": "Navy L'Arche Du Polo Short Sleeve T-Shirt | Casablanca Paris",
    "v": "no"
   },
+  "https://casablancapolo.com/products/cuban-collar-silk-shirt-movie-poster": {
+   "d": "2026-12-10",
+   "t": "Cuban Collar Silk Shirt - Movie Poster \u2013 Casablanca",
+   "v": "no"
+  },
   "https://celebrateprints.com/products/rainbow-trout-fishing-fisherman-tshirt": {
    "d": "2026-11-24",
    "t": "Rainbow Trout Fishing Fisherman T-Shirt - Celebrate Prints",
+   "v": "no"
+  },
+  "https://cettire.com/products/casablanca-psychedelic-nirvana-long-sleeved-shirt-950392374/cmVhY3Rpb24vcHJvZHVjdDpFNjg4Zk44a2d3dHo5NEZnaQ==": {
+   "d": "2026-12-10",
+   "t": "Casablanca Psychedelic Nirvana Long-Sleeved Shirt \u2013 Cettire",
    "v": "no"
   },
   "https://cettire.com/products/casablanca-psychedelic-nirvana-long-sleeved-shirt-950392374/cmVhY3Rpb24vcHJvZHVjdDpSZG5wY3ljaEVldmZlSndjTA==": {
@@ -1140,6 +1160,11 @@
   "https://depop.com/beetroot_printmaking": {
    "d": "2026-11-10",
    "t": "beetroot_printmaking's Shop | Depop",
+   "v": "no"
+  },
+  "https://depop.com/products/bens_nana-gorillaz-humanz-album": {
+   "d": "2026-12-10",
+   "t": "Gorillaz - Humanz - Album - Poster -... | Depop",
    "v": "no"
   },
   "https://depop.com/products/mayatraberr-urban-outfitter-ed-hardy-c40d": {
@@ -1792,6 +1817,11 @@
    "t": "VINTAGE '79 Santana Band Shirt - Etsy",
    "v": "no"
   },
+  "https://etsy.com/listing/1808472068/3-skeletons-skateboarding-vintage-90s": {
+   "d": "2026-12-10",
+   "t": "3 Skeletons Skateboarding Vintage 90s Graphic Style Shirt, Retro Skeleton Skateboard Shirt, Skate y2k Clothes, Skatet Lo",
+   "v": "no"
+  },
   "https://etsy.com/listing/1809228742/parachutist-sublimation-socks-unique": {
    "d": "2026-11-19",
    "t": "Parachutist Crew Socks - Sublimation Print, Skydiving Gift",
@@ -1850,6 +1880,11 @@
   "https://etsy.com/listing/1889756423/rainbow-trout-fishing-png-jumping-fish": {
    "d": "2026-11-19",
    "t": "Rainbow Trout Fishing PNG: Jumping Fish Sublimation Design (Digital Download)",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1895682469/sun-face-graphic-tee-vintage-sun-t-shirt": {
+   "d": "2026-12-10",
+   "t": "Sun Face Graphic Tee, Vintage Style Sun T-Shirt, Celestial Sun Design, Boho Sun Shirt, Retro Sun Art Tee, Cool Casual Gi",
    "v": "no"
   },
   "https://etsy.com/listing/1905168503/5-loaves-2-fish-and-loaves-shirt-bible": {
@@ -1965,6 +2000,11 @@
   "https://etsy.com/listing/4472257824/cute-goldfish-graphic-shirt-blub-blub": {
    "d": "2026-11-25",
    "t": "Cute Goldfish Graphic Shirt, Blub Blub Fish Shirt, Aquarium Lover Gift,  Funny Minimalist Pet Shirt, Whimsical Ocean Lif",
+   "v": "no"
+  },
+  "https://etsy.com/listing/4474235360/vintage-1970s-fritzi-of-california-t": {
+   "d": "2026-12-10",
+   "t": "Vintage 1970s Fritzi of California T Shirt Sz 6. - Etsy",
    "v": "no"
   },
   "https://etsy.com/listing/4474916577/vince-staples-big-fish-theory-t-shirt": {
@@ -2402,6 +2442,11 @@
    "t": "Noahs Ark T Shirt - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/organic_cotton_octopus_tshirt": {
+   "d": "2026-12-10",
+   "t": "Organic Cotton Octopus Tshirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/paint_fish_shirt": {
    "d": "2026-11-29",
    "t": "Paint Fish Shirt - Etsy",
@@ -2590,6 +2635,11 @@
   "https://etsy.com/sg-en/market/funky_t_shirts": {
    "d": "2026-11-11",
    "t": "Funky T Shirts - Etsy Singapore",
+   "v": "no"
+  },
+  "https://etsy.com/shop/LostDezigns": {
+   "d": "2026-12-10",
+   "t": "LostDezigns - Etsy",
    "v": "no"
   },
   "https://etsy.com/shop/RainbowSublimationCo": {
@@ -3047,6 +3097,11 @@
    "t": "Travis Scott Travis Scott Utopia Tour Demon Tee Shirt | Grailed",
    "v": "no"
   },
+  "https://grailed.com/listings/92832412-casablanca-long-sleeve-crew-neck-t-shirt-with-all-over-print-in-multicolor-stretch-tech-fabric-for-men": {
+   "d": "2026-12-10",
+   "t": "Casablanca Long Sleeve Crew Neck T-Shirt with All-Over Print ...",
+   "v": "no"
+  },
   "https://grailed.com/listings/98208945-casablanca-casablanca-short-sleeve-silk-shirt": {
    "d": "2026-11-22",
    "t": "Casablanca Casablanca Short-Sleeve Silk Shirt | Grailed",
@@ -3135,6 +3190,11 @@
   "https://ideal.house/community/news/georgetown-pop-ups-unique-gifts-for-hearth-and-heart": {
    "d": "2026-11-20",
    "t": "Georgetown Pop-up's Unique Gifts for Hearth and Heart",
+   "v": "no"
+  },
+  "https://iloveserendipity.com/collections/graphic-tee": {
+   "d": "2026-12-10",
+   "t": "Women's Graphic Tees | Fun & Expressive \u2013 Serendipity \u2013 s e r e n d i p i t  y",
    "v": "no"
   },
   "https://in.dhgate.com/product/end-of-the-rainbow-funny-trout-fishing-graphic/1120684387.html": {
@@ -3667,6 +3727,11 @@
    "t": "Patagonia Tie Dye T-Shirts for Men | Mercari",
    "v": "no"
   },
+  "https://mercari.com/us/shop/purple-crop-t-shirt": {
+   "d": "2026-12-10",
+   "t": "Purple Crop T Shirt | Mercari",
+   "v": "no"
+  },
   "https://mercari.com/us/shop/urban-outfitters-adult-t-shirts": {
    "d": "2026-11-28",
    "t": "Urban Outfitters Adult T-Shirts | Mercari",
@@ -4052,6 +4117,11 @@
    "t": "Bdg Cropped Sweater for Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/browse/black-and-white-hot-pink-off-shoulder-top": {
+   "d": "2026-12-10",
+   "t": "Black And White Hot Pink Off Shoulder Top for Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/browse/elastic-jeans-urban-outfitters": {
    "d": "2026-11-19",
    "t": "Elastic Jeans Urban Outfitters for Sale up to 90% Off: Poshmark",
@@ -4235,6 +4305,11 @@
   "https://poshmark.com/listing/Biggie-smalls-medium-blue-graphic-preowned-Tshirt-669577379d05c41c8f460f69": {
    "d": "2026-11-14",
    "t": "Shirts | Biggie Smalls Medium Blue Graphic Preowned Tshirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Black-Floral-Embroidered-Sweater-664eabc71df6361c064ef2c2": {
+   "d": "2026-12-10",
+   "t": "Sweaters | Black Floral Embroidered Sweater | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Black-TShirt-with-Gold-Glitter-What-the-Elf-text-698a54955919e006503ac602": {
@@ -4502,6 +4577,11 @@
    "t": "FARM Rio | Tops | Farm Riotropical Tapestry Ruffled Blouse | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Farm-Rio-Inspired-AQUA-Floral-Border-Print-Boho-Mini-Dress-size-Medium-6b0ffee6de4883991aec0e94": {
+   "d": "2026-12-10",
+   "t": "Aqua | Dresses | Farm Rio Inspired Aqua Floral Border Print Boho Mini Dress  Size Medium | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Fit-for-a-King-Graphic-Band-Tee-66f05f5b147b98417f7449e9": {
    "d": "2026-11-15",
    "t": "Shirts | Fit For A King Graphic Band Tee | Poshmark",
@@ -4675,6 +4755,11 @@
   "https://poshmark.com/listing/Kids-Pink-White-O-Fish-Ally-3-Custom-Birthday-shirt-6a4bc9ce21b8010955e5a760": {
    "d": "2026-11-16",
    "t": "Shirts & Tops | Kids Pink White O Fish Ally 3 Custom Birthday Shirt |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Kimchi-Blue-Elise-Confetti-Knit-Mockneck-Pullover-Crop-Sweater-Urban-Outfitters-6afa508df00c5599becbd885": {
+   "d": "2026-12-10",
+   "t": "Anthropologie | Sweaters | Kimchi Blue Elise Confetti Knit Mockneck  Pullover Crop Sweater Urban Outfitters | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Knitted-Sweater-5e56d6bd22bd7c0e8c062e33": {
@@ -4880,6 +4965,11 @@
   "https://poshmark.com/listing/NWOT-Urban-Outfitters-Bon-Jovi-Photo-Graphic-Tee-Size-Large-6ad6ce12db942072f0a6c472": {
    "d": "2026-11-09",
    "t": "Urban Outfitters | Tops | Nwot Urban Outfitters Bon Jovi Photo Graphic Tee  Size Large | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/NWOT-Urban-Outfitters-Ramones-Star-Graphic-Long-Sleeve-Tee-Size-Large-6afa7256181de1b49fdedece": {
+   "d": "2026-12-10",
+   "t": "NWOT Urban Outfitters Ramones Star Graphic Long Sleeve Tee Size Large",
    "v": "no"
   },
   "https://poshmark.com/listing/NWT-Crazy-Shirts-Chocolate-Dyed-Monkey-Tshirt-kids-size-medium-61d0ff4b2e8e44f519936415": {
@@ -5732,6 +5822,11 @@
    "t": "Vintage | Shirts | Vintage Streetwear Xl Faded Hawaiian Legends Surf Spell  Out Double Sided Tshirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Vintage-Susann-D-Hand-Knit-100-Wool-Sweater-Small-Blue-Fair-Isle-Shetland-90s-6ab64b2ac5c2ed35a770f206": {
+   "d": "2026-12-10",
+   "t": "Susann D | Sweaters | Vintage Susann D Hand Knit 0 Wool Sweater Small Blue  Fair Isle Shetland 90s | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Vintage-T-Shirt-L-Blue-Maine-York-Beach-Lighthouse-Souvenir-Single-Stitch-80s-6ae8e93906c773296eeb77f2": {
    "d": "2026-11-18",
    "t": "Vintage | Shirts | Vintage T Shirt L Blue Maine York Beach Lighthouse  Souvenir Single Stitch 8s | Poshmark",
@@ -5780,6 +5875,11 @@
   "https://poshmark.com/listing/Womens-True-Religion-Embroidered-TShirt-Size-sp-6a6c358a310f1c6e20cb4bc1": {
    "d": "2026-11-17",
    "t": "Tops | Womens True Religion Embroidered Tshirt Size Sp | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Womens-Vtg-THML-Heather-Gray-Sweater-with-Multicolor-Embroidery-691a639db09b7c63506143b8": {
+   "d": "2026-12-10",
+   "t": "Elan | Sweaters | Womens Vtg Thml Heather Gray Sweater With Multicolor  Embroidery | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Womens-White-Short-Sleeve-Drop-Shoulder-Imported-Casual-Tops-T-Shirts-6a142dc2ac1b04c0d065258d": {
@@ -6025,6 +6125,11 @@
   "https://rgj.com/picture-gallery/life/2015/09/09/photo-rewind-characters-at-reno-balloon-race/71939788": {
    "d": "2026-11-21",
    "t": "Photo rewind: 'Characters' at Reno Balloon Race",
+   "v": "no"
+  },
+  "https://robertgraham.us/products/50r26211b-960-tengu-short-sleeve-button-down-shirt-big": {
+   "d": "2026-12-10",
+   "t": "TENGU SHORT SLEEVE BUTTON DOWN SHIRT BIG",
    "v": "no"
   },
   "https://robertgraham.us/products/50r26211c-960-tengu-short-sleeve-button-down-shirt": {
@@ -6292,6 +6397,11 @@
    "t": "Goldfish T-shirt | Supercrush",
    "v": "no"
   },
+  "https://surfersjournal.com/product-category/shop-all": {
+   "d": "2026-12-10",
+   "t": "Shop All - The Surfers Journal",
+   "v": "no"
+  },
   "https://susanjoypaul.com/2022/08/29/trains-pontoons-hot-air-balloons-hitch-a-ride-to-colorados-backcountry": {
    "d": "2026-11-27",
    "t": "Trains, Pontoons & Hot Air Balloons: Hitch a Ride to Colorado's Backcountry  | Susan Joy Paul",
@@ -6532,6 +6642,11 @@
    "t": "RIOT SOCIETY Floral Koi Womens Boyfriend Tee - BROWN | Tillys",
    "v": "no"
   },
+  "https://tillys.com/product/riot-society-fuji-wave-womens-tee/541563110.html": {
+   "d": "2026-12-10",
+   "t": "Koi Cherry Blossoms Wave Puff Boyfriend Tee - Graphite - Graphite Comfort Colors / S",
+   "v": "no"
+  },
   "https://tillys.com/product/riot-society-koi-girls-boyfriend-tee-/543845100.html": {
    "d": "2026-11-10",
    "t": "Koi Cherry Blossoms Wave Girls Tee - Black - Black / L",
@@ -6540,6 +6655,11 @@
   "https://tillys.com/product/salty-crew-fish-fight-mens-tee/541692100.html": {
    "d": "2026-11-10",
    "t": "SALTY CREW Fish Fight Mens Tee - Black - Size: Large",
+   "v": "no"
+  },
+  "https://tillys.com/product/salty-crew-ichiban-mens-tee/527275150.html": {
+   "d": "2026-12-10",
+   "t": "Salty Crew Ichiban Short-Sleeve T-Shirt - White",
    "v": "no"
   },
   "https://tillys.com/product/tokyo-koi-fish-mens-tee/54793515006.html": {
@@ -6965,6 +7085,11 @@
   "https://walmart.com/ip/NB-MUSCLE-TANK/19076306926": {
    "d": "2026-11-14",
    "t": "No Boundaries Boxy Fit Heavyweight Graphic Muscle Tank Top, Men's XS-5XL -  Walmart.com",
+   "v": "no"
+  },
+  "https://walmart.com/ip/No-Boundaries-Boxy-Fit-Heavyweight-Graphic-Muscle-Tank-Top-Men-s-XS-5XL/19022971449": {
+   "d": "2026-12-10",
+   "t": "No Boundaries Boxy Fit Heavyweight Graphic Muscle Tank Top, Men's Xs-5xl, Orange",
    "v": "no"
   },
   "https://walmart.com/ip/No-Boundaries-Boxy-Fit-Heavyweight-Graphic-Muscle-Tank-Top-Men-s-XS-5XL/19068468536": {
