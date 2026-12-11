@@ -1,9 +1,9 @@
 {
- "google_query_index": 3,
- "last_google_date": "2026-12-10",
- "last_lens_date": "2026-12-10",
- "last_poshmark_date": "2026-12-10",
- "last_run_date": "2026-12-10",
+ "google_query_index": 4,
+ "last_google_date": "2026-12-11",
+ "last_lens_date": "2026-12-11",
+ "last_poshmark_date": "2026-12-11",
+ "last_run_date": "2026-12-11",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 33,
+ "poshmark_query_index": 34,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -117,6 +117,11 @@
    "t": "1970s Pink Floyd Novis Ordo Seclorum Shirt XS Rock Concert Tour",
    "v": "no"
   },
+  "ebay:167167028242": {
+   "d": "2026-12-11",
+   "t": "Vintage BEATLES Shirt Mens Large 1970s Yellow Submarine Winterland Psychedelic",
+   "v": "no"
+  },
   "ebay:167631557609": {
    "d": "2026-12-08",
    "t": "URBAN OUTFITTERS LIGHT BLUE ALL OVER ANGEL/CHERUB BUTTON UP TOP Medium",
@@ -167,6 +172,11 @@
    "t": "Sportswear Originals Psychedelic Art Woman Water Yacht Boat ...",
    "v": "no"
   },
+  "ebay:196412209065": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Ripple Butterfly Light Blue Short Sleeve T-Shirt Sz Medium New",
+   "v": "no"
+  },
   "ebay:198304681731": {
    "d": "2026-12-09",
    "t": "Vintage 90s Ocean Sea Turtles All Over Print T Shirt Vtg Nature Habitat AOP USA",
@@ -205,6 +215,11 @@
   "ebay:226402071561": {
    "d": "2026-12-06",
    "t": "True authentic vintage Santana Band concert T-shirt inner ...",
+   "v": "no"
+  },
+  "ebay:235456049160": {
+   "d": "2026-12-11",
+   "t": "Women\u2019s Urban Outfitters Crop Top Shirt Multicolor Size Small Knit Rainbow",
    "v": "no"
   },
   "ebay:236830152667": {
@@ -570,6 +585,11 @@
   "ebay:407365051318": {
    "d": "2026-12-08",
    "t": "Urban Outfitters Womens Graphic Baby Tee Pink Pure Love Eternal Tiger Small",
+   "v": "no"
+  },
+  "ebay:407388921153": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Cosmic Flowers Tee S/M Cream Oversized Celestial Floral Graphic",
    "v": "no"
   },
   "ebay:800024398893": {
@@ -1282,6 +1302,11 @@
    "t": "TONY TAFURO - DOMICILE TOKYO ONLINE SHOP",
    "v": "no"
   },
+  "https://dope.gallery/shop/p/spring-james-jean-print": {
+   "d": "2026-12-11",
+   "t": "James Jean Spring 2021, Signed Limited Edition Print - Dope ...",
+   "v": "no"
+  },
   "https://dreamstime.com/illustration/rainbow-parachute.html": {
    "d": "2026-11-13",
    "t": "Rainbow Parachute Stock Illustrations \u2013 119 Rainbow Parachute Stock  Illustrations, Vectors & Clipart - Dreamstime",
@@ -1472,6 +1497,11 @@
    "t": "Funky Print Tshirts - Etsy Australia",
    "v": "no"
   },
+  "https://etsy.com/au/market/funky_t_shirt": {
+   "d": "2026-12-11",
+   "t": "Funky T Shirt - Etsy Australia",
+   "v": "no"
+  },
   "https://etsy.com/au/market/funky_t_shirts": {
    "d": "2026-11-11",
    "t": "Funky T Shirts - Etsy Australia",
@@ -1495,6 +1525,11 @@
   "https://etsy.com/au/market/stimming_shirt": {
    "d": "2026-11-11",
    "t": "Stimming Shirt - Etsy Australia",
+   "v": "no"
+  },
+  "https://etsy.com/au/market/vintage_fish_shirt_mens": {
+   "d": "2026-12-11",
+   "t": "Vintage Fish Shirt Mens - Etsy Australia",
    "v": "no"
   },
   "https://etsy.com/ca/listing/1704527788/disco-mounted-fish-mirror-ball-goldfish": {
@@ -1522,6 +1557,11 @@
    "t": "Funky T Shirts - Etsy Canada",
    "v": "no"
   },
+  "https://etsy.com/ca/market/goldfish_with_shark_fin": {
+   "d": "2026-12-11",
+   "t": "Goldfish With Shark Fin - Etsy Canada",
+   "v": "no"
+  },
   "https://etsy.com/ca/market/koi_fish_tshirt": {
    "d": "2026-11-29",
    "t": "Koi Fish Tshirt - Etsy Canada",
@@ -1530,6 +1570,11 @@
   "https://etsy.com/ca/market/monochromatic_shirt": {
    "d": "2026-11-17",
    "t": "Monochromatic Shirt - Etsy Canada",
+   "v": "no"
+  },
+  "https://etsy.com/ca/market/shoes_graphic_tee": {
+   "d": "2026-12-11",
+   "t": "Shoes Graphic Tee - Etsy Canada",
    "v": "no"
   },
   "https://etsy.com/ca/market/urban_outfitters_home": {
@@ -1720,6 +1765,11 @@
   "https://etsy.com/listing/1666264205/patriotic-motocross-digital-clipart-usa": {
    "d": "2026-11-19",
    "t": "Patriotic Motocross Digital Clipart | USA American Flag Rider | Printable  Sublimation PNG Clip Art | Dirt Bike Graphics",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1675627669/cherry-wall-art-dopamine-aesthetic-retro": {
+   "d": "2026-12-11",
+   "t": "Cherry Wall Art, Dopamine Aesthetic, Retro Funky Cherry Painting,  Maximalist Decor, Trendy Downloadable Art, Preppy Dor",
    "v": "no"
   },
   "https://etsy.com/listing/1679538850/gymnastics-birthday-shirt-girls-rainbow": {
@@ -1932,9 +1982,19 @@
    "t": "Gymnastics Birthday Girl Shirt, Rainbow Glitter Gymnast Long Sleeve Custom Tumble Beam Bars",
    "v": "no"
   },
+  "https://etsy.com/listing/4350233749/vintage-y2k-aeropostale-aop-stars-cute": {
+   "d": "2026-12-11",
+   "t": "Vintage Y2K Aeropostale AOP Stars Cute Grunge Thermal Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/listing/4357338824/vintage-japanese-koi-fish-t-shirt": {
    "d": "2026-11-11",
    "t": "Vintage Japanese Koi Fish T-Shirt: Nautical Art Nouveau Style",
+   "v": "no"
+  },
+  "https://etsy.com/listing/4359917344/vintage-wildlife-duck-comfort-colors-t": {
+   "d": "2026-12-11",
+   "t": "Vintage Wildlife Duck Comfort Colors\u00ae T Shirt | Retro Duck Hunting Tee |  Flying Ducks Tshirt | Mallard Naturecore Shirt",
    "v": "no"
   },
   "https://etsy.com/listing/4363562242/just-a-girl-who-loves-horses-png-horse": {
@@ -1975,6 +2035,11 @@
   "https://etsy.com/listing/4395915329/fish-around-and-find-trout-funny-t-shirt": {
    "d": "2026-11-18",
    "t": "Fish Around And Find Trout Funny T-shirt, Vintage Graphic Tee, Meme Tshirt, Unhinged Clothes, Gift for Fisherman, Ironic",
+   "v": "no"
+  },
+  "https://etsy.com/listing/4404484558/koi-fish-wall-art-japanese-ripple": {
+   "d": "2026-12-11",
+   "t": "Koi Fish Wall Art, Japanese Ripple Illustration, Minimal Green & Orange  Print, Zen Water Poster - Etsy",
    "v": "no"
   },
   "https://etsy.com/listing/4412999425/anglerfish-vintage-t-shirt-minimalist": {
@@ -2167,9 +2232,24 @@
    "t": "Angelfish T Shirt - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/angler_fish_swimming_shirt": {
+   "d": "2026-12-11",
+   "t": "Angler Fish Swimming Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/aqua_pants_outfit": {
    "d": "2026-11-20",
    "t": "Aqua Pants Outfit - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/aquarium_shirt_women": {
+   "d": "2026-12-11",
+   "t": "Aquarium Shirt Women - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/aquarium_style_shirt": {
+   "d": "2026-12-11",
+   "t": "Aquarium Style Shirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/are_you_my_mother_shirt": {
@@ -2180,6 +2260,11 @@
   "https://etsy.com/market/arowana_fish_shirt": {
    "d": "2026-11-17",
    "t": "Arowana Fish Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/arowana_mens_shirt": {
+   "d": "2026-12-11",
+   "t": "Arowana Mens Shirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/arowana_tshirt": {
@@ -2392,9 +2477,19 @@
    "t": "Koi Fish Crop Top - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/koi_fish_fashion": {
+   "d": "2026-12-11",
+   "t": "Koi Fish Fashion - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/koi_fish_shirt": {
    "d": "2026-12-04",
    "t": "Koi Fish Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/koi_fish_sunglasses": {
+   "d": "2026-12-11",
+   "t": "Koi Fish Sunglasses - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/koi_fish_tee": {
@@ -2440,6 +2535,11 @@
   "https://etsy.com/market/noahs_ark_t_shirt": {
    "d": "2026-11-22",
    "t": "Noahs Ark T Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/orange_pink_tapestry": {
+   "d": "2026-12-11",
+   "t": "Orange Pink Tapestry - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/organic_cotton_octopus_tshirt": {
@@ -2490,6 +2590,11 @@
   "https://etsy.com/market/rainbowfish_shirt": {
    "d": "2026-11-18",
    "t": "Rainbowfish Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/shawn_craft_cat_tees": {
+   "d": "2026-12-11",
+   "t": "Shawn Craft Cat Tees - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/skydiving_sublimation": {
@@ -2610,6 +2715,11 @@
   "https://etsy.com/market/y2k_gift_ideas": {
    "d": "2026-11-26",
    "t": "Y2k Gift Ideas - 60+ Gift Ideas for 2026 - Page 5",
+   "v": "no"
+  },
+  "https://etsy.com/no-en/market/funky_t_shirts": {
+   "d": "2026-12-11",
+   "t": "Funky T Shirts - Etsy Norway",
    "v": "no"
   },
   "https://etsy.com/nz/listing/1309660235/cute-fish-laptop-sleeve-teal-blue-ocean": {
@@ -4062,6 +4172,26 @@
    "t": "Urban Outfitters Shirts & Tops for Kids on Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/Urban_Outfitters-Men-Shirts--color-White": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters White Shirts for Men on Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Men-Shirts-Tees___Long_Sleeve": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Long Sleeve T-Shirts for Men on Sale up to 90% Off:  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Men-Shirts-Tees___Long_Sleeve--color-Black": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Black Long Sleeve T-Shirts for Men on Sale up to 90% Off:  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Men-Shirts-Tees___Short_Sleeve": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Short Sleeve T-Shirts for Men on Sale up to 90% Off:  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Urban_Outfitters-Women--color-Blue": {
    "d": "2026-12-01",
    "t": "Blue Urban Outfitters Clothing, Shoes & Accessories for Women on Sale up to  90% Off: Poshmark",
@@ -4087,6 +4217,11 @@
    "t": "Urban Outfitters Pink Shrugs & Ponchos for Women on Sale up to 90% Off:  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/Urban_Outfitters-Women-Tops--color-Blue": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Blue Tops for Women on Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Blouses": {
    "d": "2026-12-01",
    "t": "Urban Outfitters Blouses for Women on Sale up to 90% Off: Poshmark",
@@ -4097,9 +4232,24 @@
    "t": "Urban Outfitters Short Sleeve T-Shirts for Women on Sale up to 90% Off:  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Tees___Short_Sleeve--color-Black": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Black Short Sleeve T-Shirts for Women on Sale up to 90%  Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Tees___Short_Sleeve--color-Blue": {
    "d": "2026-12-09",
    "t": "Urban Outfitters Blue Short Sleeve T-Shirts for Women on Sale up to 90%  Off: Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Tees___Short_Sleeve--color-Green": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Green Short Sleeve T-Shirts for Women on Sale up to 90%  Off: Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Women-Tops-Tees___Short_Sleeve--color-Purple": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Purple Short Sleeve T-Shirts for Women on Sale up to 90%  Off: Poshmark",
    "v": "no"
   },
   "https://poshmark.com/brand/Urban_Renewal-Women-Tops-Tees___Short_Sleeve--color-Blue": {
@@ -4167,6 +4317,11 @@
    "t": "Urban Outfitters Graphic T Shirts for Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/browse/urban-outfitters-graphic-tee": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Graphic Tee for Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/browse/urban-outfitters-khakis-pants": {
    "d": "2026-11-13",
    "t": "Urban Outfitters Khakis Pants for Sale up to 90% Off: Poshmark",
@@ -4185,6 +4340,11 @@
   "https://poshmark.com/browse/urban-outfitters-striped-sweater": {
    "d": "2026-11-13",
    "t": "Urban Outfitters Striped Sweater for Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/browse/urban-outfitters-vintage": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Vintage for Sale up to 90% Off: Poshmark",
    "v": "no"
   },
   "https://poshmark.com/browse/urban-outfitters-vintage-tees": {
@@ -4825,6 +4985,11 @@
   "https://poshmark.com/listing/Liquid-Blue-Physical-Tag-Native-American-AOP-Totem-Mens-2XL-628d722e1c528ae398ed5b98": {
    "d": "2026-11-30",
    "t": "Liquid Blue | Shirts | Liquid Blue Physical Tag Native American Aop Totem  Mens 2xl | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Local-Celebrity-Mary-Jane-Tee-683abd4b310f1ca782bcf882": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters | Tops | Local Celebrity Mary Jane Tee | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Long-sleeve-top-64f2233832c1dce3f67a804c": {
@@ -5495,6 +5660,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Ecote-Linen-ALine-Strapless-Top-650b6a5052eee1d7aa713c61": {
    "d": "2026-11-10",
    "t": "Urban Outfitters | Tops | Urban Outfitters Ecote Linen Aline Strapless Top  | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Frog-Graphic-Crop-Tank-Top-Womens-Medium-Y2K-Shroomcore-Hippie-6afbdf08cb00f3b57aff8720": {
+   "d": "2026-12-11",
+   "t": "Urban Outfitters Frog Graphic Crop Tank Top Women\u2019s Medium Y2K Shroomcore  Hippie",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Grateful-Dead-Cropped-Tee-63c60e1e046d7451f9be6fc7": {
@@ -6320,6 +6490,11 @@
   "https://ssense.com/en-pr/men/product/vivienne-westwood/multicolor-peru-t-shirt/19324221": {
    "d": "2026-11-13",
    "t": "Multicolor Peru T-shirt",
+   "v": "no"
+  },
+  "https://ssense.com/en-us/men/product/casablanca/black-classic-t-shirt/19307371": {
+   "d": "2026-12-11",
+   "t": "Casablanca: Black Classic T-shirt | SSENSE",
    "v": "no"
   },
   "https://ssense.com/en-us/men/product/casablanca/black-warped-logo-short-sleeve-tshirt/18722441": {
