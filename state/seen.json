@@ -1,9 +1,9 @@
 {
- "google_query_index": 5,
- "last_google_date": "2026-12-12",
- "last_lens_date": "2026-12-12",
- "last_poshmark_date": "2026-12-12",
- "last_run_date": "2026-12-12",
+ "google_query_index": 6,
+ "last_google_date": "2026-12-13",
+ "last_lens_date": "2026-12-13",
+ "last_poshmark_date": "2026-12-13",
+ "last_run_date": "2026-12-13",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 35,
+ "poshmark_query_index": 36,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -737,6 +737,11 @@
    "t": "girls easy crew sweater in pink stripe | size 9/10 | abercrombie kids",
    "v": "no"
   },
+  "https://abposters.com/funny-parachute-skydiver-man-skydive-retro-vintage-skydiving-t-shirt-design-f501418100": {
+   "d": "2026-12-13",
+   "t": "Photography Poster Funny Parachute Skydiver Man Skydive Retro Vintage  Skydiving T-shirt Design | Wall Art | Abposters.c",
+   "v": "no"
+  },
   "https://abra-melin.com/artwork/store/artwear/art-shirts/projection-shirt-mens": {
    "d": "2026-12-03",
    "t": "Projection Shirt, Men's - Psychedelic Art by Jeremy Lampkin",
@@ -812,6 +817,11 @@
    "t": "Amazon.com: Men's Earth Wind & Fire Let's Groove (Back Print ...",
    "v": "no"
   },
+  "https://amazon.com/Funny-Skydiving-Skydive-Parachute-Skydiver/dp/B0DF6PVR5D": {
+   "d": "2026-12-13",
+   "t": "Amazon.com: Funny Skydiving Art For Men Women Skydive Parachute Skydiver  Premium Tri-blend T-Shirt : Clothing, Shoes & ",
+   "v": "no"
+  },
   "https://amazon.com/GSi-Parachute-Cross-Stitched-Birthday-Included/dp/B0G1BV3BLR": {
    "d": "2026-11-25",
    "t": "Amazon.com: GSi Kids Rainbow Parachute 6 ft to 35 ft for School & Gym Class  | Bright Rainbow Colors, 54 GSM Fabric, Cro",
@@ -862,6 +872,11 @@
    "t": "Amazon.com: Funny Skydiver Gift Ideas Skydiving T-Shirt - Unisex-Adults,  Black, Small : Clothing, Shoes & Jewelry",
    "v": "no"
   },
+  "https://amazon.com/Skydiving-Parachute-Skydiver-Extreme-Sports/dp/B0CG8BC5GY": {
+   "d": "2026-12-13",
+   "t": "Amazon.com: Skydiving Skydive Parachute Skydiver Extreme Sports Long Sleeve  T-Shirt : Clothing, Shoes & Jewelry",
+   "v": "no"
+  },
   "https://amazon.com/Skydiving-Shirt-Parachuting-T-Shirt-Skydiver/dp/B07BZ876N4": {
    "d": "2026-12-01",
    "t": "Amazon.com: Skydiving T Shirt Parachuting T-Shirt Skydive Tee Skydiver T- Shirt : Clothing, Shoes & Jewelry",
@@ -870,6 +885,11 @@
   "https://amazon.com/Skydiving-Skydiver-Skydive-Parachuting-Premium/dp/B0D9YWSF4H": {
    "d": "2026-11-13",
    "t": "Skydiving Skydiver Skydive Parachuting Popart Premium Tri-blend T-Shirt :  Clothing, Shoes & Jewelry - Amazon.com",
+   "v": "no"
+  },
+  "https://amazon.com/Skydiving-Tshirt-Jumping-Skydivers-T-Shirt/dp/B08MRRVF4C": {
+   "d": "2026-12-13",
+   "t": "Amazon.com: Skydiving Tshirt Love Base Jumping Shirt for Skydivers Long  Sleeve T-Shirt : Clothing, Shoes & Jewelry",
    "v": "no"
   },
   "https://amazon.com/TZLGMDER-Outdoor-Parachute-Birthday-Building/dp/B0DHCJLKQY": {
@@ -2207,6 +2227,11 @@
    "t": "Wizard of Oz Hot Air Balloon Print, Vintage Rainbow Wall Art (unframed) -  Etsy",
    "v": "no"
   },
+  "https://etsy.com/listing/838239984/funny-skydiving-shirt-gift-parachute": {
+   "d": "2026-12-13",
+   "t": "Funny Skydiving Shirt Gift Parachute Sport Adventure Tee TShirt Jump Flight Extreme",
+   "v": "no"
+  },
   "https://etsy.com/listing/947190820/here-comes-the-sun-t-shirt-spring-hippie": {
    "d": "2026-11-10",
    "t": "Here comes the Sun t-shirt - Spring Hippie t-shirt - peace out shirt - Hippie Flowers - Gift for her t-shirt - Woman's a",
@@ -2410,6 +2435,11 @@
   "https://etsy.com/market/fishing_cowboy_tshirt": {
    "d": "2026-12-12",
    "t": "Fishing Cowboy Tshirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/fishing_sublimation": {
+   "d": "2026-12-13",
+   "t": "Fishing Sublimation - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/funny_30_birthday_shirt": {
@@ -3122,6 +3152,11 @@
    "t": "Fox Valley Values - Goldfish Swim School - Plan a Pool Party",
    "v": "no"
   },
+  "https://freepeople.com/shop/magnolia-pearl-all-hail-love-tee": {
+   "d": "2026-12-13",
+   "t": "Magnolia Pearl All Hail Love Tee | Free People",
+   "v": "no"
+  },
   "https://freepeople.com/shop/magnolia-pearl-cherub-tee": {
    "d": "2026-11-25",
    "t": "Magnolia Pearl Cherub Tee | Free People",
@@ -3230,6 +3265,11 @@
   "https://goldfishswimschool.com/superior/programs/parties": {
    "d": "2026-11-25",
    "t": "Pool Parties in Superior, CO | Goldfish Swim School",
+   "v": "no"
+  },
+  "https://goldstategear.com/product/ElsinoreJersey/6822": {
+   "d": "2026-12-13",
+   "t": "GSG Skydive Elsinore Jersey Option Studios | Gold State Gear Inc.",
    "v": "no"
   },
   "https://gophersport.com/elevair-parachutes": {
@@ -3367,6 +3407,11 @@
    "t": "Ancient Map Allover Tee #urbanoutfitters #map",
    "v": "no"
   },
+  "https://instagram.com/p/B9gVPa6BhNE": {
+   "d": "2026-12-13",
+   "t": "Returning this year with Pilot @katie.griggs.79 is Sushi. Dont's miss this  balloon's special ability to kiss another ba",
+   "v": "no"
+  },
   "https://instagram.com/p/CL7i1ZYF6mZ": {
    "d": "2026-11-13",
    "t": "1970s Goldfish Crackers Promo Tee \u2764\ufe0fSOLD\u2764\ufe0f \u201cWhat? You've never swallowed a  Goldfish?\u201d While researching this shirt I fo",
@@ -3375,6 +3420,11 @@
   "https://instagram.com/p/CnzXZdKsuLm": {
    "d": "2026-12-04",
    "t": "90s Window Pane 75 Lot T-Shirt. Fly on the hallucination ...",
+   "v": "no"
+  },
+  "https://instagram.com/p/CtjevKpubQd": {
+   "d": "2026-12-13",
+   "t": "Never posted this shirt design for @tetongravity . They have some available  over on their page. Always a pleasure to dr",
    "v": "no"
   },
   "https://instagram.com/p/Cup_nizvtc7": {
@@ -3510,6 +3560,11 @@
   "https://instagram.com/p/Dd9r04iIOey": {
    "d": "2026-11-26",
    "t": "girl dinner but make it an outfit \ud83c\udf7d\ufe0f\ud83d\udc85\ud83c\udffc the boys simply will never  understand\u2026 but we ATEEE \ud83d\udc97\ud83c\udf43 SHOP THE FALL IN FULL COL",
+   "v": "no"
+  },
+  "https://instagram.com/p/DdMkk3aGu96": {
+   "d": "2026-12-13",
+   "t": "Meet Del Desierto, the newest balloon in the Rainbow Ryders fleet! She's an  Ultramagic N-355, and she officially made h",
    "v": "no"
   },
   "https://instagram.com/p/DdWUn40nENp": {
@@ -3697,6 +3752,11 @@
    "t": "No Time\" T-shirt Size L Stonewashed",
    "v": "no"
   },
+  "https://juliensauctions.com/en/auctions/life-s-been-good-joe-walsh": {
+   "d": "2026-12-13",
+   "t": "Life's Been Good | Joe Walsh",
+   "v": "no"
+  },
   "https://karmaloop.com/product/rare-peace-mangaverse-t-shirt-rt6024-ecru": {
    "d": "2026-12-03",
    "t": "RARE PEACE Mangaverse T-Shirt RT6024-ECRU - Karmaloop",
@@ -3725,6 +3785,11 @@
   "https://linkedin.com/company/rainbow-ryders-hot-air-balloon-company-inc.": {
    "d": "2026-12-09",
    "t": "Rainbow Ryders Hot Air Balloon Company, Inc. | LinkedIn",
+   "v": "no"
+  },
+  "https://liquidblue.com/music/rock-and-roll/grateful-dead/parachuting-bears-2-tie-dye-t-shirt": {
+   "d": "2026-12-13",
+   "t": "Grateful Dead - Parachuting Bears Tie Dye T-Shirt, MD / Light Blue",
    "v": "no"
   },
   "https://liquidblue.com/music/rock-and-roll/grateful-dead/parachuting-bears-tie-dye-t-shirt": {
@@ -3942,6 +4007,11 @@
    "t": "Untitled by Wassily Kandinsky T-Shirt | Abstract Art Tee",
    "v": "no"
   },
+  "https://mrporter.com/en-us/mens/product/casablanca/clothing/printed-shirts/lost-atlantis-printed-silk-twill-shirt/46376663162948802": {
+   "d": "2026-12-13",
+   "t": "CASABLANCA Lost Atlantis Printed Silk-Twill Shirt for Men ...",
+   "v": "no"
+  },
   "https://msjacampanile.org/4526/lifestyles/teacher-inspired-outfitsmrs-fabrey-and-mrs-king-edition": {
    "d": "2026-11-20",
    "t": "Teacher-inspired outfits: Mrs. Fabrey and Mrs. King edition \u2013 The Campanile",
@@ -4130,6 +4200,11 @@
   "https://parachutefishing.com/products/drippy-fish-t-shirt": {
    "d": "2026-11-13",
    "t": "Drippy Fish T-Shirt \u2013 Parachute Fishing Company",
+   "v": "no"
+  },
+  "https://parachutefishing.com/products/unisex-t-shirt": {
+   "d": "2026-12-13",
+   "t": "Basic Fish \u2013 Parachute Fishing Company",
    "v": "no"
   },
   "https://paradoxworn.com/products/vintage-flying-saucer-washed-t-shirt-para260700341-1": {
@@ -4430,6 +4505,11 @@
   "https://poshmark.com/closet/bethanyschro673": {
    "d": "2026-11-15",
    "t": "Beth's Closet (@bethanyschro673) | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/closet/rdelean": {
+   "d": "2026-12-13",
+   "t": "Robin's Closet (@rdelean) | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/13th-Birthday-Sleepover-Squad-Tee-Boho-Rainbow-Girls-Pajama-Top-6a40c1a9e0f2ced1f87e93c0": {
@@ -5207,6 +5287,11 @@
    "t": "Urban Outfitters | Shirts | New Mtv Jackass Urban Outfitters Uo Warning Shirt  Tshirt Tee L Xl | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/NEW-URBAN-OUTFITTERS-out-from-under-shay-spliced-lounge-pants-in-multicolor-6b09d136ae9e21ac9893b4c3": {
+   "d": "2026-12-13",
+   "t": "Urban Outfitters | Pants & Jumpsuits | New Urban Outfitters Out From Under  Shay Spliced Lounge Pants In Multicolor | Po",
+   "v": "no"
+  },
   "https://poshmark.com/listing/NIRVANA-x-Urban-Outfitters-Pink-Crewneck-Sweatshirt-with-Smiley-Logo-69d1703abd4ce3e89759de0b": {
    "d": "2026-11-22",
    "t": "Urban Outfitters | Sweaters | Nirvana X Urban Outfitters Pink Crewneck  Sweatshirt With Smiley Logo | Poshmark",
@@ -5645,6 +5730,11 @@
   "https://poshmark.com/listing/UO-Balloon-Cargo-Pant-iets-frans-65cc92ec8bb2e2a6a10e2202": {
    "d": "2026-12-07",
    "t": "Urban Outfitters | Pants & Jumpsuits | Uo Balloon Cargo Pant Iets Frans |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/UO-Orange-Parachute-Pants-665fb46952801589691673f5": {
+   "d": "2026-12-13",
+   "t": "Urban Outfitters | Pants & Jumpsuits | Uo Orange Parachute Pants | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/UO-Serena-Satin-Dolman-Wrap-Dress-Womens-Size-XS-685ef00ddbd8f0a480ab522d": {
@@ -6817,6 +6907,11 @@
    "t": "Casablanca \"Psychedelic Nirvana\" Shirt",
    "v": "no"
   },
+  "https://thepartydarling.com/products/checkered-flag-happy-birthday-foil-balloon-14in": {
+   "d": "2026-12-13",
+   "t": "Checkered Flag Happy Birthday Foil Balloon 14in | The Party Darling",
+   "v": "no"
+  },
   "https://therealreal.com/designers/casablanca/men/clothing/t-shirts/printed": {
    "d": "2026-11-12",
    "t": "Casablanca T-Shirts for Men | The RealReal",
@@ -7455,6 +7550,11 @@
   "https://whatthefin.com/products/brook-trout-long-sleeve-tee": {
    "d": "2026-11-24",
    "t": "Rainbow Trout Long Sleeve Tee",
+   "v": "no"
+  },
+  "https://wheaton.macaronikid.com/directory/67c8ad7abdf22e38ffc7521d/goldfish-swim-school_-glen-ellyn": {
+   "d": "2026-12-13",
+   "t": "Goldfish Swim School - Glen Ellyn | Macaroni KID Wheaton",
    "v": "no"
   },
   "https://wildtribute.com/products/miami-vice-rainbow-trout-t-shirt": {
