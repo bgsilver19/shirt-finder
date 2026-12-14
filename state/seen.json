@@ -1,9 +1,9 @@
 {
- "google_query_index": 6,
- "last_google_date": "2026-12-13",
- "last_lens_date": "2026-12-13",
- "last_poshmark_date": "2026-12-13",
- "last_run_date": "2026-12-13",
+ "google_query_index": 1,
+ "last_google_date": "2026-12-14",
+ "last_lens_date": "2026-12-14",
+ "last_poshmark_date": "2026-12-14",
+ "last_run_date": "2026-12-14",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 36,
+ "poshmark_query_index": 37,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -135,6 +135,11 @@
   "ebay:168810785873": {
    "d": "2026-12-08",
    "t": "Urban Outfitters Tokyo Dragon Graphic Women\u2019s  Short-Sleeve Baby Tee Size Small",
+   "v": "no"
+  },
+  "ebay:174006197596": {
+   "d": "2026-12-14",
+   "t": "Junk Food Forever Men\u2019s T-Shirt  Size S",
    "v": "no"
   },
   "ebay:178180852672": {
@@ -1232,6 +1237,11 @@
    "t": "Gorillaz - Humanz - Album - Poster -... | Depop",
    "v": "no"
   },
+  "https://depop.com/products/hautegalaxie-imaginary-foundation-t-shirt-s": {
+   "d": "2026-12-14",
+   "t": "Imaginary Foundation T-Shirt S . . . I love this... | Depop",
+   "v": "no"
+  },
   "https://depop.com/products/mayatraberr-urban-outfitter-ed-hardy-c40d": {
    "d": "2026-11-10",
    "t": "Urban Outfitter - Ed Hardy Koi Fish Graphic Baby Tee...",
@@ -1350,6 +1360,11 @@
   "https://dope.gallery/shop/p/spring-james-jean-print": {
    "d": "2026-12-11",
    "t": "James Jean Spring 2021, Signed Limited Edition Print - Dope ...",
+   "v": "no"
+  },
+  "https://dreamstime.com/illustration/lively-whimsical-representation.html": {
+   "d": "2026-12-14",
+   "t": "Lively Whimsical Representation Stock Illustrations \u2013 61 Lively Whimsical  Representation Stock Illustrations, Vectors &",
    "v": "no"
   },
   "https://dreamstime.com/illustration/rainbow-parachute.html": {
@@ -1485,6 +1500,11 @@
   "https://editorialist.com/p/casablanca-paris-natures-teacher-mesh-baby-t-shirt-size-xs-by": {
    "d": "2026-11-08",
    "t": "Casablanca Nature's Teacher Mesh Baby T-shirt - Multicolor ...",
+   "v": "no"
+  },
+  "https://editorialist.com/p/casablanca-psychedelic-nirvana-shirt-38790418": {
+   "d": "2026-12-14",
+   "t": "Casablanca Psychedelic Nirvana Shirt In Multicolour - 52 ...",
    "v": "no"
   },
   "https://editorialist.com/p/casablanca-silk-natures-teacher-mushroom-camp-shirt": {
@@ -1880,6 +1900,11 @@
   "https://etsy.com/listing/1761238633/30-skydiving-designs-svg-bundle": {
    "d": "2026-11-19",
    "t": "30 Skydiving Designs SVG Bundle | Parachute Clipart | Skydiver Silhouette | Extreme Sport Cut Files for Cricut & Sublima",
+   "v": "no"
+  },
+  "https://etsy.com/listing/176430576/fish-cape-handmade-and-reversible": {
+   "d": "2026-12-14",
+   "t": "Fish Cape - Handmade and Reversible",
    "v": "no"
   },
   "https://etsy.com/listing/1770516877/woman-glasses-canvas-wall-art-surreal": {
@@ -2422,6 +2447,11 @@
    "t": "Fish Keeper Shirt - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/fish_water_globe": {
+   "d": "2026-12-14",
+   "t": "Fish Water Globe - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/fish_wearing_shirts": {
    "d": "2026-11-11",
    "t": "Fish Wearing Shirts - Etsy",
@@ -2962,6 +2992,11 @@
    "t": "Hot Air Balloon Rides Seattle-Over the Rainbow | Woodinville WA",
    "v": "no"
   },
+  "https://facebook.com/WeAreChristLincoln/posts/round-two-of-pastoral-rage-baiting-next-up-in-the-hot-seat-pastor-michael-and-pa/1608101458025584": {
+   "d": "2026-12-14",
+   "t": "\ud83d\ude02 ROUND TWO OF PASTORAL RAGE-BAITING! Next up in the hot seat... Pastor  Michael and Pastor Bill! \ud83c\udfa4\ud83d\udd25 How did these two h",
+   "v": "no"
+  },
   "https://facebook.com/balloonfiesta/posts/welcome-jesse-newcomer-mo-chando-anthony-lard-and-kyle-laxton-with-rainbow-ryder/1237220925116502": {
    "d": "2026-12-07",
    "t": "Albuquerque International Balloon Fiesta welcomes new ride operators",
@@ -2980,6 +3015,11 @@
   "https://facebook.com/balloonfiesta/posts/welcome-tony-sandlin-and-sheldon-grauberger-with-rainbow-ryders-inc-hot-air-ball/1237366605101934": {
    "d": "2026-11-09",
    "t": "Welcome Tony Sandlin and Sheldon Grauberger with Rainbow Ryders, Inc. Hot  Air Balloon Co. \u2013 the official ride operator ",
+   "v": "no"
+  },
+  "https://facebook.com/buzzfeedtastyhome/posts/these-32-products-have-reviewers-singing-their-praises-for-good-reason-read-more/1691665932314919": {
+   "d": "2026-12-14",
+   "t": "These 32 Products Have Reviewers Singing Their Praises For Good Reason Read  more",
    "v": "no"
   },
   "https://facebook.com/buzzfeedtastyhome/posts/these-42-newer-products-from-very-beloved-brands-are-too-good-to-miss-read-more/1716707619810750": {
@@ -3015,6 +3055,11 @@
   "https://facebook.com/groups/273829497131347/posts/1027780408402915": {
    "d": "2026-11-20",
    "t": "Needs Adopting Name: Ashton Cook - Middle School PE, High School Assistant  Softball \ud83e\udd4e Birthday: June 25 Shirt size: Med",
+   "v": "no"
+  },
+  "https://facebook.com/groups/297353179901043/posts/307093125593715": {
+   "d": "2026-12-14",
+   "t": "Madelyn Riggs plans to attend OHIO University major in business  administration Hobbies: Hanging with friends, shopping ",
    "v": "no"
   },
   "https://facebook.com/groups/377902640141158/posts/1701236501141092": {
@@ -3782,6 +3827,11 @@
    "t": "Dreamy Balloon & Goldfish Color Temporary Tattoos | LCHEER",
    "v": "no"
   },
+  "https://lemon8-app.com/@nursemama035/7482776783092302382": {
+   "d": "2026-12-14",
+   "t": "Sam's Club Plus Size Finds: New Styles Up to 4X & 28W!",
+   "v": "no"
+  },
   "https://linkedin.com/company/rainbow-ryders-hot-air-balloon-company-inc.": {
    "d": "2026-12-09",
    "t": "Rainbow Ryders Hot Air Balloon Company, Inc. | LinkedIn",
@@ -3822,6 +3872,11 @@
    "t": "CASABLANCA Shirt Silk in Green for Men | Lyst",
    "v": "no"
   },
+  "https://lyst.com/clothing/casablanca-the-essential-experience-long-sleeve-t-shirt": {
+   "d": "2026-12-14",
+   "t": "CASABLANCA The Essential Experience Long Sleeve T\u2011Shirt in ...",
+   "v": "no"
+  },
   "https://lyst.com/clothing/urban-outfitters-football-scrimmage-graphic-jersey-tee-1": {
    "d": "2026-11-18",
    "t": "Urban Outfitters Football Scrimmage Graphic Jersey Tee in Black for Men |  Lyst",
@@ -3840,6 +3895,11 @@
   "https://magazine.outdoornebraska.gov/stories/travel-and-adventure/floating-on-the-breeze": {
    "d": "2026-12-09",
    "t": "Floating on the Breeze | Nebraskaland Magazine",
+   "v": "no"
+  },
+  "https://magneto-shop.com/en/collections/all": {
+   "d": "2026-12-14",
+   "t": "Products \u2013 Page 20 \u2013 MAGNETO",
    "v": "no"
   },
   "https://magnoliapearl.com/bg/products/all-hail-love-tee-sundip": {
@@ -3885,6 +3945,11 @@
   "https://magnoliapearl.com/products/through-endless-skies-t-kiss-molly": {
    "d": "2026-11-08",
    "t": "Through Endless Skies Tee \u2013 Magnolia Pearl Clothing",
+   "v": "no"
+  },
+  "https://mainline213.rssing.com/chan-73727069/all_p1.html": {
+   "d": "2026-12-14",
+   "t": "SAVVY MAINLINE",
    "v": "no"
   },
   "https://mamaandbearco.com/products/rainbow-trout-graphic-t-shirt-vintage-fishing-tee": {
@@ -5387,6 +5452,11 @@
    "t": "National Geographic | Shirts | National Geographic Black Tshirt With Orange  Goldfish Graphic | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Natural-Selection-T-6304a4f2ff0484a4ade2f89a": {
+   "d": "2026-12-14",
+   "t": "fetishes.life | Shirts | Natural Selection T | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Nautica-Black-TShirt-with-Rainbow-Logo-6a905e8f7282532e7818d905": {
    "d": "2026-11-24",
    "t": "Nautica | Shirts | Nautica Black Tshirt With Rainbow Logo | Poshmark",
@@ -5405,6 +5475,11 @@
   "https://poshmark.com/listing/New-Salaam-short-summer-dress-M-medium-made-in-the-USA-cap-sleeves-68559216fe25049fb761ca06": {
    "d": "2026-11-09",
    "t": "Salaam | Dresses | New Salaam Short Summer Dress M Medium Made In The Usa  Cap Sleeves | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Ninja-Graphic-Tee-Black-with-Blue-Yellow-Print-6aa7fbf523cd1ed7a228a062": {
+   "d": "2026-12-14",
+   "t": "Shirts & Tops | Ninja Graphic Tee Black With Blue Yellow Print | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/OLD-NAVY-100-Cotton-Striped-Cropped-Relaxed-Fit-Boxy-Flowy-Button-Down-Shirt-XL-6937c71b850012acbeda8a21": {
@@ -5987,6 +6062,11 @@
    "t": "Urban Outfitters | Tops | Urban Outfitters Pink And Gold Wrap Blouse With  34 Sleeves | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Project-Social-Oversized-Fish-Graphic-TShirt-6b0db43fb55223568353046e": {
+   "d": "2026-12-14",
+   "t": "Urban Outfitters Project Social Oversized Fish Graphic T-Shirt",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Project-Social-T-Striped-Tank-Top-in-Black-White-6aebafb4c9ddecad35435232": {
    "d": "2026-11-17",
    "t": "Urban Outfitters Project Social T Striped Tank Top in Black & White",
@@ -6102,6 +6182,11 @@
    "t": "Urban outfitters - ROUND White Knit Strapless Crop Top",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-outfitters-Sleeveless-Light-Blue-Stripe-ButtonFront-Top-6adfafb624cc87e2161809d1": {
+   "d": "2026-12-14",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Sleeveless Light Blue Stripe  Buttonfront Top | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-outfitters-cold-shoulder-cross-halter-top-60b3a7126f6c91a87a760cd9": {
    "d": "2026-11-10",
    "t": "Urban Outfitters | Tops | Urban Outfitters Cold Shoulder Cross Halter Top |  Poshmark",
@@ -6170,6 +6255,11 @@
   "https://poshmark.com/listing/Vintage-Fruit-of-the-Loom-SingleStitch-TShirt-6ad6e866db9420c3abb5be54": {
    "d": "2026-11-18",
    "t": "Fruit of the Loom | Shirts | Vintage Fruit Of The Loom Singlestitch Tshirt  | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vintage-Graphic-T-Shirt-Large-90s-USA-Made-Lightning-Bolt-Popeye-Black-Tee-69d77c2f963c42897e9ae1d6": {
+   "d": "2026-12-14",
+   "t": "Shirts | Vintage Graphic T Shirt Large 9s Usa Made Lightning Bolt Popeye  Black Tee | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Vintage-Moschino-Jeans-Rose-Floral-Mock-Neck-Sleeveless-Top-Navy-IT-44-6afbc8bc9709883f328f32d9": {
@@ -7407,6 +7497,11 @@
    "t": "The Rainbow Fish Tees T-Shirt | SHEIN USA",
    "v": "no"
   },
+  "https://us.vestiairecollective.com/women-clothing/tops/casablanca/multicolour-cotton-casablanca-top-68691265.shtml": {
+   "d": "2026-12-14",
+   "t": "T-shirt Casablanca Multicolour size S International in ...",
+   "v": "no"
+  },
   "https://usa.spell.co/products/silver-spring-tee-vintage-cream": {
    "d": "2026-12-03",
    "t": "Silver Spring Tee \u2013 SPELL - USA",
@@ -7565,6 +7660,11 @@
   "https://willowst.com/products/226s91254": {
    "d": "2026-11-13",
    "t": "JUNO TEE",
+   "v": "no"
+  },
+  "https://windycitytimes.com/wp-content/uploads/2017/06/wct_2017-06-21.pdf": {
+   "d": "2026-12-14",
+   "t": "HONORS",
    "v": "no"
   },
   "https://wrangler.com/browse/back-to-school-t-shirts.html": {
