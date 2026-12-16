@@ -1,9 +1,9 @@
 {
- "google_query_index": 2,
- "last_google_date": "2026-12-15",
- "last_lens_date": "2026-12-15",
- "last_poshmark_date": "2026-12-15",
- "last_run_date": "2026-12-15",
+ "google_query_index": 3,
+ "last_google_date": "2026-12-16",
+ "last_lens_date": "2026-12-16",
+ "last_poshmark_date": "2026-12-16",
+ "last_run_date": "2026-12-16",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 38,
+ "poshmark_query_index": 39,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -350,6 +350,11 @@
   "ebay:278392365534": {
    "d": "2026-12-10",
    "t": "Vintage 90s All Over Print Fish Tshirt XL White Single Stitch Hand Painted VTG",
+   "v": "no"
+  },
+  "ebay:285021682004": {
+   "d": "2026-12-16",
+   "t": "Vintage Phineas Phogg's Balloon Works T-Shirt Florida Single ...",
    "v": "no"
   },
   "ebay:286077418640": {
@@ -907,6 +912,11 @@
    "t": "Amazon.com: Liquid Blue Men's Grateful Dead Parachuting Bear Short Sleeve T- Shirt,Multi,Small : Clothing, Shoes & Jewel",
    "v": "no"
   },
+  "https://amazon.com/PSPSXT-Oversized-celestial-starburst-reinforced/dp/B0H4QDGLWV": {
+   "d": "2026-12-16",
+   "t": "PSPSXT Christian T Shirt Retro Washed Graphic Tee for Men Women Romans 8:31  Faith Shirt Cross Drop Shoulder Mech Top(Kh",
+   "v": "no"
+  },
   "https://amazon.com/Parachute-Diameter-Colorful-Gymnastics-Cooperative/dp/B0CYZM9ZC2": {
    "d": "2026-11-13",
    "t": "Amazon.com : Parachute Toy, 6.1ft Diameter Giant Rainbow Parachute for Kids  Colorful Children Parachute with Handles La",
@@ -1010,6 +1020,11 @@
   "https://amazon.com/clp/B0D2PMQ2VL": {
    "d": "2026-11-10",
    "t": "Amazon.com: Frutiger Aero Aesthetic Tech Computer Aquarium Tarot Card",
+   "v": "no"
+  },
+  "https://amazon.com/clp/B0DDN3VY2H": {
+   "d": "2026-12-16",
+   "t": "Amazon.com: Abstract Colorful Rainbow Trout Shirt",
    "v": "no"
   },
   "https://amazon.com/clp/B0DVC7Y82Z": {
@@ -2027,6 +2042,11 @@
    "t": "Skydiving PNG Sublimation - Colorful Parachute Clipart for Shirts, Gifts, Adventure Designs, Extreme Sports Decor",
    "v": "no"
   },
+  "https://etsy.com/listing/1825923105/vintage-1990s-distressed-psychedelic": {
+   "d": "2026-12-16",
+   "t": "Vintage 1990s Distressed Psychedelic Single Stitch Graphic ...",
+   "v": "no"
+  },
   "https://etsy.com/listing/1844898542/canvas-wall-art-mountains-reflection": {
    "d": "2026-11-29",
    "t": "Canvas Wall Art, Mountains Reflection, Cream,cotton Canvas Print,reflection  Art Print, Landscape Illustration - Etsy",
@@ -2377,6 +2397,11 @@
    "t": "90s Fishing Shirts - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/alebrijes_shirt": {
+   "d": "2026-12-16",
+   "t": "Alebrijes Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/all_over_print_tshirt_vintage": {
    "d": "2026-11-10",
    "t": "All Over Print Tshirt Vintage - Etsy",
@@ -2705,6 +2730,16 @@
   "https://etsy.com/market/mens_yellow_shirt_fish": {
    "d": "2026-11-17",
    "t": "Mens Yellow Shirt Fish - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/nature_vintage_shirt": {
+   "d": "2026-12-16",
+   "t": "Nature Vintage Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/nine_tailed_fox_shirt": {
+   "d": "2026-12-16",
+   "t": "Nine Tailed Fox Shirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/noahs_ark_t_shirt": {
@@ -4147,6 +4182,11 @@
    "t": "Urban Outfitters Adult T-Shirts | Mercari",
    "v": "no"
   },
+  "https://mercari.com/us/shop/urban-outfitters-graphic-baby-tee": {
+   "d": "2026-12-16",
+   "t": "Urban Outfitters Graphic Baby Tee | Mercari",
+   "v": "no"
+  },
   "https://michaels.com/product/betallic-29-rainbow-trout-fish-balloon-for-fishing-theme-party-465175874222260226": {
    "d": "2026-12-07",
    "t": "Betallic 29\" Rainbow Trout Fish Balloon for Fishing Theme Party, Pack: 1  Pack | Michaels",
@@ -4175,6 +4215,11 @@
   "https://most-iconic-art.com/products/untitled-by-wassily-kandinsky-t-shirt": {
    "d": "2026-11-08",
    "t": "Untitled by Wassily Kandinsky T-Shirt | Abstract Art Tee",
+   "v": "no"
+  },
+  "https://motherdenim.com/products/the-rowdy-long-lost": {
+   "d": "2026-12-16",
+   "t": "The Rowdy - Long Lost | MOTHER DENIM",
    "v": "no"
   },
   "https://mrporter.com/en-us/mens/product/casablanca/clothing/printed-shirts/lost-atlantis-printed-silk-twill-shirt/46376663162948802": {
@@ -4462,9 +4507,19 @@
    "t": "White A.Lab Products for Sale up to 90% Off Retail: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/Forever_21-Women-Sweaters-Cowl_&_Turtlenecks--color-Pink": {
+   "d": "2026-12-16",
+   "t": "Forever 21 Pink Cowl & Turtlenecks for Women on Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Kennington_Ltd.-Men-Shirts-Casual_Button_Down_Shirts--color-Blue": {
    "d": "2026-11-09",
    "t": "Kennington Ltd. Blue Casual Button Down Shirts for Men on Sale up to 90%  Off: Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Le_Lis--color-Pink": {
+   "d": "2026-12-16",
+   "t": "Pink Le Lis Products for Sale up to 90% Off Retail: Poshmark",
    "v": "no"
   },
   "https://poshmark.com/brand/Sgt%20Leisure-Men-Shirts-Tees___Short_Sleeve": {
@@ -4505,6 +4560,11 @@
   "https://poshmark.com/brand/Urban_Outfitters-Men-Shirts-Tees___Short_Sleeve": {
    "d": "2026-12-11",
    "t": "Urban Outfitters Short Sleeve T-Shirts for Men on Sale up to 90% Off:  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Men-Shirts-Tees___Short_Sleeve--color-Pink": {
+   "d": "2026-12-16",
+   "t": "Urban Outfitters Pink Short Sleeve T-Shirts for Men on Sale up to 90% Off:  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/brand/Urban_Outfitters-Women--color-Blue": {
@@ -5057,6 +5117,11 @@
    "t": "Eddie Bauer | Shirts | Eddie Bauer Mens Xl 0 Cotton Rainbow Trout Print  Short Sleeve Buttondown Sh | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Elfric-Eden-Cable-Knit-Crewneck-Sweater-in-Slate-Blue-6b0e23e717a3c405993b9720": {
+   "d": "2026-12-16",
+   "t": "Aelfric Eden | Sweaters | Elfric Eden Cable Knit Crewneck Sweater In Slate  Blue | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/End-of-the-Rainbow-pan-fried-fish-shirt-64f6ccfa5d686bb39c93a716": {
    "d": "2026-11-12",
    "t": "Fruit of the Loom | Shirts | End Of The Rainbow Pan Fried Fish Shirt |  Poshmark",
@@ -5155,6 +5220,11 @@
   "https://poshmark.com/listing/Gildan-White-Cowboy-Fishing-Riding-Rainbow-Trout-Tshirt-6a8527398974d030103d0659": {
    "d": "2026-12-12",
    "t": "Gildan | Shirts | Gildan White Cowboy Fishing Riding Rainbow Trout Tshirt |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Girls-Rule-DC-Comics-Graphic-Crop-Top-Shirt-68bdcc3aff0320fc518dd93c": {
+   "d": "2026-12-16",
+   "t": "Junk Food Clothing | Tops | Girls Rule Dc Comics Graphic Crop Top Shirt |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Goodfellow-Co-Zion-Canyon-Graphic-Tee-6ac2a869441b19c6ed1cbc3c": {
@@ -5282,6 +5352,11 @@
    "t": "BDG | Sweaters | Knitted Sweater | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Kodak-Cameras-Black-Short-Sleeve-Cotton-TShirt-Mens-L-6acf6d4e0b34bbe05269e55b": {
+   "d": "2026-12-16",
+   "t": "Kodak Men's Rainbow Graphic T-Shirt, Black, Large, Cotton",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Laguna-Beach-Floral-Fitted-Short-Sleeve-Tee-White-and-Green-Ombre-686c46ac006e43ec190178ac": {
    "d": "2026-11-21",
    "t": "nla | Tops | Laguna Beach Floral Fitted Short Sleeve Tee White And Green  Ombre | Poshmark",
@@ -5375,6 +5450,11 @@
   "https://poshmark.com/listing/Magellan-Outdoors-Trout-Pocket-T-Shirt-Mens-Large-Fishing-Long-Sleeve-Green-6aaeb7478d409c2581577df4": {
    "d": "2026-11-12",
    "t": "Magellan Outdoors | Shirts | Magellan Outdoors Trout Pocket T Shirt Mens  Large Fishing Long Sleeve Green | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Magnolia-Pearl-Daisy-Fields-Tee-6afb7f4fdc9435241002e560": {
+   "d": "2026-12-16",
+   "t": "Magnolia Pearl | Tops | Magnolia Pearl Daisy Fields Tee ...",
    "v": "no"
   },
   "https://poshmark.com/listing/Margaritaville-Mens-Black-TShirt-Graphic-Short-Sleeve-Size-XL-Nashville-QQ1016-6aa19b69ecc4f6ddedb0443f": {
@@ -5707,6 +5787,11 @@
    "t": "Urban Outfitters | Shirts | Phoebe Bridgers Skeleton Tee | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Pilcro-Sleeveless-Ribbed-Mock-Neck-Tank-Dress-in-Hot-Pink-6b0a4b6e9c93e01b0082447d": {
+   "d": "2026-12-16",
+   "t": "Pilcro | Sweaters | Pilcro Sleeveless Ribbed Mock Neck Tank Dress In Hot  Pink | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Pink-Floyd-Black-ShortSleeve-50th-Anniversary-Prism-Tee-6adb7995c5c2ed61191dacd3": {
    "d": "2026-11-20",
    "t": "Pink Floyd | Shirts | Pink Floyd Black Shortsleeve 5th Anniversary Prism Tee  | Poshmark",
@@ -5985,6 +6070,11 @@
   "https://poshmark.com/listing/USED-MENS-BLACK-STUDDED-SHIRT-5ff25146ac970241a84ec963": {
    "d": "2026-12-06",
    "t": "Shirts | Used Mens Black Studded Shirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Ugly-Christmas-Sweater-with-Hat-Knit-Pullover-Holiday-Outfit-6a60f4e1ef1ef70062a143c6": {
+   "d": "2026-12-16",
+   "t": "Sweaters | Ugly Christmas Sweater With Hat Knit Pullover Holiday Outfit |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitter-jeans-667c6bbf6ccbb64f2dcf73d8": {
@@ -6282,6 +6372,11 @@
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Soft And Fuzzy Relaxed  Sweater Striped Orange Size Medium New | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Textured-Lace-Cap-Sleeve-Top-in-Beige-692b820c2c9e44028e45ab61": {
+   "d": "2026-12-16",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Textured Lace Cap Sleeve Top In  Beige | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-UO-Leo-Souvenir-ButtonDown-Top-XS-Like-New-6ada5afa8091efd08df49b3a": {
    "d": "2026-11-08",
    "t": "Urban Outfitters | Tops | Urban Outfitters Uo Leo Souvenir Buttondown Top  Xs Like New | Poshmark",
@@ -6320,6 +6415,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Wool-Blend-Rainbow-Sweater-Size-XSmall-6ac3a3b576de00c9db134c2c": {
    "d": "2026-12-04",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Wool Blend Rainbow Sweater  Size Xsmall | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Yellow-and-Brown-Striped-Tank-68a5f059a95105c0397707cd": {
+   "d": "2026-12-16",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Yellow And Brown Striped Tank |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-high-low-ribbed-tank-6ac0174f571a7e34e0619eee": {
@@ -6497,6 +6597,11 @@
    "t": "Acoa | Tops | White Gauzy Lightweight Loose 0 Cotton Long Sleeve Oversized  Button Down Sz M | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/White-Rainbow-STRAIGHT-Graphic-Crop-Tee-6a1ae9309f19e2aaf0b3e812": {
+   "d": "2026-12-16",
+   "t": "Urban Outfitters | Tops | White Rainbow Straight Graphic Crop Tee | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/White-Ribbed-Knit-Turtleneck-Sweater-67b21f4f6af5758ee7fd9634": {
    "d": "2026-11-16",
    "t": "BDG | Sweaters | White Ribbed Knit Turtleneck Sweater | Poshmark",
@@ -6505,6 +6610,11 @@
   "https://poshmark.com/listing/White-Tropical-Fish-Graphic-TShirt-Ocean-Marine-Life-Illustration-Tee-69b278e2b2780c8754f3a78e": {
    "d": "2026-11-12",
    "t": "Shirts | White Tropical Fish Graphic Tshirt Ocean Marine Life Illustration  Tee | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Womens-Crewneck-Sweatshirt-Fleece-Pullover-High-Low-Side-Slit-Long-Sleeve-6b0b91ab18db027fbb5276ea": {
+   "d": "2026-12-16",
+   "t": "Sweaters | Womens Crewneck Sweatshirt Fleece Pullover High Low Side Slit  Long Sleeve | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Womens-Ribbed-VNeck-Long-Sleeve-Top-in-Red-6b023ef8de4883aff4a5c125": {
@@ -7317,6 +7427,11 @@
    "t": "IKIGAI Koi Fish Mens Tee - BROWN - S | Tillys",
    "v": "no"
   },
+  "https://tillys.com/product/leopard-line-up-womens-tee/542978212.html": {
+   "d": "2026-12-16",
+   "t": "LEOPARD Line Up Womens Tee - INDIGO | Tillys",
+   "v": "no"
+  },
   "https://tillys.com/product/peanuts-bonjour-balloon-unisex-kids-tee/50528522104.html": {
    "d": "2026-12-02",
    "t": "PEANUTS Bonjour Balloon Unisex Kids Tee - LIGHT BLUE - L | Tillys",
@@ -7337,6 +7452,11 @@
    "t": "Koi Cherry Blossoms Wave Puff Boyfriend Tee - Graphite - Graphite Comfort Colors / S",
    "v": "no"
   },
+  "https://tillys.com/product/riot-society-koi-blossom-boys-tee/545916100.html": {
+   "d": "2026-12-16",
+   "t": "Japan Koi Tattoo Blossom Boys Tee - Black - Black / XL",
+   "v": "no"
+  },
   "https://tillys.com/product/riot-society-koi-girls-boyfriend-tee-/543845100.html": {
    "d": "2026-11-10",
    "t": "Koi Cherry Blossoms Wave Girls Tee - Black - Black / L",
@@ -7349,6 +7469,11 @@
   },
   "https://tillys.com/product/salty-crew-ichiban-mens-tee/527275150.html": {
    "d": "2026-12-10",
+   "t": "Salty Crew Ichiban Short-Sleeve T-Shirt - White",
+   "v": "no"
+  },
+  "https://tillys.com/product/salty-crew-ichiban-mens-tee/52727515003.html": {
+   "d": "2026-12-16",
    "t": "Salty Crew Ichiban Short-Sleeve T-Shirt - White",
    "v": "no"
   },
@@ -7597,6 +7722,11 @@
    "t": "Tin Fish Graphic Tee | Urban Outfitters",
    "v": "no"
   },
+  "https://urbanoutfitters.com/shop/trippy-mushroom-bath-mat2": {
+   "d": "2026-12-16",
+   "t": "Trippy Mushroom Tufted Bath Mat | Urban Outfitters",
+   "v": "no"
+  },
   "https://urbanoutfitters.com/shop/uo-embroidered-rainbow-tee": {
    "d": "2026-11-20",
    "t": "UO Embroidered Rainbow Tee | Urban Outfitters",
@@ -7655,6 +7785,11 @@
   "https://urbanoutfitters.com/shop/vintage-rainbow-button-down-shirt": {
    "d": "2026-11-20",
    "t": "Vintage Rainbow Button-Down Shirt | Urban Outfitters",
+   "v": "no"
+  },
+  "https://urbanoutfitters.com/shop/vintage-reyn-spooner-geese-in-flight-pullover-shirt": {
+   "d": "2026-12-16",
+   "t": "Vintage Reyn Spooner Geese in Flight Pullover Shirt | Urban Outfitters",
    "v": "no"
   },
   "https://us.amazon.com/AUHILL-Shirts-Blouses-Vintage-Sardines/dp/B0DFG96639": {
