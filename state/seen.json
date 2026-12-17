@@ -2,7 +2,7 @@
  "google_query_index": 4,
  "last_google_date": "2026-12-17",
  "last_lens_date": "2026-12-17",
- "last_poshmark_date": "2026-12-16",
+ "last_poshmark_date": "2026-12-17",
  "last_run_date": "2026-12-17",
  "matches": [
   {
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 39,
+ "poshmark_query_index": 40,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -4587,6 +4587,11 @@
    "t": "Forever 21 Pink Cowl & Turtlenecks for Women on Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/Honda-Men-Shirts-Jerseys--color-Red": {
+   "d": "2026-12-17",
+   "t": "Honda Red Jerseys for Men on Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Kennington_Ltd.-Men-Shirts-Casual_Button_Down_Shirts--color-Blue": {
    "d": "2026-11-09",
    "t": "Kennington Ltd. Blue Casual Button Down Shirts for Men on Sale up to 90%  Off: Poshmark",
@@ -5167,6 +5172,11 @@
    "t": "Dickies | Tops | Dickies Shirt Mens Medium Green Workwear Graphic Back Print  Urban Outfitters | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Dillon-Strapless-Cropped-Printed-Linen-Top-Reformation-67af622b280cc6edc0eba13a": {
+   "d": "2026-12-17",
+   "t": "Tops | Dillon Strapless Cropped Printed Linen Top Reformation | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Dolman-Sleeve-Bat-Wing-T-Shirt-Crew-Neck-Cinched-Waist-Crop-Top-69fd5d4975334e3f87e658fc": {
    "d": "2026-11-28",
    "t": "Tops | Dolman Sleeve Bat Wing T Shirt Crew Neck Cinched Waist Crop Top |  Poshmark",
@@ -5430,6 +5440,11 @@
   "https://poshmark.com/listing/Kodak-Cameras-Black-Short-Sleeve-Cotton-TShirt-Mens-L-6acf6d4e0b34bbe05269e55b": {
    "d": "2026-12-16",
    "t": "Kodak Men's Rainbow Graphic T-Shirt, Black, Large, Cotton",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Kyle-Korver-Milwaukee-Bucks-Nike-Swingman-Cream-City-Jersey-52-XL-NBA-Authentic-6ad4db9d946da2df6038ec87": {
+   "d": "2026-12-17",
+   "t": "Shirts | Kyle Korver Milwaukee Bucks Nike Swingman Cream City Jersey 52 Xl  Nba Authentic | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Laguna-Beach-Floral-Fitted-Short-Sleeve-Tee-White-and-Green-Ombre-686c46ac006e43ec190178ac": {
@@ -5750,6 +5765,11 @@
   "https://poshmark.com/listing/Nautica-Mens-XXL-T-Shirt-Blue-Floral-Palm-Graphic-Crew-Neck-Short-Sleeve-Cotton-6aebe8c86bb7d6a4698d176b": {
    "d": "2026-11-12",
    "t": "Nautica | Shirts | Nautica Mens Xxl T Shirt Blue Floral Palm Graphic Crew  Neck Short Sleeve Cotton | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Navy-Fila-golf-shirt-6b157b1d8487485c05a9362b": {
+   "d": "2026-12-17",
+   "t": "Fila | Shirts | Navy Fila Golf Shirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/New-Emily-Wonder-Boutique-Corduroy-Womens-SZ-Med-Shacket-Shirt-Bright-Colors-69d3ead04a072b530d930060": {
@@ -6142,6 +6162,11 @@
    "t": "U.S. FISHING CO. | Shirts | Us Fishing Co Tan Rainbow Falls Xl Tshirt |  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/USA-Flag-Sweatshirt-America-Sweatshirt-Flag-crewneck-4th-of-July-Independence-649cfc349464f3ed11209928": {
+   "d": "2026-12-17",
+   "t": "Gildan | Tops | Usa Flag Sweatshirt America Sweatshirt Flag Crewneck 4th Of  July Independence | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/USED-MENS-BLACK-STUDDED-SHIRT-5ff25146ac970241a84ec963": {
    "d": "2026-12-06",
    "t": "Shirts | Used Mens Black Studded Shirt | Poshmark",
@@ -6150,6 +6175,11 @@
   "https://poshmark.com/listing/Ugly-Christmas-Sweater-with-Hat-Knit-Pullover-Holiday-Outfit-6a60f4e1ef1ef70062a143c6": {
    "d": "2026-12-16",
    "t": "Sweaters | Ugly Christmas Sweater With Hat Knit Pullover Holiday Outfit |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Unisex-American-Apparel-Raglan-Baseball-Shirt-S2X-6b0cdd8afc6d1ecdcbde2a37": {
+   "d": "2026-12-17",
+   "t": "(XL, Heather Grey/Black) American Apparel Mens 3/4 Sleeve Raglan Tee",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitter-jeans-667c6bbf6ccbb64f2dcf73d8": {
