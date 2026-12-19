@@ -70,10 +70,10 @@ EBAY_QUERIES = [
     "y2k sublimation tee rainbow fish balloon",
 ]
 
-# eBay category IDs for search_by_image: Men's T-Shirts, Unisex Adult T-Shirts.
-# Women's T-Shirts is looked up from eBay each run (see ebay_womens_tee_category),
-# because eBay sometimes renumbers categories.
-EBAY_IMAGE_CATEGORIES = ["15687", "155193"]
+# eBay category IDs for search_by_image (confirmed with eBay's category list, Dec 2026):
+# 15687 = Men > Men's Clothing > Shirts > T-Shirts
+# 53159 = Women > Women's Clothing > Tops (eBay has no separate women's T-shirt category)
+EBAY_IMAGE_CATEGORIES = ["15687", "53159"]
 
 # Google Images queries (SerpAPI) - one per day, rotating.
 GOOGLE_QUERIES = [
@@ -212,32 +212,6 @@ def _ebay_items(payload: dict, source: str) -> list[Candidate]:
     return out
 
 
-def ebay_womens_tee_category(headers: dict) -> str | None:
-    """Ask eBay's category list for its current Women's T-Shirts category."""
-    try:
-        r = requests.get(
-            "https://api.ebay.com/commerce/taxonomy/v1/category_tree/0/get_category_suggestions",
-            headers=headers, params={"q": "womens t-shirt"}, timeout=HTTP_TIMEOUT,
-        )
-        if not r.ok:
-            log(f"eBay: Women's T-Shirts lookup refused ({r.status_code}): {r.text[:400]}")
-            return None
-        suggestions = r.json().get("categorySuggestions", []) or []
-        for s in suggestions:
-            cat = s.get("category") or {}
-            ancestors = " > ".join(a.get("categoryName", "") for a in reversed(s.get("categoryTreeNodeAncestors", []) or []))
-            log(f"eBay category suggestion: {cat.get('categoryId')} {ancestors} > {cat.get('categoryName')}")
-        for s in suggestions:
-            cat = s.get("category") or {}
-            ancestors = " ".join(a.get("categoryName", "") for a in s.get("categoryTreeNodeAncestors", []) or [])
-            if "t-shirt" in cat.get("categoryName", "").lower() and "Women" in ancestors:
-                return cat.get("categoryId")
-        log("eBay: no Women's T-Shirts category among the suggestions.")
-    except Exception as e:  # noqa: BLE001
-        log(f"eBay: couldn't look up the Women's T-Shirts category: {e}")
-    return None
-
-
 def search_ebay() -> list[Candidate]:
     try:
         token = ebay_token()
@@ -264,11 +238,7 @@ def search_ebay() -> list[Candidate]:
 
     # eBay's visual search with our reference photo.
     image_b64 = base64.b64encode(REFERENCE_IMAGE.read_bytes()).decode()
-    categories = list(EBAY_IMAGE_CATEGORIES)
-    womens = ebay_womens_tee_category(headers)
-    if womens and womens not in categories:
-        categories.append(womens)
-    for cat in categories:
+    for cat in EBAY_IMAGE_CATEGORIES:
         try:
             r = requests.post(
                 "https://api.ebay.com/buy/browse/v1/item_summary/search_by_image",
