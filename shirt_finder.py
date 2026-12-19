@@ -70,8 +70,10 @@ EBAY_QUERIES = [
     "y2k sublimation tee rainbow fish balloon",
 ]
 
-# eBay category IDs for search_by_image: Men's T-Shirts, Women's T-Shirts.
-EBAY_IMAGE_CATEGORIES = ["15687", "63869"]
+# eBay category IDs for search_by_image: Men's T-Shirts, Unisex Adult T-Shirts.
+# Women's T-Shirts is looked up from eBay each run (see ebay_womens_tee_category),
+# because eBay sometimes renumbers categories.
+EBAY_IMAGE_CATEGORIES = ["15687", "155193"]
 
 # Google Images queries (SerpAPI) - one per day, rotating.
 GOOGLE_QUERIES = [
@@ -210,6 +212,24 @@ def _ebay_items(payload: dict, source: str) -> list[Candidate]:
     return out
 
 
+def ebay_womens_tee_category(headers: dict) -> str | None:
+    """Ask eBay's category list for its current Women's T-Shirts category."""
+    try:
+        r = requests.get(
+            "https://api.ebay.com/commerce/taxonomy/v1/category_tree/0/get_category_suggestions",
+            headers=headers, params={"q": "womens t-shirt"}, timeout=HTTP_TIMEOUT,
+        )
+        r.raise_for_status()
+        for s in r.json().get("categorySuggestions", []) or []:
+            cat = s.get("category") or {}
+            ancestors = " ".join(a.get("categoryName", "") for a in s.get("categoryTreeNodeAncestors", []) or [])
+            if "t-shirt" in cat.get("categoryName", "").lower() and "Women" in ancestors:
+                return cat.get("categoryId")
+    except Exception as e:  # noqa: BLE001
+        log(f"eBay: couldn't look up the Women's T-Shirts category: {e}")
+    return None
+
+
 def search_ebay() -> list[Candidate]:
     try:
         token = ebay_token()
@@ -236,7 +256,11 @@ def search_ebay() -> list[Candidate]:
 
     # eBay's visual search with our reference photo.
     image_b64 = base64.b64encode(REFERENCE_IMAGE.read_bytes()).decode()
-    for cat in EBAY_IMAGE_CATEGORIES:
+    categories = list(EBAY_IMAGE_CATEGORIES)
+    womens = ebay_womens_tee_category(headers)
+    if womens and womens not in categories:
+        categories.append(womens)
+    for cat in categories:
         try:
             r = requests.post(
                 "https://api.ebay.com/buy/browse/v1/item_summary/search_by_image",
@@ -264,11 +288,23 @@ def lens_image_url() -> str | None:
     return None
 
 
-def serpapi(params: dict) -> dict:
-    r = requests.get(
-        "https://serpapi.com/search.json",
-        params={**params, "api_key": env("SERPAPI_KEY")}, timeout=60,
-    )
+def serpapi(params: dict, attempts: int = 3) -> dict:
+    """Call SerpAPI. Brief hiccups (timeouts, dropped connections, SerpAPI
+    server errors) are retried a couple of times before counting as a problem."""
+    for attempt in range(1, attempts + 1):
+        try:
+            r = requests.get(
+                "https://serpapi.com/search.json",
+                params={**params, "api_key": env("SERPAPI_KEY")}, timeout=60,
+            )
+            if r.status_code >= 500:
+                raise requests.ConnectionError(f"SerpAPI server error {r.status_code}")
+            break
+        except (requests.Timeout, requests.ConnectionError) as e:
+            if attempt == attempts:
+                raise RuntimeError(f"SerpAPI didn't respond after {attempts} tries: {e}") from e
+            log(f"SerpAPI hiccup ({e.__class__.__name__}); trying again in 15 seconds...")
+            time.sleep(15)
     r.raise_for_status()
     data = r.json()
     if data.get("error"):
@@ -298,7 +334,7 @@ def search_google_lens(state: dict, today: str, force: bool) -> list[Candidate]:
     try:
         data = serpapi({"engine": "google_lens", "url": url, "country": "us", "hl": "en"})
     except Exception as e:  # noqa: BLE001
-        problem(f"Google Lens search failed (check SERPAPI_KEY): {e}")
+        problem(f"Google Lens search failed (SerpAPI down, or SERPAPI_KEY/credits problem): {e}")
         return []
     state["last_lens_date"] = today
     out = []
@@ -323,7 +359,7 @@ def search_google_images(state: dict, today: str, force: bool) -> list[Candidate
     try:
         data = serpapi({"engine": "google_images", "q": q, "gl": "us", "hl": "en"})
     except Exception as e:  # noqa: BLE001
-        problem(f"Google Images search failed (check SERPAPI_KEY): {e}")
+        problem(f"Google Images search failed (SerpAPI down, or SERPAPI_KEY/credits problem): {e}")
         return []
     state["last_google_date"] = today
     state["google_query_index"] = idx + 1
@@ -358,7 +394,7 @@ def search_poshmark(state: dict, today: str, force: bool) -> list[Candidate]:
     try:
         data = serpapi(params)
     except Exception as e:  # noqa: BLE001
-        problem(f"Poshmark search failed (check SERPAPI_KEY): {e}")
+        problem(f"Poshmark search failed (SerpAPI down, or SERPAPI_KEY/credits problem): {e}")
         return []
     state["last_poshmark_date"] = today
     state["poshmark_query_index"] = n + 1
@@ -633,6 +669,7 @@ def selftest() -> int:
     assert pick_image({"original": "o", "thumbnail": "t"}, "https://poshmark.com/listing/x", "original") == "t"
     assert pick_image({"original": "o", "thumbnail": "t"}, "https://www.etsy.com/listing/1", "original") == "o"
     assert len(POSHMARK_QUERIES) > 0
+    assert "63869" not in EBAY_IMAGE_CATEGORIES
     notify([(c1, "same_design", "selftest"), (c2, "possible", "selftest")], dry_run=True)
     json.dumps(VERDICT_SCHEMA)
     log("Selftest passed.")
