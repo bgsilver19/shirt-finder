@@ -219,12 +219,20 @@ def ebay_womens_tee_category(headers: dict) -> str | None:
             "https://api.ebay.com/commerce/taxonomy/v1/category_tree/0/get_category_suggestions",
             headers=headers, params={"q": "womens t-shirt"}, timeout=HTTP_TIMEOUT,
         )
-        r.raise_for_status()
-        for s in r.json().get("categorySuggestions", []) or []:
+        if not r.ok:
+            log(f"eBay: Women's T-Shirts lookup refused ({r.status_code}): {r.text[:400]}")
+            return None
+        suggestions = r.json().get("categorySuggestions", []) or []
+        for s in suggestions:
+            cat = s.get("category") or {}
+            ancestors = " > ".join(a.get("categoryName", "") for a in reversed(s.get("categoryTreeNodeAncestors", []) or []))
+            log(f"eBay category suggestion: {cat.get('categoryId')} {ancestors} > {cat.get('categoryName')}")
+        for s in suggestions:
             cat = s.get("category") or {}
             ancestors = " ".join(a.get("categoryName", "") for a in s.get("categoryTreeNodeAncestors", []) or [])
             if "t-shirt" in cat.get("categoryName", "").lower() and "Women" in ancestors:
                 return cat.get("categoryId")
+        log("eBay: no Women's T-Shirts category among the suggestions.")
     except Exception as e:  # noqa: BLE001
         log(f"eBay: couldn't look up the Women's T-Shirts category: {e}")
     return None
@@ -268,7 +276,9 @@ def search_ebay() -> list[Candidate]:
                 params={"category_ids": cat, "limit": 50},
                 json={"image": image_b64}, timeout=HTTP_TIMEOUT,
             )
-            r.raise_for_status()
+            if not r.ok:
+                log(f"eBay image search (category {cat}) refused ({r.status_code}): {r.text[:400]}")
+                continue
             items = _ebay_items(r.json(), "eBay image search")
             log(f"eBay image search (category {cat}): {len(items)} results")
             found += items
