@@ -1,9 +1,9 @@
 {
- "google_query_index": 6,
- "last_google_date": "2026-12-19",
- "last_lens_date": "2026-12-19",
- "last_poshmark_date": "2026-12-19",
- "last_run_date": "2026-12-19",
+ "google_query_index": 1,
+ "last_google_date": "2026-12-20",
+ "last_lens_date": "2026-12-20",
+ "last_poshmark_date": "2026-12-20",
+ "last_run_date": "2026-12-20",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 42,
+ "poshmark_query_index": 43,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -1495,6 +1495,11 @@
   "https://celebrateprints.com/products/rainbow-trout-fishing-fisherman-tshirt": {
    "d": "2026-11-24",
    "t": "Rainbow Trout Fishing Fisherman T-Shirt - Celebrate Prints",
+   "v": "no"
+  },
+  "https://cettire.com/products/casablanca-printed-t-shirt-945748164": {
+   "d": "2026-12-20",
+   "t": "Casablanca Nature's Teacher Mesh Baby T-Shirt \u2013 Cettire",
    "v": "no"
   },
   "https://cettire.com/products/casablanca-psychedelic-nirvana-long-sleeved-shirt-950392374/cmVhY3Rpb24vcHJvZHVjdDpFNjg4Zk44a2d3dHo5NEZnaQ==": {
@@ -3407,6 +3412,11 @@
    "t": "Celestial Tee Shirt - Etsy UK",
    "v": "no"
   },
+  "https://etsy.com/uk/market/cool_graphic_tees_artsy": {
+   "d": "2026-12-20",
+   "t": "Cool Graphic Tees Artsy - Etsy UK",
+   "v": "no"
+  },
   "https://etsy.com/uk/market/cute_tshirts": {
    "d": "2026-11-11",
    "t": "Cute Tshirts - Etsy UK",
@@ -3615,6 +3625,11 @@
   "https://facebook.com/groups/chaya.art/posts/4797365567250969": {
    "d": "2026-12-15",
    "t": "DIBS POST*",
+   "v": "no"
+  },
+  "https://facebook.com/jessi.hollingsworth.2025/videos/all-of-siss-birthday-party-themes-and-cakes/1741045411074820": {
+   "d": "2026-12-20",
+   "t": "Sister's Birthday Party Themes and Cakes Showcase | Jessi Hollingsworth",
    "v": "no"
   },
   "https://facebook.com/playfullpresents/posts/41-crowd-pleasing-gifts-for-people-who-swear-up-and-down-they-dont-want-anything/1579367954297241": {
@@ -4432,6 +4447,11 @@
    "t": "Dreamy Balloon & Goldfish Color Temporary Tattoos | LCHEER",
    "v": "no"
   },
+  "https://lemon8-app.com/@daniellamckellar/7482792274921800234": {
+   "d": "2026-12-20",
+   "t": "My St. Patrick's Day in Orlando: Pubs & Irish Pride!",
+   "v": "no"
+  },
   "https://lemon8-app.com/@nursemama035/7482776783092302382": {
    "d": "2026-12-14",
    "t": "Sam's Club Plus Size Finds: New Styles Up to 4X & 28W!",
@@ -5027,6 +5047,11 @@
    "t": "Sgt Leisure Short Sleeve T-Shirts for Men on Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/Truly_Madly_Deeply-Women-Tops-Tees___Short_Sleeve--color-Red": {
+   "d": "2026-12-20",
+   "t": "Truly Madly Deeply Red Short Sleeve T-Shirts for Women on Sale up to 90%  Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Urban%20Outfitters": {
    "d": "2026-11-28",
    "t": "Urban Outfitters Products for Sale up to 90% Off Retail: Poshmark",
@@ -5290,6 +5315,11 @@
   "https://poshmark.com/listing/Alab-Ramen-tee-size-M-639287bf678c3a89a5cf2f1f": {
    "d": "2026-12-03",
    "t": "A.Lab | Shirts | Alab Ramen Tee Size M | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Alaskan-Hardgear-by-Duluth-Trading-Co-Fishing-Performance-Short-Sleeve-TShirt-6a62bba9f8ede7a58c594db2": {
+   "d": "2026-12-20",
+   "t": "Alaskan Hardgear | Shirts | Alaskan Hardgear By Duluth Trading Co Fishing  Performance Short Sleeve Tshirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Altard-State-Fuzzy-Cropped-Crewneck-Sweater-in-Beige-6a13789624b20b14ba2583d1": {
@@ -5807,6 +5837,11 @@
    "t": "Liquid Blue | Shirts | Grateful Dead Liquid Blue Terrapin Moon Tie Dye  Graphic Tee L | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Great-Smoky-Mountains-Brown-TShirt-6519992892e491697e0f436c": {
+   "d": "2026-12-20",
+   "t": "Comfort Colors | Tops | Great Smoky Mountains Brown Tshirt | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Green-and-White-hellstar-Short-Sleeve-Tee-681b0c3ab09b7cd8e043bb31": {
    "d": "2026-11-20",
    "t": "Shirts | Green And White Hellstar Short Sleeve Tee | Poshmark",
@@ -5840,6 +5875,16 @@
   "https://poshmark.com/listing/Guy-Harvey-autographed-hand-signed-dolphin-girls-tshirt-SzL-67390394775cafc232f1c31f": {
    "d": "2026-11-18",
    "t": "Guy Harvey | Shirts & Tops | Guy Harvey Autographed Hand Signed Dolphin  Girls Tshirt Szl | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/HM-Santa-Monica-ocean-graphic-tee-s-6aec3cb7353534319725a387": {
+   "d": "2026-12-20",
+   "t": "H&M | Shirts | Hm Santa Monica Ocean Graphic Tee S | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/HM-TShirt-Mens-Large-Light-Blue-Short-Sleeve-Crew-Neck-Cotton-Basic-Tee-6afd549d7e97496142867e30": {
+   "d": "2026-12-20",
+   "t": "H&M | Shirts | Hm Tshirt Mens Large Light Blue Short Sleeve Crew Neck  Cotton Basic Tee | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/HM-Wool-blend-Womens-Turtleneck-XS-6a836e0a231393e2bed060da": {
@@ -5900,6 +5945,11 @@
   "https://poshmark.com/listing/Jessica-Simpson-Cropped-Crewneck-Sweater-6ae34338f00c554f715be401": {
    "d": "2026-11-10",
    "t": "Jessica Simpson | Sweaters | Jessica Simpson Cropped Crewneck Sweater |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Jumping-Beans-Girls-Light-Blue-TieDye-Unicorn-Tank-with-Multicolor-Mane-6a2f2ab3e9c77dc667d4ad77": {
+   "d": "2026-12-20",
+   "t": "jumping beans | Shirts & Tops | Jumping Beans Girls Light Blue Tiedye  Unicorn Tank With Multicolor Mane | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Kelly-Koprowski-Saved-by-the-Bell-Tshirt-5513a39036d5946a5600240e": {
@@ -6135,6 +6185,11 @@
   "https://poshmark.com/listing/Morgan-Wallen-One-Thing-At-A-Time-Country-Music-Album-Graphic-Fan-TShirt-6a3ddc1746c849d3e53c5fc1": {
    "d": "2026-11-17",
    "t": "Tops | Morgan Wallen One Thing At A Time Country Music Album Graphic Fan  Tshirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Moschino-6b00cf05b5522398e0d70ead": {
+   "d": "2026-12-20",
+   "t": "Moschino | Tops | Moschino | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Multicolor-strapless-sequins-mini-Velvet-dress-5ce4549e8557af0a12dd428a": {
@@ -6872,6 +6927,11 @@
    "t": "Urban Outfitters Frog Graphic Crop Tank Top Women\u2019s Medium Y2K Shroomcore  Hippie",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Graphic-Short-Sleeve-Tee-in-Red-6b14b402765ce58514c8f621": {
+   "d": "2026-12-20",
+   "t": "Urban Outfitters Graphic Short Sleeve Tee in Red",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Grateful-Dead-Cropped-Tee-63c60e1e046d7451f9be6fc7": {
    "d": "2026-11-23",
    "t": "Urban Outfitters | Tops | Urban Outfitters Grateful Dead Cropped Tee |  Poshmark",
@@ -7182,6 +7242,11 @@
    "t": "American Vintage | Shirts | Vintage 99s Rainbow Fish Fishes Nature Animal  Single Stitch Shirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Vintage-1998-Pillsbury-Doughboy-Make-Me-Giggle-TShirt-Puff-Print-Tultex-Sz-L-6b1771087aaa6498f8e68740": {
+   "d": "2026-12-20",
+   "t": "Vintage 1998 Pillsbury Doughboy Make Me Giggle T-Shirt Puff Print Tultex Sz  L",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Vintage-70s80s-maroon-velour-pleated-sweatshirt-5e324c38aa7ed3c1b3610b29": {
    "d": "2026-11-08",
    "t": "Vintage | Tops | Vintage 7s80s Maroon Velour Pleated Sweatshirt | Poshmark",
@@ -7425,6 +7490,11 @@
   "https://poshmark.com/listing/uzzi-L-amphibious-gear-pink-hawaiian-floral-fish-shirt-large-casual-fishing-boat-6a21d71f64164a8f8c248b28": {
    "d": "2026-11-24",
    "t": "Uzzi | Shirts | Uzzi L Amphibious Gear Pink Hawaiian Floral Fish Shirt  Large Casual Fishing Boat | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/style-tag/Pink%20Floyd": {
+   "d": "2026-12-20",
+   "t": "Pink Floyd - Poshmark",
    "v": "no"
   },
   "https://poshmark.com/style-tag/Y2K%20Baby%20Tee": {
@@ -8780,6 +8850,11 @@
   "https://windycitytimes.com/wp-content/uploads/2017/06/wct_2017-06-21.pdf": {
    "d": "2026-12-14",
    "t": "HONORS",
+   "v": "no"
+  },
+  "https://worldradiohistory.com/Archive-All-Music/CMJ/New-Music/CMJ-New-Music-1994-09.pdf": {
+   "d": "2026-12-20",
+   "t": "$4.99 U.$./$7.99 CAN SEPT. 1994",
    "v": "no"
   },
   "https://wrangler.com/browse/back-to-school-t-shirts.html": {
