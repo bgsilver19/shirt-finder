@@ -1,9 +1,9 @@
 {
- "google_query_index": 2,
- "last_google_date": "2026-12-21",
- "last_lens_date": "2026-12-21",
- "last_poshmark_date": "2026-12-21",
- "last_run_date": "2026-12-21",
+ "google_query_index": 3,
+ "last_google_date": "2026-12-22",
+ "last_lens_date": "2026-12-22",
+ "last_poshmark_date": "2026-12-22",
+ "last_run_date": "2026-12-22",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 44,
+ "poshmark_query_index": 45,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -170,6 +170,11 @@
   "ebay:174006197596": {
    "d": "2026-12-14",
    "t": "Junk Food Forever Men\u2019s T-Shirt  Size S",
+   "v": "no"
+  },
+  "ebay:176272076076": {
+   "d": "2026-12-22",
+   "t": "Forever 21 Men's Pink Sun Graphic Tee Large",
    "v": "no"
   },
   "ebay:178180852672": {
@@ -1032,6 +1037,11 @@
    "t": "Vintage 90s All Over Print Fish Tshirt XL White Single Stitch Hand Painted VTG",
    "v": "no"
   },
+  "ebay:940185630817": {
+   "d": "2026-12-22",
+   "t": "Urban Outfitters Bird Shirt Women\u2019s Size Xs Green Top Cotton Novelty Boho",
+   "v": "no"
+  },
   "ebay:960172358851": {
    "d": "2026-12-19",
    "t": "Vintage Forever California Graphic Tee Pink Burnout Y2K Fairycore Shirt",
@@ -1457,6 +1467,11 @@
    "t": "\u041c\u044a\u0436\u043a\u0430 oversize \u0440\u0438\u0437\u0430 \"Artistic Sun\" R1001 - Boutique Milano",
    "v": "no"
   },
+  "https://boxlunch.com/product/disney-chicken-little-characters-striped-womens-plus-size-t-shirt---boxlunch-exclusive/36445786.html": {
+   "d": "2026-12-22",
+   "t": "Disney Chicken Little Characters Striped Women's Plus Size T-Shirt -  BoxLunch Exclusive | BoxLunch",
+   "v": "no"
+  },
   "https://boxlunch.com/product/disney-chicken-little-characters-striped-womens-t-shirt---boxlunch-exclusive/36505777.html": {
    "d": "2026-11-10",
    "t": "Disney Chicken Little Characters Striped Women's T-Shirt - BoxLunch  Exclusive | BoxLunch",
@@ -1475,6 +1490,11 @@
   "https://buckle.com/girls--billabong-sunrise-oversized-tshirt/prd-48429BSSJA50X": {
    "d": "2026-11-25",
    "t": "Girls - Billabong Sunrise Oversized T-Shirt - Girl's Graphic ...",
+   "v": "no"
+  },
+  "https://buckle.com/merch-traffic-sublime-oversized-band-tshirt/prd-56551SUL158055": {
+   "d": "2026-12-22",
+   "t": "Merch Traffic Sublime Oversized Band T-Shirt - Women's ...",
    "v": "no"
   },
   "https://buggirl200.com/products/shelley-duvall-boatneck-tee": {
@@ -1672,6 +1692,11 @@
    "t": "Price is negotiate, Don\u2019t be a dick T-shirt , White...",
    "v": "no"
   },
+  "https://depop.com/products/rorovintagestore-vintage-90s-kimos-maui-rules": {
+   "d": "2026-12-22",
+   "t": "Vintage 90s Kimo's Maui Rules Tee... | Depop",
+   "v": "no"
+  },
   "https://depop.com/products/savannah_f-black-graphic-baby-tee-cat": {
    "d": "2026-11-10",
    "t": "black graphic baby tee, cat design, \u201csee you later...",
@@ -1710,6 +1735,11 @@
   "https://diesel.com/en-us/t-shirts/t-bril-pink/A235380BKCK34VA.html": {
    "d": "2026-11-25",
    "t": "Women's Animalier-print top with crystals | Pink | Diesel ...",
+   "v": "no"
+  },
+  "https://dillards.com/c/juniors-tops-tops-tees/top-silhouette_tee/neckline_square-neck": {
+   "d": "2026-12-22",
+   "t": "Juniors' Tops & Tees | Dillard's",
    "v": "no"
   },
   "https://dillards.com/search-term/graphic+tee/juniors": {
@@ -2895,6 +2925,11 @@
   "https://etsy.com/market/arowana_tshirt": {
    "d": "2026-11-11",
    "t": "Arowana Tshirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/australian_flora_tshirt": {
+   "d": "2026-12-22",
+   "t": "Australian Flora Tshirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/balloon_shirt": {
@@ -4622,6 +4657,11 @@
    "t": "Ode To Anna Tee \u2013 Magnolia Pearl Clothing",
    "v": "no"
   },
+  "https://magnoliapearl.com/products/slow-down-viggo-t-sorbet-kiss": {
+   "d": "2026-12-22",
+   "t": "Slow Down Viggo Tee \u2013 Magnolia Pearl Clothing",
+   "v": "no"
+  },
   "https://magnoliapearl.com/products/through-endless-skies-t-kiss-molly": {
    "d": "2026-11-08",
    "t": "Through Endless Skies Tee \u2013 Magnolia Pearl Clothing",
@@ -4655,6 +4695,11 @@
   "https://membersonly.com": {
    "d": "2026-12-08",
    "t": "Members Only\u00ae | Racer Jackets & Apparel for Men & Women",
+   "v": "no"
+  },
+  "https://mercari.com/us/brand/koi-23758/athletic-t-shirts-1972": {
+   "d": "2026-12-22",
+   "t": "Koi Athletic T-Shirts \u2013 New & Used Deals | Mercari",
    "v": "no"
   },
   "https://mercari.com/us/item/m12228012814": {
@@ -4725,6 +4770,11 @@
   "https://mercari.com/us/shop/urban-outfitters-graphic-baby-tee": {
    "d": "2026-12-16",
    "t": "Urban Outfitters Graphic Baby Tee | Mercari",
+   "v": "no"
+  },
+  "https://mercari.com/us/shop/urban-outfitters-rainbow-t-shirts": {
+   "d": "2026-12-22",
+   "t": "Urban Outfitters Rainbow T-Shirts Deals | Mercari",
    "v": "no"
   },
   "https://merlinclassics.store/products/rainbow-trout-freshwater-fish-vintage-fish-art-series-cotton-tee": {
@@ -5067,6 +5117,11 @@
    "t": "White A.Lab Products for Sale up to 90% Off Retail: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/A.Lab-Men-Shirts-Tees___Short_Sleeve": {
+   "d": "2026-12-22",
+   "t": "A.Lab Short Sleeve T-Shirts for Men on Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Forever_21-Women-Sweaters-Cowl_&_Turtlenecks--color-Pink": {
    "d": "2026-12-16",
    "t": "Forever 21 Pink Cowl & Turtlenecks for Women on Sale up to 90% Off: Poshmark",
@@ -5160,6 +5215,11 @@
   "https://poshmark.com/brand/Urban_Outfitters-Women-Sweaters-Shrugs_&_Ponchos--color-Pink": {
    "d": "2026-11-10",
    "t": "Urban Outfitters Pink Shrugs & Ponchos for Women on Sale up to 90% Off:  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Urban_Outfitters-Women-Tops": {
+   "d": "2026-12-22",
+   "t": "Urban Outfitters Tops for Women on Sale up to 90% Off: Poshmark",
    "v": "no"
   },
   "https://poshmark.com/brand/Urban_Outfitters-Women-Tops--color-Blue": {
@@ -5332,6 +5392,16 @@
    "t": "Pink Floyd | Shirts | 638 Pink Floyd Officially Licensed Via Urban  Outfitters | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/AEO-Jegging-Fit-Oversized-Hooded-Sweater-Knit-Wool-blend-Sz-Small-Tan-Casual-6b1165e6839f7a4dd153eb33": {
+   "d": "2026-12-22",
+   "t": "American Eagle Outfitters | Sweaters | Aeo Jegging Fit Oversized Hooded  Sweater Knit Wool Blend Sz Small Tan Casual | P",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/ANDREE-BY-UNIT-Black-Plaid-ButtonDown-Top-with-Red-Floral-Embroidery-6ab80ac031f0f6d70dda218e": {
+   "d": "2026-12-22",
+   "t": "ANDREE BY UNIT | Tops | Andree By Unit Black Plaid Buttondown Top With Red  Floral Embroidery | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/APC-Wool-Birkin-Jacquard-Sweater-S-Designer-Knit-6ab83410a1bf2047275b345f": {
    "d": "2026-11-22",
    "t": "A.P.C. | Sweaters | Apc Wool Birkin Jacquard Sweater S Designer Knit |  Poshmark",
@@ -5440,6 +5510,16 @@
   "https://poshmark.com/listing/Biggie-smalls-medium-blue-graphic-preowned-Tshirt-669577379d05c41c8f460f69": {
    "d": "2026-11-14",
    "t": "Shirts | Biggie Smalls Medium Blue Graphic Preowned Tshirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Billabong-Seeing-Double-Striped-Cropped-Crewneck-Sweater-Rust-Cream-Pink-Size-M-6b086cde394505e735b784c3": {
+   "d": "2026-12-22",
+   "t": "Billabong | Sweaters | Billabong Seeing Double Striped Cropped Crewneck  Sweater Rust Cream Pink Size M | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Billabong-Sunrise-to-Sunset-Oversize-Graphic-TShirt-6aff2a8d7625b1dda94b2226": {
+   "d": "2026-12-22",
+   "t": "Billabong Sunrise to Sunset Oversize Graphic T-Shirt",
    "v": "no"
   },
   "https://poshmark.com/listing/Black-Floral-Embroidered-Sweater-664eabc71df6361c064ef2c2": {
@@ -6042,6 +6122,11 @@
    "t": "nla | Tops | Laguna Beach Floral Fitted Short Sleeve Tee White And Green  Ombre | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Le-Lis-Cropped-Knit-Sweater-Tank-Teal-BlueGreen-Medium-6b061f89192125a5837f1a46": {
+   "d": "2026-12-22",
+   "t": "Le Lis | Sweaters | Le Lis Cropped Knit Sweater Tank Teal Bluegreen Medium  | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Led-Zeppelin-Graphic-Urban-Outfitters-6a4fbd604206447305212da0": {
    "d": "2026-12-02",
    "t": "Urban Outfitters | Tops | Led Zeppelin Graphic Urban Outfitters | Poshmark",
@@ -6387,6 +6472,11 @@
    "t": "entro | Pants & Jumpsuits | Nwt Entro Green Wide Leg Jumpsuit Smocked Top  Size S | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/NWT-retail-69-size-S-BDGUrbanOutfitters-Off-Campus-Knit-Hoodie-6b1200be6c35832d774ac9cb": {
+   "d": "2026-12-22",
+   "t": "Urban Outfitters | Sweaters | Nwt Retail 69 Size S Bdgurbanoutfitters Off  Campus Knit Hoodie | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/National-Geographic-Black-TShirt-with-Orange-Goldfish-Graphic-6a4cc973ff032030f3907fde": {
    "d": "2026-11-09",
    "t": "National Geographic | Shirts | National Geographic Black Tshirt With Orange  Goldfish Graphic | Poshmark",
@@ -6465,6 +6555,11 @@
   "https://poshmark.com/listing/Orvis-Mens-Polo-Shirt-Medium-Navy-Blue-Rainbow-Stripe-Cotton-Short-Sleeve-Casual-6ab189c3260ae2e97ae896b8": {
    "d": "2026-12-06",
    "t": "Orvis | Shirts | Orvis Mens Polo Shirt Medium Navy Blue Rainbow Stripe  Cotton Short Sleeve Casual | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Out-from-Under-Urban-Outfitters-Drew-Seamless-SnapFront-Bra-Top-6a46ee0c006e43b2c82b02a0": {
+   "d": "2026-12-22",
+   "t": "Urban Outfitters | Tops | Out From Under Urban Outfitters Drew Seamless  Snapfront Bra Top | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Out-from-under-UO-boxy-pocket-tee-in-blush-6070a5d34fd23a67fce8385b": {
@@ -6675,6 +6770,11 @@
   "https://poshmark.com/listing/See-through-knit-material-crop-top-67abf1d9f88471e64a646c4a": {
    "d": "2026-11-16",
    "t": "Urban Outfitters | Tops | See Through Knit Material Crop Top | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Sherpa-Lined-Fleece-Sweatshirt-Pullover-Crewneck-Loungewear-6b143716a6935896075a9f9e": {
+   "d": "2026-12-22",
+   "t": "Sweaters | Sherpa Lined Fleece Sweatshirt Pullover Crewneck Loungewear |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Sic-em-bears-Baylor-bears-66611e8e775caffbd473e260": {
@@ -6997,6 +7097,11 @@
    "t": "Urban Outfitters Graphic Short Sleeve Tee in Red",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Graphic-T-Shirt-Womens-Extra-Extra-Large-Brown-Cotton-Floral-6b1122efef676c57390f9700": {
+   "d": "2026-12-22",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Graphic T Shirt Womens Extra  Extra Large Brown Cotton Floral | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Grateful-Dead-Cropped-Tee-63c60e1e046d7451f9be6fc7": {
    "d": "2026-11-23",
    "t": "Urban Outfitters | Tops | Urban Outfitters Grateful Dead Cropped Tee |  Poshmark",
@@ -7087,6 +7192,11 @@
    "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitters Mustard Wideleg  Drawstring Utility Pants | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Mustard-Yellow-Ribbed-Deep-V-Halter-Crop-Top-Size-Large-NWT-6ae4087441ae66f728d62955": {
+   "d": "2026-12-22",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Mustard Yellow Ribbed Deep V  Halter Crop Top Size Large Nwt | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Navy-Joggers-695a976d7ac629cae83864a3": {
    "d": "2026-11-13",
    "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitters Navy Joggers |  Poshmark",
@@ -7115,6 +7225,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Penny-PJ-Mix-Print-Shirt-6adbb3b2a255402eb96b9fba": {
    "d": "2026-11-21",
    "t": "Urban Outfitters Penny PJ Mix Print Shirt",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Pink-Floral-Mesh-Scoop-Crop-Top-6aed259b571a7e0bb5484b2f": {
+   "d": "2026-12-22",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Pink Floral Mesh Scoop Crop Top  | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Pink-Polka-Dot-Leila-Top-Size-M-69fe056f44ad4d526c61b4df": {
@@ -7947,6 +8062,11 @@
    "t": "Urban Outfitters Rainbow Skies Shiny Men's Button Up (Medium ...",
    "v": "no"
   },
+  "https://shopwestly.com/products/desert-dreamer-oversized-graphic-tee": {
+   "d": "2026-12-22",
+   "t": "Desert Dreamer Oversized Graphic Tee \u2013 Westly",
+   "v": "no"
+  },
   "https://shutterstock.com/image-illustration/happy-kids-riding-hot-air-balloon-187780415": {
    "d": "2026-11-15",
    "t": "Happy Kids Riding Hot Air Balloon Stock Illustration 187780415 |  Shutterstock",
@@ -8367,6 +8487,11 @@
    "t": "IKIGAI Koi Fish Mens Tee - BROWN - S | Tillys",
    "v": "no"
   },
+  "https://tillys.com/product/ikigai-koi-fish-mens-tee/53947840003.html": {
+   "d": "2026-12-22",
+   "t": "IKIGAI Koi Fish Mens Tee - BROWN - L | Tillys",
+   "v": "no"
+  },
   "https://tillys.com/product/leopard-line-up-womens-tee/542978212.html": {
    "d": "2026-12-16",
    "t": "LEOPARD Line Up Womens Tee - INDIGO | Tillys",
@@ -8600,6 +8725,11 @@
   "https://urbanoutfitters.com/shop/destination-vintage-graphic-tee": {
    "d": "2026-11-18",
    "t": "Destination Vintage Graphic Tee | Urban Outfitters",
+   "v": "no"
+  },
+  "https://urbanoutfitters.com/shop/fish-trophy-ceramic-mug": {
+   "d": "2026-12-22",
+   "t": "Fish Trophy Ceramic Mug | Urban Outfitters",
    "v": "no"
   },
   "https://urbanoutfitters.com/shop/future-state-candy-fish-graphic-baby-tee": {
@@ -8955,6 +9085,11 @@
   "https://windycitytimes.com/wp-content/uploads/2017/06/wct_2017-06-21.pdf": {
    "d": "2026-12-14",
    "t": "HONORS",
+   "v": "no"
+  },
+  "https://workingloose.com/collections/fruits-of-venus": {
+   "d": "2026-12-22",
+   "t": "Fruits of Venus \u2013 Working Loose",
    "v": "no"
   },
   "https://worldradiohistory.com/Archive-All-Music/CMJ/New-Music/CMJ-New-Music-1994-09.pdf": {
