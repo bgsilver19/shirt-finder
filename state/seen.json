@@ -1,9 +1,9 @@
 {
- "google_query_index": 3,
- "last_google_date": "2026-12-22",
- "last_lens_date": "2026-12-22",
- "last_poshmark_date": "2026-12-22",
- "last_run_date": "2026-12-22",
+ "google_query_index": 4,
+ "last_google_date": "2026-12-23",
+ "last_lens_date": "2026-12-23",
+ "last_poshmark_date": "2026-12-23",
+ "last_run_date": "2026-12-23",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 45,
+ "poshmark_query_index": 46,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -1607,6 +1607,11 @@
    "t": "Molly Goddard Blue Luke T-Shirt Molly Goddard",
    "v": "no"
   },
+  "https://clothbase.com/items/d1ab0f14_casablanca-multicolor-printed-mesh-t-shirt_casablanca": {
+   "d": "2026-12-23",
+   "t": "Casablanca Multicolor Printed Mesh T-shirt Casablanca",
+   "v": "no"
+  },
   "https://cobblestore.com/products/vintage-1992-twist-and-trout-fish-ray-troll-t-shirt": {
    "d": "2026-11-12",
    "t": "Vintage 1992 Twist and Trout Fish Ray Troll T-Shirt \u2013 CobbleStore Vintage",
@@ -2077,6 +2082,11 @@
    "t": "Vintage Fish Shirt Mens - Etsy Australia",
    "v": "no"
   },
+  "https://etsy.com/au/market/y2k_aquarium": {
+   "d": "2026-12-23",
+   "t": "Y2k Aquarium - Etsy Australia",
+   "v": "no"
+  },
   "https://etsy.com/ca/listing/1704527788/disco-mounted-fish-mirror-ball-goldfish": {
    "d": "2026-11-08",
    "t": "Disco Mounted Fish | Mirror Ball Goldfish | Funky Maximalist Art | Boho  Dopamine Decor - Etsy Canada",
@@ -2145,6 +2155,11 @@
   "https://etsy.com/dk-en/listing/4412999425/anglerfish-vintage-t-shirt-minimalist": {
    "d": "2026-11-16",
    "t": "Anglerfish Vintage T-shirt \u2013 Minimalist Deep Sea Fish Tee, Ocean Creature  Linocut Style, Unique Sea Monster Gift for Fi",
+   "v": "no"
+  },
+  "https://etsy.com/dk-en/market/arowana_tshirt": {
+   "d": "2026-12-23",
+   "t": "Arowana Tshirt - Etsy Denmark",
    "v": "no"
   },
   "https://etsy.com/dk-en/market/fish_sweatshirt": {
@@ -2325,6 +2340,11 @@
   "https://etsy.com/listing/1577974924/thing-1-2-3-4-svg-bundle-svg-eps-dxf-png": {
    "d": "2026-11-19",
    "t": "Thing 1 2 3 4 SVG Bundle | SVG Eps Dxf Png Format Bundle | Silhouette | Cricut File | Family Tshirts Group | Cut Files |",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1605137289/olive-t-shirt-manzanilla-spanish-pimento": {
+   "d": "2026-12-23",
+   "t": "Olive T Shirt - Manzanilla, Spanish, Pimento Stuffed Olive With Toothpick -  Cotton Embroidered Tee - Etsy",
    "v": "no"
   },
   "https://etsy.com/listing/1643589450/koi-pond-poster-asian-fish-decor-koi": {
@@ -2592,6 +2612,11 @@
    "t": "Just a Girl Who Loves Horses PNG, Horse Lover Sublimation Design, Western Cowgirl Floral Graphic, Horse Clipart Digital ",
    "v": "no"
   },
+  "https://etsy.com/listing/4365468098/comfort-colors-surviving-on-goldfish": {
+   "d": "2026-12-23",
+   "t": "Comfort Colors\u00ae Surviving on Goldfish Crackers Shirt, Funny Foodie Shirt,  Snack Lover Shirt, Comfort Shirt, Food Pun Sh",
+   "v": "no"
+  },
   "https://etsy.com/listing/4369086938/funny-goldfish-kids-t-shirt-i-control": {
    "d": "2026-11-25",
    "t": "Funny Goldfish Kids T-Shirt: I Control The Gravity Graphic Tee",
@@ -2810,6 +2835,11 @@
   "https://etsy.com/listing/947190820/here-comes-the-sun-t-shirt-spring-hippie": {
    "d": "2026-11-10",
    "t": "Here comes the Sun t-shirt - Spring Hippie t-shirt - peace out shirt - Hippie Flowers - Gift for her t-shirt - Woman's a",
+   "v": "no"
+  },
+  "https://etsy.com/listing/981199409/victorian-wall-decor-floral-wall-art": {
+   "d": "2026-12-23",
+   "t": "Victorian Wall Decor, Floral Wall Art Decor, Flower Wall Art, Modern  Victorian Cottagecore Decor, Flower Bouquet Vintag",
    "v": "no"
   },
   "https://etsy.com/market/130x160_blanket": {
@@ -3052,6 +3082,11 @@
    "t": "Fishing Sublimation - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/french_painter_shirt": {
+   "d": "2026-12-23",
+   "t": "French Painter Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/funny_30_birthday_shirt": {
    "d": "2026-11-08",
    "t": "Funny 30 Birthday Shirt - Etsy",
@@ -3080,6 +3115,11 @@
   "https://etsy.com/market/girls_rainbow_shirt": {
    "d": "2026-11-08",
    "t": "Girls Rainbow Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/go_with_the_flow_national_geographic_sweatshirt": {
+   "d": "2026-12-23",
+   "t": "Go With the Flow National Geographic Sweatshirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/goldfish_art_drawing": {
@@ -3140,6 +3180,11 @@
   "https://etsy.com/market/japan_t_shirt_mockup": {
    "d": "2026-11-11",
    "t": "Japan T Shirt Mockup - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/jesus_fish_graphic": {
+   "d": "2026-12-23",
+   "t": "Jesus Fish Graphic - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/jesus_fish_shirt": {
@@ -3285,6 +3330,11 @@
   "https://etsy.com/market/rainbowfish_shirt": {
    "d": "2026-11-18",
    "t": "Rainbowfish Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/rotary_cartoon": {
+   "d": "2026-12-23",
+   "t": "Rotary Cartoon - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/shawn_craft_cat_tees": {
@@ -3525,6 +3575,11 @@
   "https://etsy.com/uk/market/jesus_fish_shirt": {
    "d": "2026-11-11",
    "t": "Jesus Fish Shirt - Etsy UK",
+   "v": "no"
+  },
+  "https://etsy.com/uk/market/koi_fish_shirt": {
+   "d": "2026-12-23",
+   "t": "Koi Fish Shirt - Etsy UK",
    "v": "no"
   },
   "https://etsy.com/uk/market/oversized_tshirt_celestial": {
@@ -3865,6 +3920,11 @@
   "https://gap.com/browse/product.do": {
    "d": "2026-12-18",
    "t": "Journey Disco Glow Graphic T-Shirt | Gap",
+   "v": "no"
+  },
+  "https://garmentory.com/sale/house-of-sunny/tops-tees-short-sleeve/1512044-pure-imagination-tee": {
+   "d": "2026-12-23",
+   "t": "Pure imagination tee | Garmentory",
    "v": "no"
   },
   "https://gem.app/product/issey-miyake-issey-miyake-aya-takano-f-w-31766": {
@@ -4355,6 +4415,11 @@
   "https://instagram.com/p/DgtCNdEmOIe": {
    "d": "2026-12-19",
    "t": "We would like to extend a special thank-you to Rainbow Ryders for  supporting the 37th Annual Arroyo Del Oso Christmas E",
+   "v": "no"
+  },
+  "https://instagram.com/p/Dgvpr4fJbDl": {
+   "d": "2026-12-23",
+   "t": "1979 Psychedelic Mushroom cotton t-shirt",
    "v": "no"
   },
   "https://instagram.com/popular/rainbow-ryders-hot-air-balloon-co-photos": {
@@ -5542,6 +5607,11 @@
    "t": "Urban Outfitters | Tops | Black Uo Bambi Ruched Blouse | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Black-and-White-Sleeveless-Top-Cropped-Stretch-Small-68c866bad8024c0cd215da5c": {
+   "d": "2026-12-23",
+   "t": "May Pink | Tops | Black And White Sleeveless Top Cropped Stretch Small |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Bleached-Sublimated-Tshirt-624c6ffe93649f6019b2583a": {
    "d": "2026-11-09",
    "t": "Tops | Bleached Sublimated Tshirt | Poshmark",
@@ -5550,6 +5620,11 @@
   "https://poshmark.com/listing/Blue-Fairy-Button-Up-6a0fc71424b20b02a7666ca3": {
    "d": "2026-11-16",
    "t": "Urban Outfitters | Tops | Blue Fairy Button Up | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Blush-BJ-Floral-Bustier-Crop-Top-687b1199d7555d7698334efc": {
+   "d": "2026-12-23",
+   "t": "BLUSH BJ | Tops | Blush Bj Floral Bustier Crop Top | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/BooJee-Ghost-Sweatshirt-6514530afb730437fdd883fb": {
@@ -5822,6 +5897,11 @@
    "t": "Dr. Seuss | Tops | Dr Seuss Green Grinch Tee | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Dressbarn-boho-Peasant-Top-Sheer-Sublimation-Floral-Batwing-Blouse-Size-XL-6b0ad0ed4dfc81b760e3c757": {
+   "d": "2026-12-23",
+   "t": "dressbarn | Tops | Dressbarn Boho Peasant Top Sheer Sublimation Floral  Batwing Blouse Size Xl | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/EUC-Anthropologie-525-Colorblock-Sweater-XS-6ad136c0aa5c233b937db527": {
    "d": "2026-11-22",
    "t": "Anthropologie | Sweaters | Euc Anthropologie 525 Colorblock Sweater Xs |  Poshmark",
@@ -5870,6 +5950,11 @@
   "https://poshmark.com/listing/Farm-Rio-Inspired-AQUA-Floral-Border-Print-Boho-Mini-Dress-size-Medium-6b0ffee6de4883991aec0e94": {
    "d": "2026-12-10",
    "t": "Aqua | Dresses | Farm Rio Inspired Aqua Floral Border Print Boho Mini Dress  Size Medium | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Fila-Purple-and-White-Striped-Polo-Shirt-69643d2a9f034c8b2a682c5a": {
+   "d": "2026-12-23",
+   "t": "Fila | Shirts | Fila Purple And White Striped Polo Shirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Fit-for-a-King-Graphic-Band-Tee-66f05f5b147b98417f7449e9": {
@@ -5930,6 +6015,11 @@
   "https://poshmark.com/listing/GREEN-URBAN-CORSET-TOP-627da61c21f2e1c8a66d193d": {
    "d": "2026-11-08",
    "t": "Urban Outfitters | Tops | Green Urban Corset Top | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Gaimin-Gladiators-2023-Pro-Jersey-Black-Dota-2-Love-Army-Small-ESports-Shirt-6a84ea7583b26c8a0dbe50ae": {
+   "d": "2026-12-23",
+   "t": "Gaimin Gladiators | Shirts | Gaimin Gladiators 223 Pro Jersey Black Dota 2  Love Army Small Esports Shirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Gap-Sweater-Womens-3D-Popcorn-Knit-Baubles-Oatmeal-Retro-90s-Y2K-size-S-Tall-69d88c84d099873c4d0f4a7d": {
@@ -7337,6 +7427,11 @@
    "t": "Urban Outfitters | Dresses | Urban Outfitters Uo Lime Green Mini Dress With  Tie Back Detail Size S Coquette | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Urban-Renewal-Remade-Raw-Cropped-Plaid-Flannel-Shirt-6a95e58eb3acde04e0013670": {
+   "d": "2026-12-23",
+   "t": "Urban Outfitters Urban Renewal Remade Raw Cropped Plaid Flannel Shirt",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Velour-bomber-jacket-675481f4f33f71e8ad8f3a2d": {
    "d": "2026-11-09",
    "t": "Urban Outfitters | Jackets & Coats | Urban Outfitters Velour Bomber Jacket  | Poshmark",
@@ -8400,6 +8495,11 @@
   "https://therealreal.com/products/men/clothing/t-shirts/roberto-cavalli-vintage-2002-t-shirt-wbit2": {
    "d": "2026-11-08",
    "t": "Roberto Cavalli Vintage 2002 T-Shirt - Neutrals T-Shirts ...",
+   "v": "no"
+  },
+  "https://therealreal.com/products/women/clothing/tops/casablanca-2025-graphic-print-crop-top-xnqe9": {
+   "d": "2026-12-23",
+   "t": "Casablanca 2025 Graphic Print Crop Top - Green Tops ...",
    "v": "no"
   },
   "https://therealreal.com/products/women/clothing/tops/casablanca-graphic-print-crew-neck-crop-top-w-tags-x4mml": {
