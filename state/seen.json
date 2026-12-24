@@ -1,9 +1,9 @@
 {
- "google_query_index": 4,
- "last_google_date": "2026-12-23",
- "last_lens_date": "2026-12-23",
- "last_poshmark_date": "2026-12-23",
- "last_run_date": "2026-12-23",
+ "google_query_index": 5,
+ "last_google_date": "2026-12-24",
+ "last_lens_date": "2026-12-24",
+ "last_poshmark_date": "2026-12-24",
+ "last_run_date": "2026-12-24",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 46,
+ "poshmark_query_index": 47,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -1372,6 +1372,11 @@
    "t": "Amazon.com: Colorful Hot Air Balloons T-Shirt",
    "v": "no"
   },
+  "https://amazon.com/clp/B0CFK93K9G": {
+   "d": "2026-12-24",
+   "t": "Amazon.com: Dolphin in a Rainbow T-Shirt",
+   "v": "no"
+  },
   "https://amazon.com/clp/B0D2PMQ2VL": {
    "d": "2026-11-10",
    "t": "Amazon.com: Frutiger Aero Aesthetic Tech Computer Aquarium Tarot Card",
@@ -1667,6 +1672,11 @@
    "t": "Babylon - Multicolor on Mens T Shirt - Curbside Clothing",
    "v": "no"
   },
+  "https://curbsideclothing.com/river-queen-multicolor-on-mens-t-shirt": {
+   "d": "2026-12-24",
+   "t": "River Queen - Multicolor on Mens T Shirt - Curbside Clothing",
+   "v": "no"
+  },
   "https://customink.com/photos/tags/rainbow": {
    "d": "2026-12-07",
    "t": "Rainbow T-Shirt Design Ideas - Custom Rainbow Shirts & Clipart - Design  Online",
@@ -1855,6 +1865,11 @@
   "https://ebay.com/b/Big-Fish-Audio-Fishing-Clothing-Shoes-Accessories/179978/bn_107625867": {
    "d": "2026-11-29",
    "t": "Big Fish Audio Fishing Clothing, Shoes & Accessories for sale | eBay",
+   "v": "no"
+  },
+  "https://ebay.com/b/Habitat-Regular-Size-T-Shirts-for-Men/15687/bn_7114716452": {
+   "d": "2026-12-24",
+   "t": "25+ Habitat Regular Size T-Shirts for Men for sale | Updated Dec 2026",
    "v": "no"
   },
   "https://ebay.com/b/Pink-Regular-Size-Vintage-T-Shirts-for-Men/175781/bn_111730498": {
@@ -2452,6 +2467,11 @@
    "t": "Horse Western Desert, PNG Sublimations, Western Sublimations, Designs Downloads, Shirt Design, Sublimation Download",
    "v": "no"
   },
+  "https://etsy.com/listing/1783707506/vintage-90s-guy-harvey-fish-tshirt-1990s": {
+   "d": "2026-12-24",
+   "t": "Vintage 90s Guy Harvey Fish Tshirt 1990s Front and Back Fishing Graphic T  Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/listing/1783854419/goldfish-mini-pinata-for-luau-party-or": {
    "d": "2026-11-11",
    "t": "Mini Goldfish Pi\u00f1ata: Tropical Luau, Ocean, Baby Shower Party Decoration",
@@ -2595,6 +2615,11 @@
   "https://etsy.com/listing/4346335230/gymnastics-long-sleeve-birthday-girl": {
    "d": "2026-11-25",
    "t": "Gymnastics Birthday Girl Shirt, Rainbow Glitter Gymnast Long Sleeve Custom Tumble Beam Bars",
+   "v": "no"
+  },
+  "https://etsy.com/listing/4348880570/vintage-1970s-hooked-on-fishing-t-shirt": {
+   "d": "2026-12-24",
+   "t": "Vintage 1970s Hooked on Fishing T Shirt - Green Tobe Name Funny - Etsy",
    "v": "no"
   },
   "https://etsy.com/listing/4350233749/vintage-y2k-aeropostale-aop-stars-cute": {
@@ -3337,6 +3362,11 @@
    "t": "Rainbowfish Shirt - Etsy",
    "v": "no"
   },
+  "https://etsy.com/market/rodeo_fish_shirt": {
+   "d": "2026-12-24",
+   "t": "Rodeo Fish Shirt - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/market/rotary_cartoon": {
    "d": "2026-12-23",
    "t": "Rotary Cartoon - Etsy",
@@ -3797,6 +3827,11 @@
    "t": "Boys' Rainbow Trout Graphic Tee For Boys | Factory",
    "v": "no"
   },
+  "https://factory.jcrew.com/p/mens/categories/clothing/tees/graphic-tees/100-cotton-santa-trout-graphic-tee/CY572": {
+   "d": "2026-12-24",
+   "t": "Men's 100% Cotton Santa Trout Graphic Tee (White, Size Small) J.Crew Factory",
+   "v": "no"
+  },
   "https://factory.jcrew.com/p/mens/categories/clothing/tees/graphic-tees/rainbow-trout-graphic-tee/BJ409": {
    "d": "2026-11-18",
    "t": "Rainbow Trout Graphic Tee For Men | Factory",
@@ -4092,6 +4127,11 @@
    "t": "Introspective Projections Chakra Flower T Shirt \u2013 Grassroots ...",
    "v": "no"
   },
+  "https://guyharvey.com/products/mens-rainbow-trout-fishing-pocket-tee": {
+   "d": "2026-12-24",
+   "t": "Guy Harvey Og Pocket T-Shirt Rainbow Trout Artwork, 2XL 100% Cotton",
+   "v": "no"
+  },
   "https://halunahappynames.com/products/ballooning-personalised-t-shirt-2-14": {
    "d": "2026-12-01",
    "t": "Ballooning' personalised t-shirt ages 2\u201314 - Haluna Happy Names",
@@ -4190,6 +4230,16 @@
   "https://instagram.com/p/B9gVPa6BhNE": {
    "d": "2026-12-13",
    "t": "Returning this year with Pilot @katie.griggs.79 is Sushi. Dont's miss this  balloon's special ability to kiss another ba",
+   "v": "no"
+  },
+  "https://instagram.com/p/C7_-0hVOatO": {
+   "d": "2026-12-24",
+   "t": "1992 Twist and Trout! Ray Troll T - XL vintagetrouts.com",
+   "v": "no"
+  },
+  "https://instagram.com/p/C84lbiZOx3C": {
+   "d": "2026-12-24",
+   "t": "Still some awesome gear on the site! Check out Onlytrouts.com",
    "v": "no"
   },
   "https://instagram.com/p/CL7i1ZYF6mZ": {
@@ -4712,6 +4762,11 @@
    "t": "Through Endless Skies Tee \u2013 Magnolia Pearl Clothing",
    "v": "no"
   },
+  "https://magnoliapearl.com/en-fr/products/rainbow-pegasus-viggo-t-dreamlike": {
+   "d": "2026-12-24",
+   "t": "Rainbow Pegasus Viggo Tee \u2013 Magnolia Pearl Clothing",
+   "v": "no"
+  },
   "https://magnoliapearl.com/en-no/products/guadalupe-hermosa-sweatshirt-tepeyac": {
    "d": "2026-12-06",
    "t": "Guadalupe Hermosa Sweatshirt \u2013 Magnolia Pearl Clothing",
@@ -5222,6 +5277,11 @@
    "t": "Sgt Leisure Short Sleeve T-Shirts for Men on Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/The_North_Face-Men-Shirts": {
+   "d": "2026-12-24",
+   "t": "The North Face Shirts for Men on Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Truly_Madly_Deeply-Women-Tops-Tees___Short_Sleeve--color-Red": {
    "d": "2026-12-20",
    "t": "Truly Madly Deeply Red Short Sleeve T-Shirts for Women on Sale up to 90%  Off: Poshmark",
@@ -5517,6 +5577,11 @@
    "t": "Altar'd State | Sweaters | Altard State Fuzzy Cropped Crewneck Sweater In  Beige | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/American-Apparel-Black-TShirt-with-Green-Yellow-Mahi-Graphic-Paia-Fish-Market-6b0f49ff83b26cce3b4623ca": {
+   "d": "2026-12-24",
+   "t": "American Apparel Black T-Shirt with Green & Yellow Mahi Graphic Paia Fish  Market",
+   "v": "no"
+  },
   "https://poshmark.com/listing/American-Apparel-Grey-ShortSleeve-Tee-with-Orange-X3-Print-6a4ae1faa9a44849849dac12": {
    "d": "2026-12-15",
    "t": "American Apparel | Shirts | American Apparel Grey ...",
@@ -5652,6 +5717,11 @@
    "t": "Shirts & Tops | Boys Shirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Brand-and-Item-Ron-Jon-Surf-Shop-TShirt-Grey-Heather-Mens-Large-Vintage-90s-6ab5d0bbde488320a40f98d0": {
+   "d": "2026-12-24",
+   "t": "Ron Jon Surf Shop | Shirts | Brand And Item Ron Jon Surf Shop Tshirt Grey  Heather Mens Large Vintage 9s | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Brandy-Melville-turtleneck-long-sleeve-brown-and-black-top-one-size-6264ca6106d59cab1db64be8": {
    "d": "2026-12-04",
    "t": "Tops | Brandy Melville Turtleneck Long Sleeve Brown And Black Top One Size  | Poshmark",
@@ -5712,6 +5782,11 @@
    "t": "Cat & Jack | Shirts & Tops | Cat Jack Cream Shortsleeve Tee With Rainbow  Heart Trio | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Cat-Jack-Peach-Kids-Short-Sleeve-Shark-Graphic-Tee-NWT-4T-6b0d8451b75e9f580a9a7461": {
+   "d": "2026-12-24",
+   "t": "Cat & Jack | Shirts & Tops | Cat Jack Peach Kids Short Sleeve Shark Graphic  Tee Nwt 4t | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Champion-Mens-Tank-Top-Large-L-White-Reel-Culture-Fishing-Rainbow-Trout-Shirt-6b12bb0572e624ec4d669506": {
    "d": "2026-12-18",
    "t": "Champion Mens Tank Top Large L White Reel Culture Fishing Rainbow Trout  Shirt",
@@ -5742,6 +5817,21 @@
    "t": "chubbies | Shirts | Chubbies Mens Xl Polo Shirt Rainbow Trout Fish Neon  Geometric Performance Golf | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Coleman-Mens-XL-Red-Navy-Teal-Plaid-Acrylic-Button-Up-Shirt-RN-58726-6b2451d7ebb1a566ae8283af": {
+   "d": "2026-12-24",
+   "t": "Coleman | Shirts | Coleman Mens Xl Red Navy Teal Plaid Acrylic Button Up  Shirt Rn 58726 | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Columbia-Gray-Performance-Crew-Tee-Medium-6b2187f688963fc9d98d4eea": {
+   "d": "2026-12-24",
+   "t": "Columbia | Shirts | Columbia Gray Performance Crew Tee Medium | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Columbia-Logo-TShirt-Mens-XL-Heather-Blue-6b0ba4c4a5cc546eb6f69ecb": {
+   "d": "2026-12-24",
+   "t": "Columbia | Shirts | Columbia Logo Tshirt Mens Xl Heather Blue | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Columbia-Mens-Aqua-Short-Sleeve-Tee-6af34fc428951f535581e268": {
    "d": "2026-12-18",
    "t": "Columbia | Shirts | Columbia Mens Aqua Short Sleeve Tee | Poshmark",
@@ -5760,6 +5850,16 @@
   "https://poshmark.com/listing/Columbia-Mens-Short-Sleeve-Americana-Fish-Logo-Tee-Charcoal-Gray-XLT-6a5022f83509d15744bc88ff": {
    "d": "2026-11-18",
    "t": "Columbia | Shirts | Columbia Mens Short Sleeve Americana Fish Logo Tee  Charcoal Gray Xlt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Columbia-Mens-Short-Sleeve-Tee-Light-Blue-6b14199451d13a4efe340730": {
+   "d": "2026-12-24",
+   "t": "Columbia | Shirts | Columbia Mens Short Sleeve Tee Light Blue | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Columbia-Mens-ShortSleeve-Crew-Tee-in-Light-Beige-6b2185cc24cc87080646b5ba": {
+   "d": "2026-12-24",
+   "t": "Columbia | Shirts | Columbia Mens Shortsleeve Crew Tee In Light Beige |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Columbia-Mt-Hood-Graphic-Back-Logo-Short-Sleeve-TShirt-6a61b2ee39a1f6b51794c478": {
@@ -5782,6 +5882,16 @@
    "t": "Columbia | Shirts | Columbia Pfg Elements Of Fishing Largemouth Bass Tee Xl  | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Columbia-PFG-Mens-XL-White-Short-Sleeve-Fish-Camo-Graphic-TShirt-Fishing-Cotton-6ae02c749ea6e24bbca67df3": {
+   "d": "2026-12-24",
+   "t": "Columbia | Shirts | Columbia Pfg Mens Xl White Short Sleeve Fish Camo  Graphic Tshirt Fishing Cotton | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Columbia-PFG-Short-Sleeve-Performance-Fishing-Tee-6b0cd2d86c358304831896a0": {
+   "d": "2026-12-24",
+   "t": "Columbia | Shirts | Columbia Pfg Short Sleeve Performance Fishing Tee |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Columbia-PFG-XL-Orange-Blue-Fish-Print-Mesh-Button-Up-Short-Sleeve-Shirt-646156deffb5d0d890c55452": {
    "d": "2026-12-06",
    "t": "Columbia | Shirts | Columbia Pfg Xl Orange Blue Fish Print Mesh Button Up  Short Sleeve Shirt | Poshmark",
@@ -5790,6 +5900,11 @@
   "https://poshmark.com/listing/Columbia-Sportswear-Company-Graphic-TShirt-Size-XL-Black-Mountain-Rainbow-6afa86b5f086edf180924d9e": {
    "d": "2026-12-18",
    "t": "Columbia | Shirts | Columbia Sportswear Company Graphic Tshirt Size Xl  Black Mountain Rainbow | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Columbia-Sportswear-Mens-2X-Reg-Tan-Plaid-Long-Sleeve-Button-Up-Hike-Fish-Shirt-62ddc3e4aa49f012c8afd68c": {
+   "d": "2026-12-24",
+   "t": "Columbia | Shirts | Columbia Sportswear Mens 2x Reg Tan Plaid Long Sleeve  Button Up Hike Fish Shirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Columbia-Sportswear-UT-Bright-Orange-Performance-Top-XL-6a341695ff353af8eba7de16": {
@@ -5837,6 +5952,11 @@
    "t": "Crewcuts | Shirts & Tops | Crewcuts Boys Short Sleeve Cotton Crewneck Lime  Green Graphic Tee Sz L Nwot | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Crewcuts-Gray-Tee-with-Blue-and-Cream-Fish-Prints-6b0ce0ecb9dd70dad85a616c": {
+   "d": "2026-12-24",
+   "t": "Crewcuts | Shirts & Tops | Crewcuts Gray Tee With Blue And Cream Fish Prints  | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Crewcuts-J-Crew-Kids-Vintage-wash-Cotton-Pride-Love-Graphic-Tshirt-M-89-NIP-6ad6e9aa72e624814e9259d0": {
    "d": "2026-11-12",
    "t": "Crewcuts | Shirts & Tops | Crewcuts J Crew Kids Vintage Wash Cotton Pride  Love Graphic Tshirt M 89 Nip | Poshmark",
@@ -5855,6 +5975,11 @@
   "https://poshmark.com/listing/Cute-Coucou-Suzette-Top-67625e12142ad449aa5f0104": {
    "d": "2026-12-04",
    "t": "coucou suzette | Tops | Cute Coucou Suzette Top | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/DC-Comics-Batman-Robin-Graphic-TShirt-Mens-Large-Black-Retro-Comic-Book-Art-L-6b1c5e5bead45f1cc760ddd1": {
+   "d": "2026-12-24",
+   "t": "DC Comics | Shirts | Dc Comics Batman Robin Graphic Tshirt Mens Large Black  Retro Comic Book Art L | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Damn-I-Make-30-look-Good-Birthday-humor-shirt-5c6569ee5c445265207507b7": {
@@ -6012,6 +6137,11 @@
    "t": "Fripp | Shirts | Fripp Performance Fishing Shirt Mens S Trout Graphic  Longsleeve Tee | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Fruit-of-the-Loom-Mens-Gray-Joy-To-The-Fishes-In-Deep-Blue-Sea-Tee-Shirts-XL-New-6aee3c02d47f7ef09bce0ef0": {
+   "d": "2026-12-24",
+   "t": "Fruit of the Loom | Shirts | Fruit Of The Loom Mens Gray Joy To The Fishes  In Deep Blue Sea Tee Shirts Xl New | Poshmar",
+   "v": "no"
+  },
   "https://poshmark.com/listing/GAP-Navy-Tee-with-Rainbow-Ombr-Paw-Patrol-Graphic-size-5-6af35b4231f0f6b690f6ffe5": {
    "d": "2026-12-18",
    "t": "GAP | Shirts & Tops | Gap Navy Tee With Rainbow Ombr Paw Patrol Graphic  Size 5 | Poshmark",
@@ -6082,6 +6212,11 @@
    "t": "Green oversized Kesha Urban Outfitters shirt",
    "v": "no"
   },
+  "https://poshmark.com/listing/Greg-Norman-Play-Dry-Mens-2XL-Black-Polo-Shirt-Fish-Rainbow-Shark-Print-6ae154ee7049a153958e23ea": {
+   "d": "2026-12-24",
+   "t": "Greg Norman Collection | Shirts | Greg Norman Play Dry Mens 2xl Black Polo Shirt  Fish Rainbow Shark Print | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Guy-Harvey-Marlin-Graphic-Print-Pocket-TShirt-Blue-Men-Size-Medium-6a7daeb64adcb385577cdfaf": {
    "d": "2026-11-24",
    "t": "Guy Harvey | Shirts | Guy Harvey Marlin Graphic Print Pocket Tshirt Blue  Men Size Medium | Poshmark",
@@ -6117,6 +6252,11 @@
    "t": "H&M | Shirts | Hm Tshirt Mens Large Light Blue Short Sleeve Crew Neck  Cotton Basic Tee | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/HM-White-Graphic-Gennaros-Pizza-Napoletana-Tee-6b16d615946da25b4ee0e058": {
+   "d": "2026-12-24",
+   "t": "H&M | Shirts | Hm White Graphic Gennaros Pizza Napoletana Tee | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/HM-Wool-blend-Womens-Turtleneck-XS-6a836e0a231393e2bed060da": {
    "d": "2026-11-10",
    "t": "H&M | Sweaters | Hm Wool Blend Womens Turtleneck Xs | Poshmark",
@@ -6142,9 +6282,19 @@
    "t": "Warner Brothers Harry Potter | Shirts & Tops | Harry Potter Rainbow Foil  Hogwarts Crest Black Shortsleeve Tshirt Yth Xl",
    "v": "no"
   },
+  "https://poshmark.com/listing/Hurley-Mens-Small-TShirt-Heather-Gray-Box-Logo-Graphic-Tee-Surf-Skate-Crew-Neck-6b1ce8497b0e80951c5a4d16": {
+   "d": "2026-12-24",
+   "t": "Hurley | Shirts | Hurley Mens Small Tshirt Heather Gray Box Logo Graphic  Tee Surf Skate Crew Neck | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Hurley-Shirt-6b0f7339dc9435861d24194d": {
    "d": "2026-12-18",
    "t": "Hurley | Shirts | Hurley Shirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Hurley-gray-cotton-polyester-tshirt-with-shield-logo-featuring-HURLEY-XL-6b1716f2f09fc84c444d1a85": {
+   "d": "2026-12-24",
+   "t": "Hurley | Shirts | Hurley Gray Cotton Polyester Tshirt With Shield Logo  Featuring Hurley Xl | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/I-Dont-Need-Therapy-I-Just-Need-To-Go-Fishing-Graphic-TShirt-Black-Fish-Shirt-6afb46957058266d6283fd52": {
@@ -6192,6 +6342,11 @@
    "t": "Port and Company | Shirts | Key West Pub Crawl Skelton Pirate T Shirt Large  Port Company | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Kid-U-Not-Magic-Springs-Graphic-Tee-Black-Cotton-TShirt-Youth-Medium-6abbedd71179ac2034dea393": {
+   "d": "2026-12-24",
+   "t": "Kid U Not | Shirts & Tops | Kid U Not Magic Springs Graphic Tee Black  Cotton Tshirt Youth Medium | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Kids-Pink-White-O-Fish-Ally-3-Custom-Birthday-shirt-6a4bc9ce21b8010955e5a760": {
    "d": "2026-11-16",
    "t": "Shirts & Tops | Kids Pink White O Fish Ally 3 Custom Birthday Shirt |  Poshmark",
@@ -6237,6 +6392,11 @@
    "t": "Life Is Good | Shirts | Life Is Good Blue Graphic Crusher Tee With  Americana Accents | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Life-Is-Good-Tshirt-Adult-Large-Blue-Beach-Life-Graphic-Cruiser-Tee-Jeep-Guitar-6ae294ce4941b539365ddbe6": {
+   "d": "2026-12-24",
+   "t": "Life Is Good | Shirts | Life Is Good Tshirt Adult Large Blue Beach Life  Graphic Cruiser Tee Jeep Guitar | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Life-is-Good-Fly-Fishing-Shirt-6adbe146d47f7e842a5ebed3": {
    "d": "2026-12-06",
    "t": "Life Is Good | Shirts | Life Is Good Fly Fishing Shirt | Poshmark",
@@ -6247,9 +6407,19 @@
    "t": "Life Is Good | Shirts | Life Is Good Mens Retro Wave Graphic Crusher Tshirt  Orange Xl Surf Beachy | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Life-is-Good-Mens-Seas-The-Day-Sailboat-Rainbow-Graphic-TShirt-Blue-Medium-6a0c9fff75334e165b707663": {
+   "d": "2026-12-24",
+   "t": "Life Is Good | Shirts | Life Is Good Mens Seas The Day Sailboat Rainbow  Graphic Tshirt Blue Medium | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Life-is-Good-Mens-Vintage-Crusher-Tee-Good-Catch-Fish-Graphic-TShirt-Green-M-6aeb6b96cf80053ef22f4a8b": {
    "d": "2026-12-06",
    "t": "Life Is Good | Shirts | Life Is Good Mens Vintage Crusher Tee Good Catch  Fish Graphic Tshirt Green M | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Life-is-Good-Patriotic-Bald-Eagle-Hippie-Gray-TShirt-Size-large-Relaxed-Fit-68ec08afd7555dc007d93a4e": {
+   "d": "2026-12-24",
+   "t": "Life Is Good | Shirts | Life Is Good Patriotic Bald Eagle Hippie Gray Tshirt  Size Large Relaxed Fit | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Life-is-good-Santa-eagle-6aea6c8f1921259b380a715b": {
@@ -6647,6 +6817,11 @@
    "t": "Orisue | Sweaters | Orisue Elevate Yourself Crew Neck | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Orvis-Mens-Large-Cotton-Polo-Trout-Fish-Print-Rainbow-Brown-Trout-Battenkill-69ece56fcb25e99002db3350": {
+   "d": "2026-12-24",
+   "t": "Orvis | Shirts | Orvis Mens Large Cotton Polo Trout Fish Print Rainbow  Brown Trout Battenkill | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Orvis-Mens-Large-Polo-Shirt-Teal-Green-Cotton-Fish-Snook-Embroidered-3B94-6b0508b0394505c04cd70321": {
    "d": "2026-11-30",
    "t": "Orvis | Shirts | Orvis Mens Large Polo Shirt Teal Green Cotton Fish Snook  Embroidered 3b94 | Poshmark",
@@ -6772,6 +6947,11 @@
    "t": "Port and Company | Shirts | Port Company Yamaha Florida Insider Fishing  Report Chevy | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Port-Company-Youth-Girls-Large-Elephant-Graphic-TShirt-6713af6dfedc5c339a80ff12": {
+   "d": "2026-12-24",
+   "t": "Port and Company | Shirts & Tops | Port Company Youth Girls Large Elephant  Graphic Tshirt | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Prince-Purple-Rain-Black-Tshirt-Medium-660ee4c1038291e65246c8c9": {
    "d": "2026-11-08",
    "t": "Shirts | Prince Purple Rain Black Tshirt Medium | Poshmark",
@@ -6817,9 +6997,19 @@
    "t": "Reel Legends | Shirts | Reel Legends Performance Clothing Fishing Shirt |  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Reel-Legends-Performance-Outfitters-Mens-Quick-Dry-Pool-Grid-Medium-TShirt-NWT-66a6bb75dc327d5162dddc39": {
+   "d": "2026-12-24",
+   "t": "Reel Legends | Shirts | Reel Legends Performance Outfitters Mens Quick Dry  Pool Grid Medium Tshirt Nwt | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Reel-Legends-ReelTech-Mens-Long-Slv-Shirt-2X-Blue-Rainbow-Scales-UV-Fishing-NEW-69fb7e7edff1f125870e4558": {
    "d": "2026-11-12",
    "t": "Reel Legends | Shirts | Reel Legends Reeltech Mens Long Slv Shirt 2x Blue  Rainbow Scales Uv Fishing New | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Rhoback-Navy-Rainbow-Trout-Fish-Print-Performance-Golf-Polo-XL-6b032a60946da2da4efcb8a5": {
+   "d": "2026-12-24",
+   "t": "Rhoback | Shirts | Rhoback Navy Rainbow Trout Fish Print Performance Golf  Polo Xl | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Rhoback-White-Polo-with-Navy-Pinstripes-6b0399318974d002f6c8509a": {
@@ -6840,6 +7030,11 @@
   "https://poshmark.com/listing/Rolla-Bon-Drinks-On-Me-Shirt-NWT-64c5750af8c5da8b7e5572f2": {
    "d": "2026-11-21",
    "t": "ROLLA'S | Shirts | Rolla Bon Drinks On Me Shirt Nwt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Ron-Jon-Surf-Shop-Octopus-Graphic-Blue-Cotton-TShirt-Mens-Large-Cocoa-Beach-FL-6ae7ad9130bbecac760f0a05": {
+   "d": "2026-12-24",
+   "t": "Ron Jon Surf Shop | Shirts | Ron Jon Surf Shop Octopus Graphic Blue Cotton Tshirt  Mens Large Cocoa Beach Fl | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/SIMMS-Harbor-Lightweight-Pocket-TShirt-Mens-Large-Tan-Fish-Print-Outdoor-Tee-6b138fa9aa5c23724c927912": {
@@ -6887,6 +7082,16 @@
    "t": "Simms Flag Species T-Shirt Royal Heather / Large",
    "v": "no"
   },
+  "https://poshmark.com/listing/Simms-Logo-TShirt-Mens-2XL-Black-Short-Sleeve-Crew-Neck-Cotton-Tee-SIMMS-Logo-6b1d68dc6209522ff3a54040": {
+   "d": "2026-12-24",
+   "t": "Simms | Shirts | Simms Logo Tshirt Mens 2xl Black Short Sleeve Crew Neck  Cotton Tee Simms Logo | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Simms-Shroud-Fill-Logo-TShirt-Mens-XL-Blue-Camo-Graphic-Fishing-Tee-NWT-5497-6aff2b63eeedbe0af1d9e1ae": {
+   "d": "2026-12-24",
+   "t": "Simms | Shirts | Simms Shroud Fill Logo Tshirt Mens Xl Blue Camo Graphic  Fishing Tee Nwt 5497 | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Simms-T-Shirt-Mens-L-Orange-Fishing-Logo-Graphic-Heather-Short-Sleeve-6b1471fb9fd4b9a3ce05fa26": {
    "d": "2026-12-18",
    "t": "Simms | Shirts | Simms T Shirt Mens L Orange Fishing Logo Graphic Heather  Short Sleeve | Poshmark",
@@ -6905,6 +7110,11 @@
   "https://poshmark.com/listing/Spencers-Busy-Doing-Cowboy-Raccoon-Graphic-TShirt-Unisex-Small-Western-6ad8c302765ce580a9fa5ddf": {
    "d": "2026-12-18",
    "t": "Spencer's | Shirts | Spencers Busy Doing Cowboy Raccoon Graphic Tshirt  Unisex Small Western | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Spirit-Jersey-SeaWorld-Striped-Long-Sleeve-Shirt-Rainbow-Fish-White-Navy-Medium-6a87a557f314c221dc4d786c": {
+   "d": "2026-12-24",
+   "t": "SPIRIT JERSEY | Shirts | Spirit Jersey Seaworld Striped Long Sleeve Shirt  Rainbow Fish White Navy Medium | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Stella-McCartney-Kids-TShirt-4-Years-Old-6b1310a1106eeb18fb91e56e": {
@@ -6942,6 +7152,11 @@
    "t": "Sublime | Shirts | Sublime White Mermaid Graphic Print Tshirt Mens Size  Xlarge New Spencers | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Sz-33T-Tea-Collection-Kids-7-Graphic-Tee-Lot-GUC-6b1f14e541ae66b614aeca3d": {
+   "d": "2026-12-24",
+   "t": "Tea Collection | Shirts & Tops | Sz 33t Tea Collection Kids 7 Graphic Tee  Lot Guc | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/TULTEX-Cowgirls-With-Attitude-CWA-Graphic-T-Shirt-Large-Gray-Rodeo-Cowboy-6afed798292f7d20e72294c2": {
    "d": "2026-11-24",
    "t": "Tultex | Shirts | Tultex Cowgirls With Attitude Cwa Graphic T Shirt Large  Gray Rodeo Cowboy | Poshmark",
@@ -6962,6 +7177,11 @@
    "t": "Tea Collection | Shirts & Tops | Tea Collection Gray And Light Blue Tee  With Rainbow Shoulder Stripes | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Tea-Collection-Teal-Underwater-Fish-Graphic-ShortSleeve-TShirt-Youth-Size-8-6b0df5a7571a7ed163b5ec65": {
+   "d": "2026-12-24",
+   "t": "Tea Collection | Shirts & Tops | Tea Collection Teal Underwater Fish  Graphic Shortsleeve Tshirt Youth Size 8 | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Tea-Collection-White-and-Bright-Blue-Sailboat-Tee-6af53de751d13ab537eabb5e": {
    "d": "2026-12-06",
    "t": "Tea Collection | Shirts & Tops | Tea Collection White And Bright Blue  Sailboat Tee | Poshmark",
@@ -6970,6 +7190,11 @@
   "https://poshmark.com/listing/Team-Pride-Rainbow-Stripe-Mens-Tank-Top-Gay-Pride-NWT-Size-XS-67b038a3d90959c3e266902e": {
    "d": "2026-11-18",
    "t": "MAD Engine | Shirts | Team Pride Rainbow Stripe Mens Tank Top Gay Pride Nwt  Size Xs | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/The-Hundreds-Graphic-TShirt-6b0d31a33cc11757dc248269": {
+   "d": "2026-12-24",
+   "t": "The Hundreds | Shirts | The Hundreds Graphic Tshirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Trader-Joes-Crew-Member-Shirt-620b3849f9c3825b67c44060": {
@@ -7537,6 +7762,16 @@
    "t": "VYAYAMA | Tops | Vyayama Seamless Cashmere Modal Tshirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Vans-Pride-Rainbow-Logo-Graphic-TShirt-Medium-6b1c5aa01b53fe32ba040570": {
+   "d": "2026-12-24",
+   "t": "Vans | Shirts | Vans Pride Rainbow Logo Graphic Tshirt Medium | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vineyard-Vines-Mens-L-Forest-Green-Striped-Long-Sleeve-Polo-Shirt-Whale-Lo-6ae4a345f00c555b297a8916": {
+   "d": "2026-12-24",
+   "t": "Vineyard Vines | Shirts | Vineyard Vines Mens L Forest Green Striped Long  Sleeve Polo Shirt Whale Lo | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Vineyard-Vines-Pocket-T-Shirt-Mens-XXL-White-Short-Sleeve-Whale-Fish-Logo-Tee-6adabb9a721f58442fbd0920": {
    "d": "2026-12-18",
    "t": "Vineyard Vines Men's White Rippled Fish Whale Fill Short-Sleeve Pocket T-shirt, 2XL, Cotton",
@@ -7567,9 +7802,29 @@
    "t": "Ruff Hewn | Tops | Vintage 8s 90s Ruff Hewn Tan White Goldfish Koi Art  Pattern Button Up Shirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Vintage-80s-Niagara-Falls-Canada-Waterfall-Nature-Tee-Medium-6b1244362e5e2c9c07e167a6": {
+   "d": "2026-12-24",
+   "t": "Vintage | Shirts | Vintage 8s Niagara Falls Canada Waterfall Nature Tee  Medium | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vintage-80s-San-Francisco-Golden-State-Bridge-Night-Tshirt-Size-L-Blue-6b1322988925d3b109f9f053": {
+   "d": "2026-12-24",
+   "t": "Vintage | Shirts | Vintage 8s San Francisco Golden State Bridge Night Tshirt  Size L Blue | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Vintage-90s-1992-Liquid-Blue-Sun-Moon-All-Over-Print-AOP-TShirt-Chris-Pinkerton-6b1c1e2d1179ac16a3b4770a": {
    "d": "2026-12-17",
    "t": "Liquid Blue | Shirts | Vintage 9s 992 Liquid Blue Sun Moon ...",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vintage-90s-Cheerleader-Tshirt-Men-Large-Rainbow-Letters-BEST-Fruit-of-the-Loom-6b04a46e2800ac96bd5df376": {
+   "d": "2026-12-24",
+   "t": "Fruit of the Loom | Shirts | Vintage 9s Cheerleader Tshirt Men Large Rainbow  Letters Best Fruit Of The Loom | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vintage-90s-Liz-Claiborne-100-Cotton-Tropical-Fish-Hawaiian-Button-Up-Shirt-L-6ae8c1c3e912b3fe296950ba": {
+   "d": "2026-12-24",
+   "t": "Vintage | Tops | Vintage 9s Liz Claiborne 00 Cotton Tropical Fish Hawaiian  Button Up Shirt L | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Vintage-90s-Mens-Medium-Spell-Out-St-John-Virgin-Islands-Rainbow-Fish-TShirt-66b275562fd49ad72335af1c": {
@@ -7632,6 +7887,11 @@
    "t": "Phish | Shirts | Vintage Phish Tshirt Mens L Gray Rainbow Fish Graphic  Concert Band Grunge Tee | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Vintage-Pink-Floyd-Dark-Side-of-the-Moon-T-Shirt-Y2K-Anvil-Blue-Bar-XXL-6b18ef537d9057dd370c66a7": {
+   "d": "2026-12-24",
+   "t": "Anvil | Shirts | Vintage Pink Floyd Dark Side Of The Moon T Shirt Y2k Anvil  Blue Bar Xxl | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Vintage-Pirate-T-Shirt-Navy-St-Thomas-Skull-T-Shirt-6a7cdbe9441b19ead39c4c1f": {
    "d": "2026-12-06",
    "t": "Hanes | Shirts | Vintage Pirate T Shirt Navy St Thomas Skull T Shirt |  Poshmark",
@@ -7642,6 +7902,11 @@
    "t": "Vintage | Shirts | Vintage Rainbow Fish Glitter Tshirt Tubular Tee Roller  Printed Unbranded | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Vintage-Randy-McGovern-Fish-Shirt-Mens-L-Idaho-Rainbow-Trout-Fruit-of-the-Loom-6abed01764399b24a4eefeea": {
+   "d": "2026-12-24",
+   "t": "Fruit of the Loom | Shirts | Vintage Randy Mcgovern Fish Shirt Mens L Idaho  Rainbow Trout Fruit Of The Loom | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Vintage-Screen-Stars-Royal-Blue-Born-in-the-USA-Graphic-Tee-6ae7ae7d260ae24b06c34db2": {
    "d": "2026-11-30",
    "t": "Screen Stars | Shirts | Vintage Screen Stars Royal Blue Born In The Usa  Graphic Tee | Poshmark",
@@ -7650,6 +7915,11 @@
   "https://poshmark.com/listing/Vintage-Short-Sleeve-OceanThemed-TyeDyed-Graphic-TShirt-XL-6b117a64d0e9335883833343": {
    "d": "2026-12-18",
    "t": "Vintage | Shirts | Vintage Short Sleeve Oceanthemed Tyedyed Graphic Tshirt  Xl | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vintage-Signal-Sport-Maui-Tropical-Palm-Tree-Graphic-Grey-TShirt-6a5ea5578e40fd4484df8e63": {
+   "d": "2026-12-24",
+   "t": "Signal Sport | Shirts | Vintage Signal Sport Maui Tropical Palm Tree  Graphic Grey Tshirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Vintage-Star-Wars-Christmas-sweater-sz-XL-63106caf7dfcc28b7a2cc8d6": {
@@ -7670,6 +7940,16 @@
   "https://poshmark.com/listing/Vintage-T-Shirt-L-Blue-Maine-York-Beach-Lighthouse-Souvenir-Single-Stitch-80s-6ae8e93906c773296eeb77f2": {
    "d": "2026-11-18",
    "t": "Vintage | Shirts | Vintage T Shirt L Blue Maine York Beach Lighthouse  Souvenir Single Stitch 8s | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vintage-Winnie-The-Pooh-Shirt-Mens-XL-Green-Tigger-Tiger-Box-Logo-Warhol-Disney-6b078062839f7aff7955078c": {
+   "d": "2026-12-24",
+   "t": "Disney | Shirts | Vintage Winnie The Pooh Shirt Mens Xl Green Tigger Tiger  Box Logo Warhol Disney | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Vintage-Y2K-Sublime-Dark-Gray-Graphic-TShirt-with-Sun-Design-Size-Small-6a054a75fedc5c2158959983": {
+   "d": "2026-12-24",
+   "t": "Sublime | Shirts | Vintage Y2k Sublime Dark Gray Graphic Tshirt With Sun  Design Size Small | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Vintage-Yazbek-Rainbow-Mushroom-Graphic-TShirt-6a18ad763fd8e771ca7adcbd": {
@@ -7737,9 +8017,19 @@
    "t": "Tops | Womens White Short Sleeve Drop Shoulder Imported Casual Tops T Shirts  | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Woolrich-Green-Label-Mens-Long-Sleeve-Pocket-TShirt-Navy-Heather-L-6b14e85cf93b2a5befebaa2a": {
+   "d": "2026-12-24",
+   "t": "Woolrich | Shirts | Woolrich Green Label Mens Long Sleeve Pocket Tshirt  Navy Heather L | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Woolrich-Mens-White-Tshirt-6b0a235a1a24d07bd609e60f": {
    "d": "2026-12-06",
    "t": "Woolrich | Shirts | Woolrich Mens White Tshirt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Wrangler-Mens-Rope-Logo-Graphic-TShirt-Western-Cowboy-XL-Orange-Heather-Tee-6b03720f1b7e50f9cd0b5f6c": {
+   "d": "2026-12-24",
+   "t": "Wrangler | Shirts | Wrangler Mens Rope Logo Graphic Tshirt Western Cowboy  Xl Orange Heather Tee | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Wrap-Top-Long-Sleeve-from-urban-outfitters-6b0242ae28951fd0305935ae": {
@@ -8670,6 +8960,11 @@
   "https://trcp.org/2024/11/20/in-the-arena-capt-chris-dollar": {
    "d": "2026-11-12",
    "t": "In the Arena: Capt. Chris Dollar | Theodore Roosevelt Conservation  Partnership",
+   "v": "no"
+  },
+  "https://trcp.org/2024/12/06/in-the-arena-alston-watt": {
+   "d": "2026-12-24",
+   "t": "In the Arena: Alston Watt | Theodore Roosevelt Conservation Partnership",
    "v": "no"
   },
   "https://trestlesclothingcompany.com": {
