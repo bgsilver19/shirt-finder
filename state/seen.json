@@ -1,9 +1,9 @@
 {
- "google_query_index": 6,
- "last_google_date": "2026-12-25",
- "last_lens_date": "2026-12-25",
- "last_poshmark_date": "2026-12-25",
- "last_run_date": "2026-12-25",
+ "google_query_index": 1,
+ "last_google_date": "2026-12-26",
+ "last_lens_date": "2026-12-26",
+ "last_poshmark_date": "2026-12-26",
+ "last_run_date": "2026-12-26",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 48,
+ "poshmark_query_index": 49,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -887,9 +887,19 @@
    "t": "Urban Outfitters Cosmic Flowers Tee S/M Cream Oversized Celestial Floral Graphic",
    "v": "no"
   },
+  "ebay:407426449739": {
+   "d": "2026-12-26",
+   "t": "Rails Brigitte Amber Stripe Wrap Dress Women's Size XS Linen Boho Resort  Beach | eBay",
+   "v": "no"
+  },
   "ebay:407435523447": {
    "d": "2026-12-15",
    "t": "Urban Outfitters Womens Graphic Baby Tee Pink Pure Love Eternal Tiger Small",
+   "v": "no"
+  },
+  "ebay:407456771593": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters Cosmic Flowers Tee S/M Cream Oversized Celestial Floral Graphic",
    "v": "no"
   },
   "ebay:800024398893": {
@@ -1000,6 +1010,11 @@
   "ebay:860251123327": {
    "d": "2026-12-21",
    "t": "Urban Outfitters Koi Fish Tee Mens XL Gray Excellent Oversized Graphic Shirt",
+   "v": "no"
+  },
+  "ebay:860265384260": {
+   "d": "2026-12-26",
+   "t": "Outkast 90s Y2k Superhero All Over Tie-dye Hip Hop Tie Dye Graphic T-Shirt",
    "v": "no"
   },
   "ebay:880163388620": {
@@ -1145,6 +1160,11 @@
   "https://adriancashmere.com/products/genesis-top": {
    "d": "2026-11-08",
    "t": "Genesis Top \u2013 Adrian Cashmere",
+   "v": "no"
+  },
+  "https://adriancashmere.com/products/yellow-stadio-tee-1": {
+   "d": "2026-12-26",
+   "t": "Yellow Stadio Tee \u2013 Adrian Cashmere",
    "v": "no"
   },
   "https://afterlifeboutique.com/products/vintage-1970s-kelley-mouse-studio-test-print-t-shirt-record-factory-new-horizons-graphic-rare-1970s-psychedelic-art-t-shirt": {
@@ -1752,6 +1772,11 @@
    "t": "Price is negotiate, Don\u2019t be a dick T-shirt , White...",
    "v": "no"
   },
+  "https://depop.com/products/parishesales-vintage-bob-masse-studios-graphic": {
+   "d": "2026-12-26",
+   "t": "Vintage Bob Masse Studios Graphic T-Shirt XL... | Depop",
+   "v": "no"
+  },
   "https://depop.com/products/rorovintagestore-vintage-90s-kimos-maui-rules": {
    "d": "2026-12-22",
    "t": "Vintage 90s Kimo's Maui Rules Tee... | Depop",
@@ -2102,6 +2127,11 @@
    "t": "Orange Goldfish Graphic Tee Artistic Fish Pond T-shirt Nature Inspired Shirt  - Etsy Australia",
    "v": "no"
   },
+  "https://etsy.com/au/market/artsy_t_shirts": {
+   "d": "2026-12-26",
+   "t": "Artsy T Shirts - Etsy Australia",
+   "v": "no"
+  },
   "https://etsy.com/au/market/funky_print_tshirts": {
    "d": "2026-11-08",
    "t": "Funky Print Tshirts - Etsy Australia",
@@ -2357,6 +2387,11 @@
    "t": "Goldfish Earrings - Etsy",
    "v": "no"
   },
+  "https://etsy.com/listing/1399630253/nuc-med-technologist-v-neck-t-shirt": {
+   "d": "2026-12-26",
+   "t": "Nuc Med Technologist V-Neck T-Shirt: Stethoscope Heart Design",
+   "v": "no"
+  },
   "https://etsy.com/listing/1399655548/matisse-exhibition-poster-set-french": {
    "d": "2026-11-11",
    "t": "Matisse Exhibition Poster Set: French Museum Art (digital Download) - Etsy",
@@ -2445,6 +2480,11 @@
   "https://etsy.com/listing/1706121121/henri-matisse-goldfish-print-matisse": {
    "d": "2026-12-05",
    "t": "Henri Matisse Goldfish Print, Mid Century Modern Nature Wall Art 6",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1706367608/paint-splatter-pattern-on-aop-shirt": {
+   "d": "2026-12-26",
+   "t": "Paint Splatter Pattern on AOP Shirt - Artsy Paint Shirt - Funky All Over Print T-Shirt - AOP Tee Shirt - Unisex All Over",
    "v": "no"
   },
   "https://etsy.com/listing/1713239810/disney-pixar-up-shirt-a-world-of": {
@@ -3967,6 +4007,11 @@
    "t": "Phoenix: Guided Sunset Hot Air Balloon Ride (Phoenix) Tickets | Fever",
    "v": "no"
   },
+  "https://ffforth.com/products/grateful-dead-1980-european-tour-shirt-sz-large-vtg-80s-raglan": {
+   "d": "2026-12-26",
+   "t": "Grateful Dead 1980 European Tour Shirt | Sz Large | Vtg 80s ...",
+   "v": "no"
+  },
   "https://fineartamerica.com/featured/rainbow-stripes-on-hot-air-balloon-gail-shotlander.html": {
    "d": "2026-12-15",
    "t": "Rainbow Stripes On Hot Air Balloon Wood Print by Gail Shotlander - Fine Art  America",
@@ -5007,8 +5052,18 @@
    "t": "Casablanca Surf Trip Tie-dye T-shirt In Multi | ModeSens",
    "v": "no"
   },
+  "https://most-iconic-art.com/en-au/products/untitled-by-wassily-kandinsky-t-shirt": {
+   "d": "2026-12-26",
+   "t": "Untitled by Wassily Kandinsky T-Shirt | Abstract Art Tee",
+   "v": "no"
+  },
   "https://most-iconic-art.com/en-ca/products/untitled-by-wassily-kandinsky-t-shirt": {
    "d": "2026-11-18",
+   "t": "Untitled by Wassily Kandinsky T-Shirt | Abstract Art Tee",
+   "v": "no"
+  },
+  "https://most-iconic-art.com/en-gb/products/untitled-by-wassily-kandinsky-t-shirt": {
+   "d": "2026-12-26",
    "t": "Untitled by Wassily Kandinsky T-Shirt | Abstract Art Tee",
    "v": "no"
   },
@@ -5110,6 +5165,11 @@
   "https://nordstrom.com/browse/men/clothing/shirts/tshirts/graphic": {
    "d": "2026-11-13",
    "t": "Men's Casablanca Graphic Tees | Nordstrom",
+   "v": "no"
+  },
+  "https://nordstrom.com/browse/sale": {
+   "d": "2026-12-26",
+   "t": "ICECREAM Sale & Clearance | Nordstrom",
    "v": "no"
   },
   "https://nordstrom.com/browse/sale/under-50": {
@@ -5772,6 +5832,11 @@
    "t": "Tops | Bleached Sublimated Tshirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Blue-Casual-Womens-Fish-Graphic-Long-Sleeve-Crew-Neck-Loose-Knit-Sweater-695a89806cb777d56eb03047": {
+   "d": "2026-12-26",
+   "t": "Sweaters | Blue Casual Womens Fish Graphic Long Sleeve Crew Neck Loose Knit  Sweater | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Blue-Fairy-Button-Up-6a0fc71424b20b02a7666ca3": {
    "d": "2026-11-16",
    "t": "Urban Outfitters | Tops | Blue Fairy Button Up | Poshmark",
@@ -5885,6 +5950,11 @@
   "https://poshmark.com/listing/Christmas-Santa-Hat-Donald-Duck-Graphic-Tee-Short-Sleeve-Classic-Fit-6ade6fd18f9d3e0d7232eff2": {
    "d": "2026-11-17",
    "t": "Tops | Christmas Santa Hat Donald Duck Graphic Tee Short Sleeve Classic Fit  | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Chrome-Hearts-replica-long-sleeve-shirt-5a216cf02de512cd9300d2fc": {
+   "d": "2026-12-26",
+   "t": "Tops | Chrome Hearts Replica Long Sleeve Shirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Chubbies-Mens-Medium-Blue-Trout-Fish-Print-Golf-Peformance-Polo-Shirt-6abba0d44dfc8101b8e326c3": {
@@ -6352,6 +6422,11 @@
    "t": "H&M | Sweaters | Hm Wool Blend Womens Turtleneck Xs | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Habit-Outdoor-Vented-Shirt-Button-Down-Solar-Factor-2XL-GUC-6a12f36a4a072bc37ae28e50": {
+   "d": "2026-12-26",
+   "t": "Columbia | Shirts | Habit Outdoor Vented Shirt Button Down Solar Factor 2xl  Guc | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Halloween-town-Sweatshirt-Sweater-652161078d7a3cbd42f1ced6": {
    "d": "2026-11-11",
    "t": "Sweaters | Halloween Town Sweatshirt Sweater | Poshmark",
@@ -6692,6 +6767,11 @@
    "t": "Moschino | Tops | Moschino | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Moschino-Aqua-baby-blue-mint-silver-chain-top-5bef1f5adf030724282263f1": {
+   "d": "2026-12-26",
+   "t": "Moschino | Tops | Moschino Aqua Baby Blue Mint Silver Chain Top | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Multicolor-strapless-sequins-mini-Velvet-dress-5ce4549e8557af0a12dd428a": {
    "d": "2026-11-15",
    "t": "Dresses | Multicolor Strapless Sequins Mini Velvet Dress | Poshmark",
@@ -6795,6 +6875,11 @@
   "https://poshmark.com/listing/NWT-Standard-Baggu-Set-Archive-Pets-Fluffy-Cat-Poodle-Goldfish-65cb5996f625333f77598717": {
    "d": "2026-11-15",
    "t": "BAGGU | Bags | Nwt Standard Baggu Set Archive Pets Fluffy Cat Poodle  Goldfish | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/NWT-UO-Margo-Satin-Slip-Dress-Size-Small-Rainbow-Fish-69dfcc1d21b80192bae4a2e2": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Dresses | Nwt Uo Margo Satin Slip Dress Size Small Rainbow  Fish | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/NWT-Unisex-Mens-Womens-We-All-Deserve-Love-Graphic-Rainbow-Tee-T-Shirt-Size-S-6afb72a83559d5dd45b91a69": {
@@ -6937,6 +7022,11 @@
    "t": "Urban Outfitters | Tops | Out From Under Uo Boxy Pocket Tee In Blush |  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Out-from-under-Urban-Outfitters-top-6b24d05d7282531183225724": {
+   "d": "2026-12-26",
+   "t": "Out from under Urban Outfitters top",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Oversized-Baggy-White-Button-Down-Shirt-Denim-Contrast-Sleeves-100-Cotton-Sz-M-698973aa05deb35dcb586426": {
    "d": "2026-11-20",
    "t": "POL | Tops | Oversized Baggy White Button Down Shirt Denim Contrast Sleeves  0 Cotton Sz M | Poshmark",
@@ -7075,6 +7165,11 @@
   "https://poshmark.com/listing/ReDone-White-Tee-with-Pink-Sweetheart-Graphic-68d47aa6a0dc2ba79b69472b": {
    "d": "2026-11-08",
    "t": "Re/Done | Tops | Redone White Tee With Pink Sweetheart Graphic | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Red-Floral-ButtonUp-Hawaiian-Shirt-6ad68d64ab650b8f9273cb98": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Tops | Red Floral Buttonup Hawaiian Shirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Reel-Legends-Button-Down-Fishing-Shirt-Mens-XXL-Orange-Vented-Short-Sleeve-680942a249e17ba3ae0e245c": {
@@ -7332,6 +7427,11 @@
    "t": "Urban Outfitters | Dresses | Uo Serena Satin Dolman Wrap Dress Womens Size  Xs | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/UO-Tilly-Cozy-Faux-Fur-Hipster-Hippie-Artsy-Furry-Chic-Hip-Hoodie-Sweatshirt-692f0e37a9a448c6d87a0556": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Sweaters | Uo Tilly Cozy Faux Fur Hipster Hippie Artsy  Furry Chic Hip Hoodie Sweatshirt | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/UO-phoebe-wine-pink-long-sleeve-corset-mini-dress-never-worn-67087a99ce7065612a9f23d9": {
    "d": "2026-12-21",
    "t": "Urban Outfitters | Dresses | Uo Phoebe Wine Pink Long Sleeve Corset Mini  Dress Never Worn | Poshmark",
@@ -7350,6 +7450,11 @@
   "https://poshmark.com/listing/URBAN-OUTFITTERS-Hot-Pink-Ribbed-Sweater-Crop-Top-Size-Small-6ab4621fd78df1ffe26f483c": {
    "d": "2026-11-22",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Hot Pink Ribbed Sweater Crop  Top Size Small | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/URBAN-OUTFITTERS-Linen-Buttonup-Orange-Size-Medium-6619551fdc8a4e5674bb62df": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Linen Buttonup Orange Size  Medium | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/URBAN-OUTFITTERS-x-JUNK-FOOD-669abab1d90d217b0f21dae6": {
@@ -7412,6 +7517,11 @@
    "t": "Urban Outfitters BDG Flannel Shirt * XS * NWT",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-BDG-Oversized-distressed-striped-shirt-65c9845f932a8a4c722897fc": {
+   "d": "2026-12-26",
+   "t": "BDG | Tops | Urban Outfitters Bdg Oversized Distressed Striped Shirt |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-BDG-Ripped-T-Shirt-with-Paisley-Design-6afea16f88963f85293defc2": {
    "d": "2026-12-09",
    "t": "Urban Outfitters BDG Ripped T Shirt with Paisley Design",
@@ -7467,6 +7577,11 @@
    "t": "Urban Outfitters | Tops | Urban Outfitters Blue Cropped Top Small | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Blue-and-Cream-Floral-Crewneck-Sweater-6acbdc1917a3c40f70e6e96a": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Sweaters | Urban Outfitters Blue And Cream Floral  Crewneck Sweater | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Blue-and-Pink-Short-Sleeve-Tee-67df04a21df63603ad74f0a8": {
    "d": "2026-12-02",
    "t": "Urban Outfitters | Tops | Urban Outfitters Blue And Pink Short Sleeve Tee |  Poshmark",
@@ -7475,6 +7590,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Boardwalk-Cold-Shoulder-Midi-Dress-coral-XS-79-Tag-Price-645f1be6f644e5bba8efe609": {
    "d": "2026-12-15",
    "t": "Urban Outfitters | Dresses | Urban Outfitters Boardwalk Cold Shoulder Midi  Dress Coral Xs 79 Tag Price | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Brown-Cream-Burgundy-Cropped-Plaid-ButtonDown-Shirt-6b14548f8974d013078aef5a": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Brown Cream Burgundy Cropped  Plaid Buttondown Shirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Carol-Space-Dye-Pullover-Sweater-Puff-Sleeve-Size-L-64d92ced4bc6555d05c01f5d": {
@@ -7517,9 +7637,19 @@
    "t": "Urban Outfitters | Dresses | Urban Outfitters Eyelet Dress | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Flame-Fringe-Sweater-6aa72f497049a19f757b13c0": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Sweaters | Urban Outfitters Flame Fringe Sweater |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Frog-Graphic-Crop-Tank-Top-Womens-Medium-Y2K-Shroomcore-Hippie-6afbdf08cb00f3b57aff8720": {
    "d": "2026-12-11",
    "t": "Urban Outfitters Frog Graphic Crop Tank Top Women\u2019s Medium Y2K Shroomcore  Hippie",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Gardenia-Souvenir-Printed-Hawaiian-Shirt-New-M-6a071fe8955383b7dea1a347": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Gardenia Souvenir Printed  Hawaiian Shirt New M | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Graphic-Short-Sleeve-Tee-in-Red-6b14b402765ce58514c8f621": {
@@ -7607,6 +7737,11 @@
    "t": "Urban Outfitters | Dresses | Urban Outfitters Light Pink Satin Mini Dress |  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Little-Fish-Patterned-Shower-Curtain-Yellow-Cotton-UO-Home-6a6901c1a0dc2b7cb187d351": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Bath | Urban Outfitters Little Fish Patterned Shower  Curtain Yellow Cotton Uo Home | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Lucky-8Ball-Charcoal-Gray-Graphic-TShirt-Size-M-NWT-6a466a05ff353a27dbedf31c": {
    "d": "2026-11-09",
    "t": "Urban Outfitters | Tops | Urban Outfitters Lucky 8ball Charcoal Gray  Graphic Tshirt Size M Nwt | Poshmark",
@@ -7615,6 +7750,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Lyra-Pullover-Sweater-Size-L-67999a080c0a3fa60c5b252a": {
    "d": "2026-11-10",
    "t": "Urban Outfitters Lyra Pullover Sweater - Size L",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Mens-M-Multicolor-AztecTribal-Southwestern-Shacket-6ae6ba288925d387b5db83f5": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Mens M Multicolor Aztectribal  Southwestern Shacket | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Midi-Dress-Colorblock-Seersucker-Striped-Off-Shoulder-6ada9334f00c55de663ef1f8": {
@@ -7655,6 +7795,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Out-From-Under-Kai-Printed-Extreme-Barrel-Joggers-6a4078fc2326c81b9bd0dfe4": {
    "d": "2026-12-19",
    "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitters Out From Under Kai  Printed Extreme Barrel Joggers | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Pastel-Floral-Cropped-ButtonDown-Shirt-S-6afbd6cacf8005c0d1bfaf40": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Pastel Floral Cropped Buttondown  Shirt S | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Penny-PJ-Mix-Print-Shirt-6adbb3b2a255402eb96b9fba": {
@@ -7737,6 +7882,11 @@
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Silver Fuzzy Crewneck  Sweater | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Slouchy-Ribbed-Crewneck-Sweater-In-Cream-6b0756705551aac222ad1797": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Sweaters | Urban Outfitters Slouchy Ribbed Crewneck  Sweater In Cream | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Small-Striped-Ribbed-Tank-Baby-Tee-Mushroom-6ab887096bb7d653dd7aee03": {
    "d": "2026-11-09",
    "t": "Urban Outfitters Small Striped Ribbed Tank Baby Tee Mushroom",
@@ -7805,6 +7955,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Womens-Shirt-Dress-Floral-Short-Cap-Sleeve-Collar-Size-S-65074a5f1741be4398d85396": {
    "d": "2026-11-27",
    "t": "Urban Outfitters | Dresses | Urban Outfitters Womens Shirt Dress Floral  Short Cap Sleeve Collar Size S | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Womens-Small-Boxy-Sweater-6ababdd48091ef1d90e54367": {
+   "d": "2026-12-26",
+   "t": "Urban Outfitters | Sweaters | Urban Outfitters Womens Small Boxy Sweater |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Wool-Blend-Rainbow-Sweater-Size-XSmall-6a7485a29bca613910bb35dc": {
@@ -8357,6 +8512,11 @@
    "t": "Italian T-Shirts and Italy-Inspired Graphic Tees for Sale ...",
    "v": "no"
   },
+  "https://redbubble.com/shop/pink+panda": {
+   "d": "2026-12-26",
+   "t": "Pink Panda Merch & Gifts for Sale | Redbubble",
+   "v": "no"
+  },
   "https://redbubble.com/shop/the+rainbow+fish+t-shirts": {
    "d": "2026-11-18",
    "t": "The Rainbow Fish T-Shirts for Sale | Redbubble",
@@ -8465,6 +8625,11 @@
   "https://rounder.com/products/sierra-ferrell-pair-of-dice-trying-to-love-you-tee": {
    "d": "2026-11-14",
    "t": "Sierra Ferrell - Pair Of Dice / Trying To Love You - Tee ...",
+   "v": "no"
+  },
+  "https://rubylane.com/item/338449-RL20000/GRATEFUL-DEAD-Vintage-1990-Deadhead-T": {
+   "d": "2026-12-26",
+   "t": "Rare GRATEFUL DEAD Vintage 1990 Deadhead T-Shirt XL Exc ...",
    "v": "no"
   },
   "https://rushout.jp/SHOP/ts26070847.html": {
@@ -9152,9 +9317,19 @@
    "t": "Hot Air Balloonist Evolution Funny Balloon Pilot Gift T Shirt | Tshirtgang",
    "v": "no"
   },
+  "https://tslv.com": {
+   "d": "2026-12-26",
+   "t": "Town Square Las Vegas",
+   "v": "no"
+  },
   "https://tumblr.com/southernchicstyle": {
    "d": "2026-11-08",
    "t": "southernchicstyle on Tumblr",
+   "v": "no"
+  },
+  "https://tumblr.com/southernchicstyle/613418317389217792/the-big-one": {
+   "d": "2026-12-26",
+   "t": "The Big ONE \u2013 @southernchicstyle on Tumblr",
    "v": "no"
   },
   "https://tumblr.com/southernchicstyle/693865706504208384/mermaid-shell-a-bration": {
@@ -9280,6 +9455,11 @@
   "https://urbanoutfitters.com/shop/future-state-candy-fish-graphic-baby-tee": {
    "d": "2026-11-18",
    "t": "Future State Candy Fish Graphic Baby Tee | Urban Outfitters",
+   "v": "no"
+  },
+  "https://urbanoutfitters.com/shop/house-of-sunny-the-goldfish-hockney-knit-midi-dress": {
+   "d": "2026-12-26",
+   "t": "House Of Sunny The Goldfish Hockney Knit Midi Dress | Urban Outfitters",
    "v": "no"
   },
   "https://urbanoutfitters.com/shop/ironman-triathlon-1982-graphic-tee": {
@@ -9710,6 +9890,16 @@
   "https://youcustomizeit.com/p/Watercolor-Hot-Air-Balloons-Men-Crew-T-Shirt/366664": {
    "d": "2026-11-09",
    "t": "Custom Watercolor Hot Air Balloons Men's Crew T-Shirt | YouCustomizeIt",
+   "v": "no"
+  },
+  "https://yumpu.com/en/document/view/39245166/2015-05": {
+   "d": "2026-12-26",
+   "t": "2015-05",
+   "v": "no"
+  },
+  "https://zalando.de/henry-tiger-strickpullover-jet-black-h3a21i00x-q11.html": {
+   "d": "2026-12-26",
+   "t": "Henry Tiger PULP FICTION VINTAGE MIA WALLACE - Strickpullover - jet  black/schwarz - Zalando",
    "v": "no"
   },
   "https://zazzle.com/funny+skydiving+tshirts": {
