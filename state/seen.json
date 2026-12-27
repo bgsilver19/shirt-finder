@@ -1,9 +1,9 @@
 {
- "google_query_index": 1,
- "last_google_date": "2026-12-26",
- "last_lens_date": "2026-12-26",
- "last_poshmark_date": "2026-12-26",
- "last_run_date": "2026-12-26",
+ "google_query_index": 2,
+ "last_google_date": "2026-12-27",
+ "last_lens_date": "2026-12-27",
+ "last_poshmark_date": "2026-12-27",
+ "last_run_date": "2026-12-27",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 49,
+ "poshmark_query_index": 50,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -35,6 +35,11 @@
   "ebay:124962231290": {
    "d": "2026-12-03",
    "t": "American Eagle Outfitters LG Gray Tee Shirt",
+   "v": "no"
+  },
+  "ebay:125279648949": {
+   "d": "2026-12-27",
+   "t": "Urban Outfitters Blue Glitter Butterfly Tie-Dye Long Sleeve Tee - Size Large",
    "v": "no"
   },
   "ebay:126710989742": {
@@ -1437,6 +1442,11 @@
    "t": "Amazon.com: Dolphin in a Rainbow T-Shirt",
    "v": "no"
   },
+  "https://amazon.com/clp/B0CTCR868L": {
+   "d": "2026-12-27",
+   "t": "Amazon.com: Kids Mr Onederful Hot Air Balloon Blue 1st Birthday Boy",
+   "v": "no"
+  },
   "https://amazon.com/clp/B0D2PMQ2VL": {
    "d": "2026-11-10",
    "t": "Amazon.com: Frutiger Aero Aesthetic Tech Computer Aquarium Tarot Card",
@@ -1572,6 +1582,11 @@
    "t": "Merch Traffic Sublime Oversized Band T-Shirt - Women's ...",
    "v": "no"
   },
+  "https://buffalobettydyes.com/product/xs-90s-style-ringer-skater-dress-in-euphoria-geode-ice-dye": {
+   "d": "2026-12-27",
+   "t": "XS 90's Style Ringer Skater Dress in Euphoria Geode Ice Dye ...",
+   "v": "no"
+  },
   "https://buggirl200.com/products/shelley-duvall-boatneck-tee": {
    "d": "2026-11-08",
    "t": "Shelley Duvall Boatneck Tee \u2013 Bug Girl",
@@ -1660,6 +1675,11 @@
   "https://chateaubelage.com/products/love-truth-friendship-slip-dress-in-rainbows": {
    "d": "2026-12-12",
    "t": "In Rainbows Slip Dress \u2013 Chateau Bel Age Boutique",
+   "v": "no"
+  },
+  "https://cincinnatimagazine.com/article/cincinnati-balloons-aeronauts-19th-century": {
+   "d": "2026-12-27",
+   "t": "Recalling the City's 19th Century Balloon Craze - Cincinnati Magazine",
    "v": "no"
   },
   "https://clothbase.com/items/23ec3a8d_casablanca-multicolor-printed-mesh-baby-t-shirt_casablanca": {
@@ -2490,6 +2510,11 @@
   "https://etsy.com/listing/1706367608/paint-splatter-pattern-on-aop-shirt": {
    "d": "2026-12-26",
    "t": "Paint Splatter Pattern on AOP Shirt - Artsy Paint Shirt - Funky All Over Print T-Shirt - AOP Tee Shirt - Unisex All Over",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1708547748/watercolor-hot-air-balloons-t-shirt": {
+   "d": "2026-12-27",
+   "t": "Watercolor Hot Air Balloons T-Shirt: Comfort Colors Pastel Tee",
    "v": "no"
   },
   "https://etsy.com/listing/1713239810/disney-pixar-up-shirt-a-world-of": {
@@ -3887,6 +3912,11 @@
    "t": "Karli Shuck plans to attend UC for Political Science. Favorite Snacks:  Pretzels, goldfish crackers, slim jims, beef jer",
    "v": "no"
   },
+  "https://facebook.com/groups/990762011433505/posts/2428039291039096": {
+   "d": "2026-12-27",
+   "t": "Man and child in a boat lifted by a hot air balloon",
+   "v": "no"
+  },
   "https://facebook.com/groups/chaya.art/posts/4797365567250969": {
    "d": "2026-12-15",
    "t": "DIBS POST*",
@@ -4062,6 +4092,11 @@
    "t": "Magnolia Pearl Rainbow Pegasus Viggo Long Sleeve Tee | Free ...",
    "v": "no"
   },
+  "https://fsfnyc.com/products/valabasas-lost-art-gallery-l-s-top-white-blue-1022": {
+   "d": "2026-12-27",
+   "t": "Valabasas - Lost Art Gallery L/S Top - White/Blue - 1022",
+   "v": "no"
+  },
   "https://fwrd.com/mobile/product-casablanca-printed-mesh-baby-tee-in-natures-teacher/CBLN-WS86": {
    "d": "2026-12-05",
    "t": "Casablanca Printed Mesh Baby Tee in Natures Teacher | FWRD",
@@ -4205,6 +4240,11 @@
   "https://gophersport.com/screamin-rainbow-elevair-parachute": {
    "d": "2026-11-25",
    "t": "Screamin' Rainbow ElevAir Parachute",
+   "v": "no"
+  },
+  "https://grailed.com/listings/110008300-band-tees-x-vintage-vintage-1987-haight-ashbury-summer-of-love-t-shirt": {
+   "d": "2026-12-27",
+   "t": "Band Tees \u00d7 Vintage Vintage 1987 Haight-Ashbury Summer of ...",
    "v": "no"
   },
   "https://grailed.com/listings/55247063-travis-scott-travis-scott-utopia-tour-demon-tee-shirt": {
@@ -4372,6 +4412,11 @@
    "t": "Kelley/ Mouse flying eye 1970's. Others did it but they did ...",
    "v": "no"
   },
+  "https://instagram.com/p/DImHOhAh27H": {
+   "d": "2026-12-27",
+   "t": "Soar above the river in a glorious rainbow of hot air balloons! Celebrate  the joy of adventure in a sky filled with gle",
+   "v": "no"
+  },
   "https://instagram.com/p/DJptI_Bs9s6": {
    "d": "2026-11-13",
    "t": "Our current T-shirt club design is the Parachute Trout! There is actual  context to this T-shirt design - Trout are regu",
@@ -4430,6 +4475,11 @@
   "https://instagram.com/p/DUlxtqlDGxr": {
    "d": "2026-12-01",
    "t": "We're officially welcoming TWO new balloons to the Rainbow Ryders family  \ud83c\udf88\ud83c\udf88 Whether you're team sunrise or sunset, our ",
+   "v": "no"
+  },
+  "https://instagram.com/p/DWE0cCBkYaB": {
+   "d": "2026-12-27",
+   "t": "Goldfish by @thiago_bianchini is now available! To view all the different  styles available visit CurbsideClothing.com/G",
    "v": "no"
   },
   "https://instagram.com/p/DWUevMDAWvx": {
@@ -4537,6 +4587,11 @@
    "t": "A rainbow-striped hot-air balloon hovers just above a sunlit meadow, its  bands mirrored like a halo in the pond. The ve",
    "v": "no"
   },
+  "https://instagram.com/p/DeuVTJxm0Qr": {
+   "d": "2026-12-27",
+   "t": "Here's your chance to experience a tethered hot air balloon ride! \ud83c\udf88 Join  @RainbowRyders at @azSpooktacular for a 5\u201315 m",
+   "v": "no"
+  },
   "https://instagram.com/p/DfFdhC4kaC1": {
    "d": "2026-11-20",
    "t": "EDIT: The pattern is out now \ud83e\udd73 \ud83c\udf4bLEMONADE SWEATER TESTERS\ud83c\udf4b . My testers  smashed this out of the park once again! So so g",
@@ -4550,6 +4605,11 @@
   "https://instagram.com/p/DfSXl-5CVPw": {
    "d": "2026-12-01",
    "t": "\ud83c\udf08\ud83d\udc9c RECESS JUST GOT A WHOLE LOT MORE COLORFUL AT PRE! \ud83d\udc9b\ud83e\udd85 Who knew one  GIANT parachute could bring so many smiles?! \ud83d\ude02\ud83c\udf08 Th",
+   "v": "no"
+  },
+  "https://instagram.com/p/DfViNX7FhCn": {
+   "d": "2026-12-27",
+   "t": "Rainbow Ryders is hiring hot air balloon crew members in Phoenix, AZ and  Albuquerque, NM! Looking for a fun part-time g",
    "v": "no"
   },
   "https://instagram.com/p/DffVELamvuH": {
@@ -4575,6 +4635,11 @@
   "https://instagram.com/p/DgNF8hKlQUo": {
    "d": "2026-12-01",
    "t": "\ud83c\udf88 This Thanksgiving, we have a lot to be grateful for! To every passenger  who has flown with us, every staff member who",
+   "v": "no"
+  },
+  "https://instagram.com/p/DgTHhkMFXN9": {
+   "d": "2026-12-27",
+   "t": "Looking to make extra money without spending your afternoons behind a desk?  Rainbow Ryders is hiring part-time hot air ",
    "v": "no"
   },
   "https://instagram.com/p/DgtCNdEmOIe": {
@@ -7417,6 +7482,11 @@
    "t": "Urban Outfitters | Pants & Jumpsuits | Uo Balloon Cargo Pant Iets Frans |  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/UO-Dragon-Print-Sateen-Twill-Mini-Dress-6848978c9936d646560e95e0": {
+   "d": "2026-12-27",
+   "t": "Urban Outfitters | Dresses | Uo Dragon Print Sateen Twill Mini Dress |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/UO-Floral-Cap-Sleeve-Dress-6105a937941f1785f6b87382": {
    "d": "2026-12-15",
    "t": "Urban Outfitters | Dresses | Uo Floral Cap Sleeve Dress | Poshmark",
@@ -7550,6 +7620,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Black-Cropped-ButtonUp-Shirt-with-ORing-Detail-6a41e84e420644112fe98e58": {
    "d": "2026-12-08",
    "t": "Urban Outfitters | Tops | Urban Outfitters Black Cropped Buttonup Shirt  With Oring Detail | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Black-Lace-Detail-Dress-68fbccb4f6035ac7b31bbd0e": {
+   "d": "2026-12-27",
+   "t": "Urban Outfitters | Dresses | Urban Outfitters Black Lace Detail Dress |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Black-MiniDress-with-Puff-Sleeves-6ae06d00a63616ac2ef37296": {
@@ -7802,6 +7877,11 @@
    "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitters Out From Under Kai  Printed Extreme Barrel Joggers | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Pale-Yellow-California-Map-Nova-Ruffle-Frock-Cotton-Mini-Dress-6b1870fa7aaa648e52f0826a": {
+   "d": "2026-12-27",
+   "t": "Urban Outfitters | Dresses | Urban Outfitters Pale Yellow California Map  Nova Ruffle Frock Cotton Mini Dress | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Pastel-Floral-Cropped-ButtonDown-Shirt-S-6afbd6cacf8005c0d1bfaf40": {
    "d": "2026-12-26",
    "t": "Urban Outfitters | Tops | Urban Outfitters Pastel Floral Cropped Buttondown  Shirt S | Poshmark",
@@ -8025,6 +8105,11 @@
   "https://poshmark.com/listing/Urban-outfitters-green-long-sleeve-cropped-shirt-66952968d399ff76cca8f820": {
    "d": "2026-11-10",
    "t": "Urban Outfitters | Tops | Urban Outfitters Green Long Sleeve Cropped Shirt  | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-outfitters-polka-dot-dress-6674616fb4ee5b33a14c63bb": {
+   "d": "2026-12-27",
+   "t": "Urban Outfitters | Dresses | Urban Outfitters Polka Dot Dress | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/VINTAGE-Grateful-Dead-Dancing-Bears-Spiral-Tshirt-698132489f19e2ef789bf87b": {
@@ -8422,6 +8507,11 @@
    "t": "Vintage Liquid Blue Rainforest \"Preserve Paradise\" Tie Dye ...",
    "v": "no"
   },
+  "https://rainbowryders.com/about/blog/hot-air-balloon-passenger-capacity": {
+   "d": "2026-12-27",
+   "t": "How Many People Can Fit in a Hot Air Balloon?",
+   "v": "no"
+  },
   "https://rainbowryders.com/locations/colorado-springs": {
    "d": "2026-11-19",
    "t": "Colorado Springs Hot Air Balloon Rides | Reserve Online",
@@ -8625,6 +8715,11 @@
   "https://rocksoup.net/products/aris-moore-shirt-pre-order": {
    "d": "2026-11-19",
    "t": "Aris Moore Shirt *IN STOCK* \u2013 ROCK|SOUP",
+   "v": "no"
+  },
+  "https://rohrballoons.com/ballooning-texas-hot-air-balloon-flights": {
+   "d": "2026-12-27",
+   "t": "Hot Air Balloon Rides in Dallas\u2013Fort Worth & McKinney, TX | Rohr Balloons",
    "v": "no"
   },
   "https://rounder.com/products/sierra-ferrell-pair-of-dice-trying-to-love-you-tee": {
@@ -9297,6 +9392,11 @@
    "t": "Rainbow Ryders Hot Air Balloon Ride Co. - All You SHOULD Know Before Going  (2026 Reviews)",
    "v": "no"
   },
+  "https://tripadvisor.com/Attraction_Review-g58747-d3999316-Reviews-Over_The_Rainbow-Snohomish_Washington.html": {
+   "d": "2026-12-27",
+   "t": "Over The Rainbow - All You SHOULD Know Before Going 2026 (with Reviews)",
+   "v": "no"
+  },
   "https://tripadvisor.com/Attraction_Review-g58835-d10417505-Reviews-Over_The_Rainbow-Woodinville_Washington.html": {
    "d": "2026-11-15",
    "t": "Over The Rainbow - All You SHOULD Know Before Going 2026 (with Reviews)",
@@ -9305,6 +9405,11 @@
   "https://tripadvisor.com/Attraction_Review-g60933-d559837-Reviews-Rainbow_Ryders_Hot_Air_Balloon-Albuquerque_New_Mexico.html": {
    "d": "2026-11-09",
    "t": "Rainbow Ryders Hot Air Balloon - All You SHOULD Know Before Going (2026  Reviews)",
+   "v": "no"
+  },
+  "https://tripadvisor.com/Attractions-g31231-Activities-c61-t213-Glendale_Arizona.html": {
+   "d": "2026-12-27",
+   "t": "THE BEST Glendale Balloon Rides (2026) - Tripadvisor",
    "v": "no"
   },
   "https://trollart.com/product/electric-fish-t-shirt": {
