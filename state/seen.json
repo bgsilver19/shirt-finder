@@ -1,9 +1,9 @@
 {
- "google_query_index": 2,
- "last_google_date": "2026-12-27",
- "last_lens_date": "2026-12-27",
- "last_poshmark_date": "2026-12-27",
- "last_run_date": "2026-12-27",
+ "google_query_index": 3,
+ "last_google_date": "2026-12-28",
+ "last_lens_date": "2026-12-28",
+ "last_poshmark_date": "2026-12-28",
+ "last_run_date": "2026-12-28",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 50,
+ "poshmark_query_index": 51,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -1452,6 +1452,11 @@
    "t": "Amazon.com: Dolphin in a Rainbow T-Shirt",
    "v": "no"
   },
+  "https://amazon.com/clp/B0CFVYM2CZ": {
+   "d": "2026-12-28",
+   "t": "Amazon.com: Crab Queen - Animal Whisperer Hunting Fishing Crustaceans",
+   "v": "no"
+  },
   "https://amazon.com/clp/B0CTCR868L": {
    "d": "2026-12-27",
    "t": "Amazon.com: Kids Mr Onederful Hot Air Balloon Blue 1st Birthday Boy",
@@ -1585,6 +1590,11 @@
   "https://buckle.com/girls--billabong-sunrise-oversized-tshirt/prd-48429BSSJA50X": {
    "d": "2026-11-25",
    "t": "Girls - Billabong Sunrise Oversized T-Shirt - Girl's Graphic ...",
+   "v": "no"
+  },
+  "https://buckle.com/merch-traffic-sublime-oversized-band-tshirt/prd-56551SUL144201": {
+   "d": "2026-12-28",
+   "t": "Merch Traffic Sublime Oversized Band T-Shirt - Women's ...",
    "v": "no"
   },
   "https://buckle.com/merch-traffic-sublime-oversized-band-tshirt/prd-56551SUL158055": {
@@ -1755,6 +1765,11 @@
   "https://creativesoul.com/products/billionaire-boys-club-news-ss-knit-oversize-tee": {
    "d": "2026-11-08",
    "t": "Billionaire Boys Club News SS Knit (Oversize Fit) | Creative ...",
+   "v": "no"
+  },
+  "https://crookedcreekholler.com": {
+   "d": "2026-12-28",
+   "t": "Crooked Creek Holler",
    "v": "no"
   },
   "https://curbsideclothing.com/babylon-multicolor-on-mens-t-shirt": {
@@ -2060,6 +2075,11 @@
   "https://ebay.com/shop/trout-shirt": {
    "d": "2026-11-18",
    "t": "25+ Trout Shirt for sale | Updated Nov 2026",
+   "v": "no"
+  },
+  "https://ebay.com/shop/urban-outfitters-band-tees": {
+   "d": "2026-12-28",
+   "t": "25+ Urban Outfitters Band Tees for sale | Updated Dec 2026",
    "v": "no"
   },
   "https://ebay.com/shop/vintage-trout-shirt": {
@@ -3415,6 +3435,11 @@
   "https://etsy.com/market/mens_yellow_shirt_fish": {
    "d": "2026-11-17",
    "t": "Mens Yellow Shirt Fish - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/nature_shirt": {
+   "d": "2026-12-28",
+   "t": "Nature Shirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/nature_vintage_shirt": {
@@ -5032,9 +5057,24 @@
    "t": "Urban Outfitters X Metallica T-Shirt Ride The | Mercari",
    "v": "no"
   },
+  "https://mercari.com/us/item/m18088391857": {
+   "d": "2026-12-28",
+   "t": "Japanese Iris Flower T-shirt Urban Outfitters | Mercari",
+   "v": "no"
+  },
   "https://mercari.com/us/item/m19899232132": {
    "d": "2026-12-04",
    "t": "butterfly graphic tank top Urban Outfitters | Mercari",
+   "v": "no"
+  },
+  "https://mercari.com/us/item/m23816194309": {
+   "d": "2026-12-28",
+   "t": "Comfort-colors Men's T-shirt Comfort Colors | Mercari",
+   "v": "no"
+  },
+  "https://mercari.com/us/item/m27880013768": {
+   "d": "2026-12-28",
+   "t": "Hobie T-Shirt VTG Adult Large Double Sided | Mercari",
    "v": "no"
   },
   "https://mercari.com/us/item/m28367329923": {
@@ -5055,6 +5095,16 @@
   "https://mercari.com/us/item/m46097672273": {
    "d": "2026-11-16",
    "t": "NWT Urban Outfitters Guinness Barback Cotton | Mercari",
+   "v": "no"
+  },
+  "https://mercari.com/us/item/m63895151960": {
+   "d": "2026-12-28",
+   "t": "Altar'd State Coastal Embroidered Ribbed Tee | Mercari",
+   "v": "no"
+  },
+  "https://mercari.com/us/item/m67053207281": {
+   "d": "2026-12-28",
+   "t": "Social Scene Today Is Magical Mushroom | Mercari",
    "v": "no"
   },
   "https://mercari.com/us/item/m75345807155": {
@@ -5282,6 +5332,11 @@
    "t": "Women's Primary Striped Tops | Nordstrom",
    "v": "no"
   },
+  "https://nordstrom.com/s/bdg-maybe-later-cat-graphic-t-shirt/9132779": {
+   "d": "2026-12-28",
+   "t": "Maybe Later Cat Graphic T-Shirt",
+   "v": "no"
+  },
   "https://nordstrom.com/s/bdg-pixelated-balloon-pants/8514344": {
    "d": "2026-11-08",
    "t": "BDG Urban Outfitters Pixelated Balloon Pants (Men) | Nordstrom",
@@ -5455,6 +5510,11 @@
   "https://poshmark.com/brand/A.Lab--color-White": {
    "d": "2026-11-09",
    "t": "White A.Lab Products for Sale up to 90% Off Retail: Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/A.Lab-Men--color-Black": {
+   "d": "2026-12-28",
+   "t": "Black A.Lab Clothing, Shoes & Accessories for Men on Sale up to 90% Off:  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/brand/A.Lab-Men-Shirts-Tees___Short_Sleeve": {
@@ -5837,6 +5897,11 @@
    "t": "Baranda | Tops | Baranda Vtg Tangold Color With Raised Black Paisley Dots  Long Sleeve Blouse | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/BDG-Knit-Sweater-6ae7c6f87aaa64f5ba840fa2": {
+   "d": "2026-12-28",
+   "t": "BDG | Sweaters | Bdg Knit Sweater | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/BDG-Navy-Blue-Striped-Cardigan-Sweater-6aecc9175551aaeb8ec9bfb1": {
    "d": "2026-12-01",
    "t": "BDG | Sweaters | Bdg Navy Blue Striped Cardigan Sweater | Poshmark",
@@ -6132,6 +6197,11 @@
    "t": "Columbia | Shirts | Columbia Pfg Xl Orange Blue Fish Print Mesh Button Up  Short Sleeve Shirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Columbia-Pride-Rainbow-Graphic-Tshirt-Size-Large-Gray-6b2174d7f09fc8902246a2b4": {
+   "d": "2026-12-28",
+   "t": "Columbia | Shirts | Columbia Pride Rainbow Graphic Tshirt Size Large Gray |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Columbia-Sportswear-Company-Graphic-TShirt-Size-XL-Black-Mountain-Rainbow-6afa86b5f086edf180924d9e": {
    "d": "2026-12-18",
    "t": "Columbia | Shirts | Columbia Sportswear Company Graphic Tshirt Size Xl  Black Mountain Rainbow | Poshmark",
@@ -6377,6 +6447,11 @@
    "t": "Fripp | Shirts | Fripp Performance Fishing Shirt Mens S Trout Graphic  Longsleeve Tee | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Fruit-Loops-Custom-Bleached-Graphic-Tee-Sz-L-6aa1c9a01a166d6d8460169d": {
+   "d": "2026-12-28",
+   "t": "kellogg's | Tops | Fruit Loops Custom Bleached Graphic Tee Sz L | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Fruit-of-the-Loom-Mens-Gray-Joy-To-The-Fishes-In-Deep-Blue-Sea-Tee-Shirts-XL-New-6aee3c02d47f7ef09bce0ef0": {
    "d": "2026-12-24",
    "t": "Fruit of the Loom | Shirts | Fruit Of The Loom Mens Gray Joy To The Fishes  In Deep Blue Sea Tee Shirts Xl New | Poshmar",
@@ -6445,6 +6520,11 @@
   "https://poshmark.com/listing/Green-and-White-hellstar-Short-Sleeve-Tee-681b0c3ab09b7cd8e043bb31": {
    "d": "2026-11-20",
    "t": "Shirts | Green And White Hellstar Short Sleeve Tee | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Green-long-sleeve-turtle-neck-cropped-sweater-very-warm-65c7bb1bc9a2287fbf434df3": {
+   "d": "2026-12-28",
+   "t": "Forever 21 | Sweaters | Green Long Sleeve Turtle Neck Cropped Sweater Very  Warm | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Green-oversized-Kesha-Urban-Outfitters-shirt-6a8ef71b8091ef8f9085c6e3": {
@@ -6770,6 +6850,11 @@
   "https://poshmark.com/listing/Magnolia-Pearl-Daisy-Fields-Tee-6afb7f4fdc9435241002e560": {
    "d": "2026-12-16",
    "t": "Magnolia Pearl | Tops | Magnolia Pearl Daisy Fields Tee ...",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Magnolia-Pearl-top-OSFM-6aea34c39709885f5552cf73": {
+   "d": "2026-12-28",
+   "t": "Magnolia Pearl | Tops | Magnolia Pearl Top Osfm | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Margaritaville-Mens-Black-TShirt-Graphic-Short-Sleeve-Size-XL-Nashville-QQ1016-6aa19b69ecc4f6ddedb0443f": {
@@ -7387,6 +7472,11 @@
    "t": "SPIRIT JERSEY | Shirts | Spirit Jersey Seaworld Striped Long Sleeve Shirt  Rainbow Fish White Navy Medium | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Star-Wars-The-Mandalorian-Grogu-Graphic-Womens-Tee-Size-XL-Mad-Engine-6afe321107102130b51898e8": {
+   "d": "2026-12-28",
+   "t": "MAD Engine | Tops | Star Wars The Mandalorian Grogu Graphic Womens Tee Size  Xl Mad Engine | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Stella-McCartney-Kids-TShirt-4-Years-Old-6b1310a1106eeb18fb91e56e": {
    "d": "2026-12-12",
    "t": "Stella McCartney Kids | Shirts & Tops | Stella Mccartney Kids Tshirt 4  Years Old | Poshmark",
@@ -7490,6 +7580,11 @@
   "https://poshmark.com/listing/UO-Balloon-Cargo-Pant-iets-frans-65cc92ec8bb2e2a6a10e2202": {
    "d": "2026-12-07",
    "t": "Urban Outfitters | Pants & Jumpsuits | Uo Balloon Cargo Pant Iets Frans |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/UO-Collective-oversized-animal-outline-sweater-6059026260fded516007f85f": {
+   "d": "2026-12-28",
+   "t": "Urban Outfitters | Sweaters | Uo Collective Oversized Animal Outline  Sweater | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/UO-Dragon-Print-Sateen-Twill-Mini-Dress-6848978c9936d646560e95e0": {
@@ -7945,6 +8040,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Red-and-Black-Plaid-overall-Dress-with-gold-bees-68ff70b12981af85f4e497ef": {
    "d": "2026-12-15",
    "t": "Urban Outfitters | Dresses | Urban Outfitters Red And Black Plaid Overall  Dress With Gold Bees | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Ribbed-VNeck-Crop-Tank-Top-in-Tan-6b253d7ace5b0a2202f40dc3": {
+   "d": "2026-12-28",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Ribbed Vneck Crop Tank Top In  Tan | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Ruched-Blouse-Blue-White-flower-floral-smocked-Reformation-656e3222ff04840e221584ff": {
@@ -8745,6 +8845,11 @@
   "https://rushout.jp/SHOP/ts26070847.html": {
    "d": "2026-11-15",
    "t": "\u53e4\u7740\u901a\u8ca9 L\u2606\u53e4\u7740 \u534a\u8896 T\u30b7\u30e3\u30c4 \u30e1\u30f3\u30ba \u30c9\u30ec\u30b9\u30c7\u30f3 \u30af\u30eb\u30fc\u30cd\u30c3\u30af ...",
+   "v": "no"
+  },
+  "https://saintsinlosangeles.com/products/00s-vintage-grateful-dead-flying-carpet-t-shirt": {
+   "d": "2026-12-28",
+   "t": "00's Vintage Grateful Dead - Flying Carpet T-Shirt \u2013 Saints",
    "v": "no"
   },
   "https://saksfifthavenue.com/c/men/apparel/t-shirts/casablanca": {
@@ -9715,6 +9820,11 @@
   "https://us.amazon.com/AUHILL-Shirts-Blouses-Vintage-Sardines/dp/B0DFG96639": {
    "d": "2026-11-10",
    "t": "AUHILL Linen Shirts for Women Fish Print Blouses Casual Flowy Shirts Long  Sleeve Floral Tops Vintage Sardines Art Print",
+   "v": "no"
+  },
+  "https://us.boden.com/collections/mini-boden-tops-t-shirts": {
+   "d": "2026-12-28",
+   "t": "Mini Tops & T-shirts | Kids Tops | Boden USA",
    "v": "no"
   },
   "https://us.shein.com/18Hot-Air-Balloon-Ride-Festival-Hot-Air-Ballooning-T-Shirt-p-393685596.html": {
