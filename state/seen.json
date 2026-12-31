@@ -1,9 +1,9 @@
 {
- "google_query_index": 5,
- "last_google_date": "2026-12-30",
- "last_lens_date": "2026-12-30",
- "last_poshmark_date": "2026-12-30",
- "last_run_date": "2026-12-30",
+ "google_query_index": 6,
+ "last_google_date": "2026-12-31",
+ "last_lens_date": "2026-12-31",
+ "last_poshmark_date": "2026-12-31",
+ "last_run_date": "2026-12-31",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 53,
+ "poshmark_query_index": 54,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -1007,6 +1007,11 @@
    "t": "Disney Parks Star Wars Millennial Falcon Tie Dye T-Shirt | S",
    "v": "no"
   },
+  "ebay:820545517562": {
+   "d": "2026-12-31",
+   "t": "KURIOS Cirque du Soleil Graphic Tee",
+   "v": "no"
+  },
   "ebay:840025047298": {
    "d": "2026-12-08",
    "t": "Urban Outfitters Pure Love Tiger Baby Tee Medium",
@@ -1282,6 +1287,11 @@
    "t": "Amazon.com: Gay Anglers Not Only Fish For Rainbow Trout Fishing Rod T-Shirt  : Clothing, Shoes & Jewelry",
    "v": "no"
   },
+  "https://amazon.com/Arrowbash-Gymnastics-Cooperative-Playground-Activities/dp/B0G7T1JYST": {
+   "d": "2026-12-31",
+   "t": "Amazon.com : Arrowbash 10 ft Pastel 6/10/12/16 ft Kids Parachute Toy Play  Tent Game | Pastel, Rainbow Parachute, Large ",
+   "v": "no"
+  },
   "https://amazon.com/Balloon-Casual-Shirts-Sleeve-Everyday/dp/B0F5BXCCCX": {
    "d": "2026-12-21",
    "t": "Hot Air Balloon Print Men's Casual Polo Shirts Golf Shirts Short Sleeve  Shirt Quick Dry Everyday Formal Wear Black at A",
@@ -1320,6 +1330,11 @@
   "https://amazon.com/Earth-Wind-Fire-T-Shirt-Charcoal/dp/B07TK3GHZD": {
    "d": "2026-11-08",
    "t": "Amazon.com: Men's Earth Wind & Fire Let's Groove (Back Print ...",
+   "v": "no"
+  },
+  "https://amazon.com/Excellerations-Brawny-Tough-Rainbow-Parachute/dp/B07T2PLCHX": {
+   "d": "2026-12-31",
+   "t": "Amazon.com: Excellerations Brawny Tough 6-Foot Rainbow Play Parachute for  Kids | Includes 8 Handles, Kids Toy, Gym Para",
    "v": "no"
   },
   "https://amazon.com/Funny-Skydiving-Skydive-Parachute-Skydiver/dp/B0DF6PVR5D": {
@@ -1370,6 +1385,11 @@
   "https://amazon.com/Parachute-Skydiving-Tshirt-Skydive-Parachuting/dp/B07N5NX5CQ": {
    "d": "2026-11-19",
    "t": "Amazon.com: Colorful Parachute Skydiving Skydive Parachuting Gift T-Shirt :  Clothing, Shoes & Jewelry",
+   "v": "no"
+  },
+  "https://amazon.com/Personalized-Parasailing-Christmas-Tree-Ornament/dp/B07QXMC9R3": {
+   "d": "2026-12-31",
+   "t": "Amazon.com: Personalized Parasailing Ornament 2026, Paragliding Boys |  Parasailing Christmas Ornament with Custom Name ",
    "v": "no"
   },
   "https://amazon.com/Rainbow-Parachute-Activity-Building-Gymnastics/dp/B0B2RKVNJ1": {
@@ -1985,6 +2005,11 @@
   "https://dreamstime.com/illustration/lively-whimsical-representation.html": {
    "d": "2026-12-14",
    "t": "Lively Whimsical Representation Stock Illustrations \u2013 61 Lively Whimsical  Representation Stock Illustrations, Vectors &",
+   "v": "no"
+  },
+  "https://dreamstime.com/illustration/parachutes-rainbow.html": {
+   "d": "2026-12-31",
+   "t": "Parachutes Rainbow Stock Illustrations \u2013 61 Parachutes Rainbow Stock  Illustrations, Vectors & Clipart - Dreamstime",
    "v": "no"
   },
   "https://dreamstime.com/illustration/rainbow-parachute.html": {
@@ -2792,6 +2817,11 @@
    "t": "Rainbow Trout Fishing PNG: Jumping Fish Sublimation Design (Digital Download)",
    "v": "no"
   },
+  "https://etsy.com/listing/1892914271/cruising-into-60-sublimation-digital": {
+   "d": "2026-12-31",
+   "t": "Cruising Into 60 Sublimation Digital Download PNG Cruise Ship Birthday Trip Design",
+   "v": "no"
+  },
   "https://etsy.com/listing/1895682469/sun-face-graphic-tee-vintage-sun-t-shirt": {
    "d": "2026-12-10",
    "t": "Sun Face Graphic Tee, Vintage Style Sun T-Shirt, Celestial Sun Design, Boho Sun Shirt, Retro Sun Art Tee, Cool Casual Gi",
@@ -2970,6 +3000,11 @@
   "https://etsy.com/listing/4474916577/vince-staples-big-fish-theory-t-shirt": {
    "d": "2026-11-11",
    "t": "Vince Staples Big Fish Theory T-Shirt: Experimental Hip Hop Apparel, Goldfish Graphic Top",
+   "v": "no"
+  },
+  "https://etsy.com/listing/4478433301/watercolor-happy-birthday-balloons-png": {
+   "d": "2026-12-31",
+   "t": "Watercolor Happy Birthday Balloons PNG - Rainbow Colorful Celebration Party Balloon Sublimation",
    "v": "no"
   },
   "https://etsy.com/listing/4479810668/goldfish-ponyo-shirt-sweatshirt": {
@@ -4272,6 +4307,11 @@
    "t": "Sunglass Dude Hot Air Balloon Photograph by Kelly Mac Neill - Fine Art  America",
    "v": "no"
   },
+  "https://fineartamerica.com/shop/long+sleeve+tshirts/skydiving": {
+   "d": "2026-12-31",
+   "t": "Skydiving Long Sleeve T-Shirts for Sale - Fine Art America",
+   "v": "no"
+  },
   "https://flyfishingoutfitters.com/product/rianbow-trout-t-shirt": {
    "d": "2026-12-30",
    "t": "Rainbow Trout T Shirt \u2022 Fly Fishing Outfitters",
@@ -4562,6 +4602,11 @@
    "t": "Illustrated Mesh Long-sleeve Top by designer Jalaconda ...",
    "v": "no"
   },
+  "https://hypeboys.store/products/casablanca-psychedelic-nirvana-long-sleeve-silk-shirt": {
+   "d": "2026-12-31",
+   "t": "CASABLANCA PSYCHEDELIC NIRVANA LONG SLEEVE SILK SHIRT \u2013 HYPEBOYS",
+   "v": "no"
+  },
   "https://icanvas.com/canvas-art-prints/subject/hot-air-balloons": {
    "d": "2026-11-09",
    "t": "Hot Air Balloon Art - Canvas Prints & Wall Art | iCanvas",
@@ -4812,6 +4857,11 @@
    "t": "Here's your chance to experience a tethered hot air balloon ride! \ud83c\udf88 Join  @RainbowRyders at @azSpooktacular for a 5\u201315 m",
    "v": "no"
   },
+  "https://instagram.com/p/DfE9YQnoF8m": {
+   "d": "2026-12-31",
+   "t": "\ud83e\udde1\ud83d\udc20 October swim memories at @goldfishwyckoff! \ud83c\udfca\u200d\u2640\ufe0f\ud83e\udee7\ud83d\udca6 Growing up  Goldfish means so much more than learning to swim! \u2764\ufe0f I",
+   "v": "no"
+  },
   "https://instagram.com/p/DfFdhC4kaC1": {
    "d": "2026-11-20",
    "t": "EDIT: The pattern is out now \ud83e\udd73 \ud83c\udf4bLEMONADE SWEATER TESTERS\ud83c\udf4b . My testers  smashed this out of the park once again! So so g",
@@ -4860,6 +4910,11 @@
   "https://instagram.com/p/DgTHhkMFXN9": {
    "d": "2026-12-27",
    "t": "Looking to make extra money without spending your afternoons behind a desk?  Rainbow Ryders is hiring part-time hot air ",
+   "v": "no"
+  },
+  "https://instagram.com/p/Dgs-_2Rl-gl": {
+   "d": "2026-12-31",
+   "t": "You know that look when a kid realizes, \u201cWait\u2026I actually did it!\u201d? \ud83e\udd79  That's a pretty great feeling to give. Maybe it's ",
    "v": "no"
   },
   "https://instagram.com/p/DgtCNdEmOIe": {
@@ -4915,6 +4970,11 @@
   "https://instagram.com/reel/DfCzefPjg5S": {
    "d": "2026-11-20",
    "t": "We loaded up and added some cool new additions to our inventory! Come check  it out and take some home!",
+   "v": "no"
+  },
+  "https://instagram.com/reel/DgeSPsSxZBn": {
+   "d": "2026-12-31",
+   "t": "arguably the best day of my adult life involved dodgeball, tug of war,  relay races & a rainbow parachute, happy 30th bi",
    "v": "no"
   },
   "https://internationalcollaborativeconsulting.com/trial.php": {
@@ -5572,6 +5632,11 @@
    "t": "Genesis Foxtrot Cover Sublimated T-Shirt - White",
    "v": "no"
   },
+  "https://onenessboutique.com/products/saint-michael-aerosmith-ss-t-shirt-in-black": {
+   "d": "2026-12-31",
+   "t": "Saint Michael 'Aerosmith' SS T-Shirt in Black | Oneness ...",
+   "v": "no"
+  },
   "https://opalandjuneshop.com/collections/science-teacher-tee-shirt": {
    "d": "2026-12-02",
    "t": "Science Teacher Tee Shirt \u2013 Opal and June",
@@ -5740,6 +5805,11 @@
   "https://poshmark.com/brand/Sgt%20Leisure-Men-Shirts-Tees___Short_Sleeve": {
    "d": "2026-12-06",
    "t": "Sgt Leisure Short Sleeve T-Shirts for Men on Sale up to 90% Off: Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/brand/Shop%20Wanna%20B": {
+   "d": "2026-12-31",
+   "t": "Shop Wanna B Products for Sale up to 90% Off Retail: Poshmark",
    "v": "no"
   },
   "https://poshmark.com/brand/The_North_Face-Men-Shirts": {
@@ -5995,6 +6065,11 @@
   "https://poshmark.com/closet/rdelean": {
    "d": "2026-12-13",
    "t": "Robin's Closet (@rdelean) | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/closet/thrifty__tiff": {
+   "d": "2026-12-31",
+   "t": "Thrifty tiff's Closet (@thrifty__tiff) | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/13th-Birthday-Sleepover-Squad-Tee-Boho-Rainbow-Girls-Pajama-Top-6a40c1a9e0f2ced1f87e93c0": {
@@ -7412,6 +7487,11 @@
    "t": "Old Navy | Tops | Old Navy Salmon Pink Longsleeve Smocked Cotton Poplin  Button Down Blouse Shirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/OUT-FROM-UNDER-Star-Fleece-Joggers-69ebf1b6420644cc0f860173": {
+   "d": "2026-12-31",
+   "t": "Urban Outfitters | Pants & Jumpsuits | Out From Under Star Fleece Joggers |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Obey-Product-Type-Women-XS-Black-Charging-Into-The-Future-Graphic-Cropped-Tee-6b2131cc9d7e080fcaf75015": {
    "d": "2026-12-29",
    "t": "Obey Product Type\u200e Women XS Black Charging Into The Future Graphic Cropped  Tee",
@@ -8012,6 +8092,11 @@
    "t": "BDG | Sweaters | Urban Outfitters Bdg Becca Embroidered Brushed Knit  Oversized Cardigan Nwt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-BDG-Cream-WideLeg-Ribbed-Knit-Pants-Med-6b25673223139318dfc56e03": {
+   "d": "2026-12-31",
+   "t": "Urban Outfitters | Pants & Jumpsuits | Urban Outfitters Bdg Cream Wideleg  Ribbed Knit Pants Med | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-BDG-Flannel-Shirt-XS-NWT-6ad183b38091efba4e9784e5": {
    "d": "2026-11-21",
    "t": "Urban Outfitters BDG Flannel Shirt * XS * NWT",
@@ -8115,6 +8200,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Cream-Cable-Knit-Sweater-6884fcaa7ac629e429d679a4": {
    "d": "2026-11-28",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Cream Cable Knit Sweater |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Crop-Top-6ad79eb5e5e917e8505ce2d0": {
+   "d": "2026-12-31",
+   "t": "Urban Outfitters Crop Top",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Cropped-Hoodie-683b9dd105deb30896abe654": {
@@ -8485,6 +8575,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Wool-Blend-Rainbow-Sweater-Size-XSmall-6ac3a3b576de00c9db134c2c": {
    "d": "2026-12-04",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Wool Blend Rainbow Sweater  Size Xsmall | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-X-Fleetwood-Mac-Womens-Oversized-Relaxed-Fit-Sweatshirt-68b2a2f3352b3aec01b9005e": {
+   "d": "2026-12-31",
+   "t": "Urban Outfitters | Tops | Urban Outfitters X Fleetwood Mac Womens Oversized  Relaxed Fit Sweatshirt | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Yellow-Gingham-Sundress-NWT-size-medium-6810440621bd4278d134d92c": {
@@ -8982,6 +9077,11 @@
    "t": "Vintage Liquid Blue Rainforest \"Preserve Paradise\" Tie Dye ...",
    "v": "no"
   },
+  "https://rainbowryders.com": {
+   "d": "2026-12-31",
+   "t": "Rainbow Ryders | Hot Air Balloon Rides | #1 In The Southwest",
+   "v": "no"
+  },
   "https://rainbowryders.com/about/blog/hot-air-balloon-passenger-capacity": {
    "d": "2026-12-27",
    "t": "How Many People Can Fit in a Hot Air Balloon?",
@@ -9145,6 +9245,16 @@
   "https://reddit.com/r/nostalgia/comments/gfglxz/does_anybody_remember_the_rainbow_parachute_in": {
    "d": "2026-11-25",
    "t": "Does anybody remember the rainbow parachute in gym class? : r/nostalgia",
+   "v": "no"
+  },
+  "https://reddit.com/r/nostalgia/comments/h9vmxj/the_gym_class_rainbow_parachute": {
+   "d": "2026-12-31",
+   "t": "The gym class rainbow parachute : r/nostalgia",
+   "v": "no"
+  },
+  "https://reddit.com/r/nostalgia/comments/tpjboi/the_big_rainbow_parachute_in_gym_class": {
+   "d": "2026-12-31",
+   "t": "The Big Rainbow Parachute in Gym Class : r/nostalgia",
    "v": "no"
   },
   "https://reddit.com/r/phoenix/comments/aubwjh/i_took_a_hot_air_balloon_ride_yesterday_and_it": {
@@ -9362,6 +9472,11 @@
    "t": "Do-Re-Mi Mesh Tee \u2013 sixthdimension.shop",
    "v": "no"
   },
+  "https://sixthdimension.shop/product/moontrip-top": {
+   "d": "2026-12-31",
+   "t": "Trip to the Moon Mesh Tee \u2013 sixthdimension.shop",
+   "v": "no"
+  },
   "https://skydivesouthtexas.com/merch": {
    "d": "2026-12-01",
    "t": "Merch \u2014 Skydive South Texas",
@@ -9457,9 +9572,19 @@
    "t": "In Double Exile: A Memoir",
    "v": "no"
   },
+  "https://stockcake.com/i/rainbow-parachute-dreams_2007416_1321855": {
+   "d": "2026-12-31",
+   "t": "Download Rainbow Parachute Dreams Image",
+   "v": "no"
+  },
   "https://store.aerosmith.com/products/dream-on-tye-dye-tee": {
    "d": "2026-12-18",
    "t": "Dream On Tye Dye Tee - Aerosmith Official Store",
+   "v": "no"
+  },
+  "https://store.hendrickmotorsports.com/products/jeff-gordon-24-dupont-rainbow-sublimated-tshirt": {
+   "d": "2026-12-31",
+   "t": "Jeff Gordon #24 DuPont Rainbow Sublimated T-Shirt XXXX-Large",
    "v": "no"
   },
   "https://store.prince.com/products/around-the-world-in-a-day-balloon-boy-tshirt-cloud": {
