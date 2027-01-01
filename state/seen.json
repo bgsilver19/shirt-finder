@@ -1,9 +1,9 @@
 {
- "google_query_index": 6,
- "last_google_date": "2026-12-31",
- "last_lens_date": "2026-12-31",
- "last_poshmark_date": "2026-12-31",
- "last_run_date": "2026-12-31",
+ "google_query_index": 1,
+ "last_google_date": "2027-01-01",
+ "last_lens_date": "2027-01-01",
+ "last_poshmark_date": "2027-01-01",
+ "last_run_date": "2027-01-01",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 54,
+ "poshmark_query_index": 55,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -1142,6 +1142,11 @@
    "t": "Urban Outfitters Bird Shirt Women\u2019s Size Xs Green Top Cotton Novelty Boho",
    "v": "no"
   },
+  "ebay:940208273217": {
+   "d": "2027-01-01",
+   "t": "Big Bud Press Airbrush Cloud and Sun Vintage Style T-Shirt XS",
+   "v": "no"
+  },
   "ebay:960172358851": {
    "d": "2026-12-19",
    "t": "Vintage Forever California Graphic Tee Pink Burnout Y2K Fairycore Shirt",
@@ -1345,6 +1350,11 @@
   "https://amazon.com/GSi-Parachute-Cross-Stitched-Birthday-Included/dp/B0G1BV3BLR": {
    "d": "2026-11-25",
    "t": "Amazon.com: GSi Kids Rainbow Parachute 6 ft to 35 ft for School & Gym Class  | Bright Rainbow Colors, 54 GSM Fabric, Cro",
+   "v": "no"
+  },
+  "https://amazon.com/Genesis-Sublimated-T-Shirt-Foxtrot-Cover/dp/B01N3SJILF": {
+   "d": "2027-01-01",
+   "t": "Amazon.com: Genesis Sublimated T-Shirt - Foxtrot Cover ...",
    "v": "no"
   },
   "https://amazon.com/Hot-Air-Balloon-T-shirt-Helium/dp/B07MHDXPQ9": {
@@ -2577,6 +2587,11 @@
    "t": "Thing 1 2 3 4 SVG Bundle | SVG Eps Dxf Png Format Bundle | Silhouette | Cricut File | Family Tshirts Group | Cut Files |",
    "v": "no"
   },
+  "https://etsy.com/listing/1589380267/skeleton-glows-in-the-dark-dark-heather": {
+   "d": "2027-01-01",
+   "t": "Skeleton (glows in the Dark) \u2013 Dark Heather Gray Unisex Long Sleeve - Etsy",
+   "v": "no"
+  },
   "https://etsy.com/listing/1605137289/olive-t-shirt-manzanilla-spanish-pimento": {
    "d": "2026-12-23",
    "t": "Olive T Shirt - Manzanilla, Spanish, Pimento Stuffed Olive With Toothpick -  Cotton Embroidered Tee - Etsy",
@@ -2745,6 +2760,11 @@
   "https://etsy.com/listing/1825923105/vintage-1990s-distressed-psychedelic": {
    "d": "2026-12-16",
    "t": "Vintage 1990s Distressed Psychedelic Single Stitch Graphic ...",
+   "v": "no"
+  },
+  "https://etsy.com/listing/1829362378/thomas-pynchons-gravitys-rainbow": {
+   "d": "2027-01-01",
+   "t": "Thomas Pynchon's Gravity's Rainbow - Etsy",
    "v": "no"
   },
   "https://etsy.com/listing/1840118366/holographic-or-glitter-make-today": {
@@ -3360,6 +3380,11 @@
   "https://etsy.com/market/cute_character_shirt": {
    "d": "2026-11-08",
    "t": "Cute Character Shirt - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/cute_star_shirt": {
+   "d": "2027-01-01",
+   "t": "Cute Star Shirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/feel_good_tshirt": {
@@ -4045,6 +4070,11 @@
   "https://facebook.com/61578291754368/posts/nwt-vineyard-vines-t-shirt-adult-xs-1095-payment-must-be-made-by-9pm-the-day-of-/122237886068943058": {
    "d": "2026-11-16",
    "t": "NWT V.i.n.e.y.a.r.d V.i.n.e.s t-shirt for sale",
+   "v": "no"
+  },
+  "https://facebook.com/61594420981254/videos/asmr-diy-paper-squishy-asmr-papersquishy/1802540387438315": {
+   "d": "2027-01-01",
+   "t": "DIY Bubble Fish Fidget Paper Squishy ASMR Craft | Farah Delina",
    "v": "no"
   },
   "https://facebook.com/Academy/videos/this-year-were-giving-back-to-school-back-to-the-kids-meet-forrest-one-of-the-st/1066555212738082": {
@@ -5030,6 +5060,11 @@
   "https://issuu.com/shoppingnews/docs/10.10.18": {
    "d": "2026-11-26",
    "t": "10.10.18 issue by Shopping News - Issuu",
+   "v": "no"
+  },
+  "https://issuu.com/syinc/docs/s23_chronicle_frontlist_final": {
+   "d": "2027-01-01",
+   "t": "Chronicle Frontlist Spring 2023 by SYINC - Issuu",
    "v": "no"
   },
   "https://issuu.com/totallicensing/docs/total_licensing_australia_18": {
@@ -6192,6 +6227,11 @@
    "t": "BDG | Tops | Bdg Oversized Plaid Buttonup Shirt In Tan Green Cream |  Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/BDG-Urban-Outfitters-Cropped-Flannel-Small-Casual-Fall-Black-White-Plaid-Raw-Hem-6b31d2bd260ae28efce5935a": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters | Tops | Bdg Urban Outfitters Cropped Flannel Small Casual  Fall Black White Plaid Raw Hem | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/BDG-Urban-Outfitters-Plaid-Button-Down-Shirt-Yellow-Black-Oversized-Top-SP-69e42decbe296b91dbdb139c": {
    "d": "2026-11-26",
    "t": "BDG | Tops | Bdg Urban Outfitters Plaid Button Down Shirt Yellow Black  Oversized Top Sp | Poshmark",
@@ -6200,6 +6240,16 @@
   "https://poshmark.com/listing/BDG-Urban-Outfitters-Wide-Leg-Puddle-Jeans-NWT-6abb3b58221dcb41cb04e18b": {
    "d": "2026-12-07",
    "t": "BDG | Pants & Jumpsuits | Final Price Bdg Urban Outfitters Wide Leg Puddle  Jeans Nwt | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/BDG-plaid-patchwork-oversized-button-up-cotton-shirt-worn-3-times-69-retail-6aec8ef97789ea9aba52ed11": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters | Tops | Bdg Plaid Patchwork Oversized Button Up Cotton  Shirt Worn 3 Times 69 Retail | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/BDG-white-and-black-polka-dot-button-up-blouse-595ef1472fd0b7376f00c5c1": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters | Tops | Bdg White And Black Polka Dot Button Up Blouse |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Bass-Pro-Shops-Mens-Short-Sleeve-Shirt-Green-with-Rainbow-Trout-Image-on-Back-6a0cf92b3509d1cc65c44c93": {
@@ -6930,6 +6980,11 @@
   "https://poshmark.com/listing/Harry-Potter-Rainbow-Foil-Hogwarts-Crest-Black-Shortsleeve-TShirt-Yth-XL-1416-65f0a665e2ac0cb5f3270089": {
    "d": "2026-11-30",
    "t": "Warner Brothers Harry Potter | Shirts & Tops | Harry Potter Rainbow Foil  Hogwarts Crest Black Shortsleeve Tshirt Yth Xl",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Hot-Topic-Squiggle-Worm-Me-FR-TShirt-XLARGE-New-684d291e1b40a78c0677c113": {
+   "d": "2027-01-01",
+   "t": "Hot Topic | Shirts | Hot Topic Squiggle Worm Me Fr Tshirt Xlarge New |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Hurley-Gray-Mens-Tank-with-Navy-Marlin-Graphic-6b25b4e6e625d2bf4a3efdc9": {
@@ -7952,6 +8007,11 @@
    "t": "MAD Engine | Shirts | Team Pride Rainbow Stripe Mens Tank Top Gay Pride Nwt  Size Xs | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Thats-What-I-Do-I-Drink-Whiskey-I-Hate-People-And-I-Know-Things-Fishing-699b2189cb2029aa90350580": {
+   "d": "2027-01-01",
+   "t": "Shirts | Thats What I Do I Drink Whiskey I Hate People And I Know Things  Fishing | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/The-Hundreds-Graphic-TShirt-6b0d31a33cc11757dc248269": {
    "d": "2026-12-24",
    "t": "The Hundreds | Shirts | The Hundreds Graphic Tshirt | Poshmark",
@@ -8035,6 +8095,11 @@
   "https://poshmark.com/listing/URBAN-OUTFITTERS-Linen-Buttonup-Orange-Size-Medium-6619551fdc8a4e5674bb62df": {
    "d": "2026-12-26",
    "t": "Urban Outfitters | Tops | Urban Outfitters Linen Buttonup Orange Size  Medium | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/URBAN-OUTFITTERS-UNIQUE-FLANNEL-5b3543b9c9bf5022a720787f": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Unique Flannel | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/URBAN-OUTFITTERS-x-JUNK-FOOD-669abab1d90d217b0f21dae6": {
@@ -8187,9 +8252,19 @@
    "t": "Urban Outfitters | Tops | Urban Outfitters Brown Cream Burgundy Cropped  Plaid Buttondown Shirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Button-Up-Tank-Small-6a85e8e5bd7d003dc36dc948": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Button Up Tank Small | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Carol-Space-Dye-Pullover-Sweater-Puff-Sleeve-Size-L-64d92ced4bc6555d05c01f5d": {
    "d": "2026-11-10",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Carol Space Dye Pullover  Sweater Puff Sleeve Size L | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Cat-toiletry-bag-6b173bc91ae1ade05f91bf92": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters | Bags | Urban Outfitters Cat Toiletry Bag | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Coral-Halter-Mini-Dress-6af5f6b6260ae247899a8db7": {
@@ -8235,6 +8310,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Flame-Fringe-Sweater-6aa72f497049a19f757b13c0": {
    "d": "2026-12-26",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Flame Fringe Sweater |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Floral-Mini-Top-NWT-6b22eaa032f93463a87eb03f": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters Floral Mini Top NWT",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Frog-Graphic-Crop-Tank-Top-Womens-Medium-Y2K-Shroomcore-Hippie-6afbdf08cb00f3b57aff8720": {
@@ -8407,6 +8487,11 @@
    "t": "Urban Outfitters Penny PJ Mix Print Shirt",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Pink-Fish-Seashell-Buttondown-Short-Sleeve-Shirt-Size-XSS-6b133ef878e01d646cf1966c": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Pink Fish Seashell Buttondown  Short Sleeve Shirt Size Xss | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Pink-Floral-Mesh-Scoop-Crop-Top-6aed259b571a7e0bb5484b2f": {
    "d": "2026-12-22",
    "t": "Urban Outfitters | Tops | Urban Outfitters Pink Floral Mesh Scoop Crop Top  | Poshmark",
@@ -8420,6 +8505,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Pink-and-Gold-Wrap-Blouse-with-34-Sleeves-68335f502c9e44837cc4cb6e": {
    "d": "2026-11-10",
    "t": "Urban Outfitters | Tops | Urban Outfitters Pink And Gold Wrap Blouse With  34 Sleeves | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Plaid-ButtonUp-Flannel-6906ea1cdc3b460949d93e63": {
+   "d": "2027-01-01",
+   "t": "Urban Outfitters | Tops | Urban Outfitters Plaid Buttonup Flannel | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Playboy-1996-Graphic-Tee-Mens-Large-6b10c57e231393f505cd8914": {
@@ -8640,6 +8730,11 @@
   "https://poshmark.com/listing/VINTAGE-Grateful-Dead-Dancing-Bears-Spiral-Tshirt-698132489f19e2ef789bf87b": {
    "d": "2026-11-30",
    "t": "Liquid Blue | Shirts | Vintage Grateful Dead Dancing Bears Spiral Tshirt |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/VTG-Navajo-Graphic-Boho-Cotton-Tee-68fcfd724a072bdac6592db4": {
+   "d": "2027-01-01",
+   "t": "Vintage | Tops | Vtg Navajo Graphic Boho Cotton Tee | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/VTG-Screen-Stars-Excellent-Party-On-Graphic-T-Shirt-80s-Single-Stitch-XL-White-6ad3c532d73373b093778866": {
@@ -9420,6 +9515,11 @@
   "https://shopavara.com/products/blue-snowflake-embroidered-sweater": {
    "d": "2026-11-14",
    "t": "Women's Blue Snowflake Embroidered Sweater | Avara",
+   "v": "no"
+  },
+  "https://shopetcjewelry.com/madeworn-sale/madeworn-rolling-stones-tour-of-the-americas-75-tee-ly2l8-hflcn-re452-87ap5-4dtr3-9axje": {
+   "d": "2027-01-01",
+   "t": "Madeworn Pink Floyd Prism r Crew Tee in Vintage White \u2014 Etc...",
    "v": "no"
   },
   "https://shopisalis.com/products/ursula-dress-in-sirens-song": {
