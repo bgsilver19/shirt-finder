@@ -1,9 +1,9 @@
 {
- "google_query_index": 1,
- "last_google_date": "2027-01-01",
- "last_lens_date": "2027-01-01",
- "last_poshmark_date": "2027-01-01",
- "last_run_date": "2027-01-01",
+ "google_query_index": 2,
+ "last_google_date": "2027-01-02",
+ "last_lens_date": "2027-01-02",
+ "last_poshmark_date": "2027-01-02",
+ "last_run_date": "2027-01-02",
  "matches": [
   {
    "date": "2026-11-13",
@@ -20,7 +20,7 @@
    "verdict": "same_design"
   }
  ],
- "poshmark_query_index": 55,
+ "poshmark_query_index": 56,
  "seen": {
   "ebay:117000817023": {
    "d": "2026-12-08",
@@ -2732,6 +2732,11 @@
    "t": "Watercolor Parachute Clip Art: Whimsical PNG Graphics (digital Download) -  Etsy",
    "v": "no"
   },
+  "https://etsy.com/listing/1805041683/vintage-1970s-original-grateful-dead": {
+   "d": "2027-01-02",
+   "t": "Vintage 1970's Original \u201cgrateful Dead\u201d 1973 Wake of the ...",
+   "v": "no"
+  },
   "https://etsy.com/listing/1806879205/vintage-79-santana-band-shirt": {
    "d": "2026-12-06",
    "t": "VINTAGE '79 Santana Band Shirt - Etsy",
@@ -3535,6 +3540,11 @@
   "https://etsy.com/market/hot_air_balloon_t_shirt_design": {
    "d": "2026-11-09",
    "t": "Hot Air Balloon T Shirt Design - Etsy",
+   "v": "no"
+  },
+  "https://etsy.com/market/hot_air_balloon_tshirt": {
+   "d": "2027-01-02",
+   "t": "Hot Air Balloon Tshirt - Etsy",
    "v": "no"
   },
   "https://etsy.com/market/japan_t_shirt_mockup": {
@@ -4412,6 +4422,11 @@
    "t": "Blue orange shirts xs - Gem",
    "v": "no"
   },
+  "https://gibot.it/en/shirt-round-neck/casablanca/casablanca-printed-mesh-multicolour/25363": {
+   "d": "2027-01-02",
+   "t": "Printed Mesh Multicolour",
+   "v": "no"
+  },
   "https://gibot.it/en/shirt-round-neck/herno/herno-maglia-paillettes-chantilly/31389": {
    "d": "2026-12-19",
    "t": "Maglia Paillettes Chantilly",
@@ -4515,6 +4530,11 @@
   "https://goldstategear.com/product/ElsinoreJersey/6822": {
    "d": "2026-12-13",
    "t": "GSG Skydive Elsinore Jersey Option Studios | Gold State Gear Inc.",
+   "v": "no"
+  },
+  "https://goodnightstay.com/experience/partners/services-partners/scottsdale-services-partners/rainbow-ryders": {
+   "d": "2027-01-02",
+   "t": "GoodNight Stay X Rainbow Ryders - GoodNight Stay",
    "v": "no"
   },
   "https://gophersport.com/elevair-parachutes": {
@@ -5812,6 +5832,11 @@
    "t": "A.Lab Short Sleeve T-Shirts for Men on Sale up to 90% Off: Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/brand/Babystyle": {
+   "d": "2027-01-02",
+   "t": "Babystyle Products for Sale up to 90% Off Retail: Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/brand/Forever_21-Women-Sweaters-Cowl_&_Turtlenecks--color-Pink": {
    "d": "2026-12-16",
    "t": "Forever 21 Pink Cowl & Turtlenecks for Women on Sale up to 90% Off: Poshmark",
@@ -6260,6 +6285,21 @@
   "https://poshmark.com/listing/Beach-Cover-Up-Cotton-Shirt-Back-Cut-Out-Shredded-632efe3b4bd7603f7d602867": {
    "d": "2026-11-17",
    "t": "Tops | Beach Cover Up Cotton Shirt Back Cut Out Shredded | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Beachly-by-Goldfish-Kiss-Tropical-Vibes-Sweater-Size-L-61bdeae793649f8ac02966e2": {
+   "d": "2027-01-02",
+   "t": "beachly by goldfish kiss | Sweaters | Beachly By Goldfish Kiss Tropical  Vibes Sweater Size L | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Beanie-Sigel-T-Shirt-Rapper-679509394fca10d5fffa85e8": {
+   "d": "2027-01-02",
+   "t": "Tops | Beanie Sigel T Shirt Rapper | Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Beautiful-black-dress-with-red-hearts-by-urban-outfitters-size-S-67a26b722d829acc230eb0e7": {
+   "d": "2027-01-02",
+   "t": "Urban Outfitters | Dresses | Beautiful Black Dress With Red Hearts By Urban  Outfitters Size S | Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Beige-ShortSleeve-Crewneck-TShirt-6a0c70eb420644d0b66e72ab": {
@@ -6847,6 +6887,11 @@
    "t": "GAP | Sweaters | Gap Sweater Womens 3d Popcorn Knit Baubles Oatmeal Retro  9s Y2k Size S Tall | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/Gildan-Carolina-Navy-Pullover-Hoodie-Cotton-Blend-6b1780898091ef41f22902b2": {
+   "d": "2027-01-02",
+   "t": "Gildan | Tops | Gildan Carolina Navy Pullover Hoodie Cotton Blend | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Gildan-Devils-Bowl-Speedway-Mesquite-Texas-Racing-Graphic-TShirt-White-Small-6b22bf2a80cb083f87a6d1f9": {
    "d": "2026-12-30",
    "t": "Gildan | Shirts | Gildan Devils Bowl Speedway Mesquite Texas Racing Graphic  Tshirt White Small | Poshmark",
@@ -7020,6 +7065,11 @@
   "https://poshmark.com/listing/ISO-Ottolinger-New-York-Times-Mesh-Shirt-606b4c8e1c528a86622e561c": {
    "d": "2026-12-12",
    "t": "Ottolinger | Tops | Iso Ottolinger New York Times Mesh Shirt ...",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/ISO-Urban-Outfitters-Betsy-Satin-Dress-5c37eb01bb7615a482e2be06": {
+   "d": "2027-01-02",
+   "t": "Urban Outfitters | Dresses | Iso Urban Outfitters Betsy Satin Dress |  Poshmark",
    "v": "no"
   },
   "https://poshmark.com/listing/Ice-Cube-PreOwned-Large-Band-TShirt-6721621acd201b75b4b5175d": {
@@ -8017,6 +8067,11 @@
    "t": "The Hundreds | Shirts | The Hundreds Graphic Tshirt | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/The-Vermont-Flannel-Co-Womens-Classic-Fitted-Flannel-Shirt-Blue-Pink-6abf1735970988b45c17bea2": {
+   "d": "2027-01-02",
+   "t": "The Vermont Flannel Co. | Tops | The Vermont Flannel Co Womens Classic  Fitted Flannel Shirt Blue Pink | Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Trader-Joes-Crew-Member-Shirt-620b3849f9c3825b67c44060": {
    "d": "2026-12-03",
    "t": "Trader Joe's | Tops | Trader Joes Crew Member Shirt | Poshmark",
@@ -8282,6 +8337,11 @@
    "t": "Urban Outfitters Crop Top",
    "v": "no"
   },
+  "https://poshmark.com/listing/Urban-Outfitters-Crop-Top-Womens-S-Yellow-Ruffled-NWT-6b22adca3ae6c1e6ee339cbf": {
+   "d": "2027-01-02",
+   "t": "Urban Outfitters Crop Top Women's S Yellow Ruffled NWT",
+   "v": "no"
+  },
   "https://poshmark.com/listing/Urban-Outfitters-Cropped-Hoodie-683b9dd105deb30896abe654": {
    "d": "2026-11-16",
    "t": "Urban Outfitters | Sweaters | Urban Outfitters Cropped Hoodie | Poshmark",
@@ -8395,6 +8455,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Lavender-Orchid-Graphic-Tank-6b14c55d192125a8f6e33b61": {
    "d": "2026-12-21",
    "t": "Urban Outfitters | Tops | Urban Outfitters Lavender Orchid Graphic Tank |  Poshmark",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-Le-Sport-Baby-Tee-in-green-size-Large-6b1a09e841ae6699bab15352": {
+   "d": "2027-01-02",
+   "t": "Urban Outfitters / Le Sport Baby Tee in green size Large",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Les-Doux-Leopard-Graphic-Baby-Tee-6ad5482017a3c4647023db43": {
@@ -8635,6 +8700,11 @@
   "https://poshmark.com/listing/Urban-Outfitters-Vintage-Burgundy-Tiger-Graphic-Tee-6ac011134fcf26e7be460109": {
    "d": "2026-12-05",
    "t": "Urban Outfitters Vintage Burgundy Tiger Graphic Tee",
+   "v": "no"
+  },
+  "https://poshmark.com/listing/Urban-Outfitters-White-Sleeveless-Polo-Tank-Dress-6b26c584ad242a97f26aae66": {
+   "d": "2027-01-02",
+   "t": "Urban Outfitters White Sleeveless Polo Tank Dress",
    "v": "no"
   },
   "https://poshmark.com/listing/Urban-Outfitters-Wide-Leg-Sweatpants-Orange-PullOn-Tie-Waist-Lounge-Size-Medium-6b1acb817b0e80202741df14": {
@@ -8987,6 +9057,11 @@
    "t": "Vintage | Shirts | Vtg 9s Mens Medium Distressed Dr Sigmund Freud Whats On  A Mans Mind Tshirt Usa | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/listing/West-Virginia-Mountaineers-Football-Navy-Yellow-Hoodie-Size-Small-6b21c87cf61f8140670db99a": {
+   "d": "2027-01-02",
+   "t": "Tops | West Virginia Mountaineers Football Navy Yellow Hoodie Size Small |  Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/listing/White-Gauzy-Lightweight-Loose-100-Cotton-Long-Sleeve-Oversized-Button-Down-Sz-M-68228c83243dae90295e15e7": {
    "d": "2026-11-26",
    "t": "Acoa | Tops | White Gauzy Lightweight Loose 0 Cotton Long Sleeve Oversized  Button Down Sz M | Poshmark",
@@ -9132,6 +9207,11 @@
    "t": "Uzzi | Shirts | Uzzi L Amphibious Gear Pink Hawaiian Floral Fish Shirt  Large Casual Fishing Boat | Poshmark",
    "v": "no"
   },
+  "https://poshmark.com/party/6b0ffcc3ccaeb9fcfff663fa": {
+   "d": "2027-01-02",
+   "t": "Men's Style Posh Party on Poshmark",
+   "v": "no"
+  },
   "https://poshmark.com/style-tag/Pink%20Floyd": {
    "d": "2026-12-20",
    "t": "Pink Floyd - Poshmark",
@@ -9180,6 +9260,11 @@
   "https://rainbowryders.com/about/blog/hot-air-balloon-passenger-capacity": {
    "d": "2026-12-27",
    "t": "How Many People Can Fit in a Hot Air Balloon?",
+   "v": "no"
+  },
+  "https://rainbowryders.com/locations/albuquerque": {
+   "d": "2027-01-02",
+   "t": "Albuquerque Hot Air Balloon Rides | Book Your Adventure",
    "v": "no"
   },
   "https://rainbowryders.com/locations/colorado-springs": {
@@ -9235,6 +9320,11 @@
   "https://rainbowryders.com/store": {
    "d": "2026-12-07",
    "t": "Rainbow Ryders Store | Shop Online",
+   "v": "no"
+  },
+  "https://rainbowryders.com/sunrise": {
+   "d": "2027-01-02",
+   "t": "Sunrise Hot Air Balloon Flights | Book Your Adventure",
    "v": "no"
   },
   "https://rdklu.com/products/rdkl-tee-361": {
@@ -9957,6 +10047,11 @@
    "t": "Surprise and Delight at Liverpool ONE",
    "v": "no"
   },
+  "https://tiktok.com/@rainbowryders/photo/7723970574279544078": {
+   "d": "2027-01-02",
+   "t": "Hot Air Balloon Adventure: $175/person | TikTok",
+   "v": "no"
+  },
   "https://tillys.com/product/bdg-urban-outfitters-relaxed-cat-maybe-later-womens-tee/541922164.html": {
    "d": "2026-11-10",
    "t": "BDG Urban Outfitters Relaxed Cat Maybe Later Womens Tee - OFF WHITE",
@@ -10425,6 +10520,11 @@
   "https://us.boden.com/collections/mini-boden-tops-t-shirts": {
    "d": "2026-12-28",
    "t": "Mini Tops & T-shirts | Kids Tops | Boden USA",
+   "v": "no"
+  },
+  "https://us.shein.com/18Hot-Air-Balloon-Ride-Festival-Hot-Air-Ballooning-T-Shirt-p-337211388.html": {
+   "d": "2027-01-02",
+   "t": "18Hot Air Balloon Ride Festival Hot Air Ballooning T-Shirt. | SHEIN USA",
    "v": "no"
   },
   "https://us.shein.com/18Hot-Air-Balloon-Ride-Festival-Hot-Air-Ballooning-T-Shirt-p-393685596.html": {
